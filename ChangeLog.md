@@ -4,18 +4,44 @@ A version by version list of changes made to the script
 
 
 ## Revision 48 (on Google Code) changes
-Major
+### Major
   1. Script updated to work for any server at fallensword.com. If you installed the script prior to this version you will need to add http://*.fallensword.com/* to your list of included sites.
   1. Quick Potion Search function added to auction screen that puts one click links for searching for popular higher level potions.
   1. Auction one click bid and buyout functionality added. You can now bid on or buyout an item with one click. Also, if there is already a bid, there is a link to outbid by 5% (also one click).
-Minor
+### Minor
   1. Minor change to the check for update script to try and fix the issue. Please consider the update functionality to not be working and check for updates manually until you hear differently.
   1. Removed the log widgets from the sent items screen (adding trade link to player names).
   1. Enabled auction functionality for search results (this wasn't working previously).
   1. Removed a space from the stamina mouseover to make it look prettier.
 
-## Revision 47 (on Google Code) and older changes
-(To be tidied up).
+## Revision 47 (on Google Code) changes
+### Minor
+  1. Fix to item coloring where sometimes the item was not colored correctly.
+
+## Revision 46 (on Google Code) changes
+### Major
+  1. Kill all monsters functionality updated to include kill single and kill type of monster.
+### Minor
+  1. Change to how often the auto update code checks for update.
+  1. Change to how missing buffs list is displayed.
+  1. Minor change for how pages are retrieved
+  1. Fix to the hide completed quest function (was missing one uncompleted quest)
+  1. Small fix to Chat from world function.
+  1. Error fix for FF2 for the group stats calculation function
+
+## Revision 45 (on Google Code) changes
+### Major
+  1. Added widgets to guild log chat to diminish recall messages not associated with self.
+  1. Change hide guild logic to use X similar to how they work on the profile screen.
+  1. Added fast recall function to guild>report page to recall items without a page refresh.
+### Minor
+  1. Fix to errors on relic stats page.
+  1. Update to buff warning to put it in a better location and make it more user friendly.
+  1. Fix to kill all monsters toggle from world.
+  1. Minor color fixes on guild list.
+
+## Revision 44 (on Google Code) and older changes
+(To be tidied up if someone has time and energy).
   1. Holds a list with the current guild, friendly guilds, old guilds and enemy guilds, so that when you see a profile for member of either guild, a message appears under their name (color and message are customizable).
   1. A chat box is displayed, with the latest 10 (configurable - set to 0 to disable) chat messages. This only updates when needed.
   1. When you try to dispose of an item (optionally), it retrieves data from the server to find out about the item color, and paints the text of the item with that color. This makes it easy to get rid of e.g. all white (common) items. There's even an option to disable this.
