@@ -2,8 +2,13 @@
 
 A version by version list of changes made to the script
 
+## Revision 59 (on Google Code)/60 changes
+### Minor
+  1. Fixed some minor typos
+  1. Added text to world summary when auto kill is running to notify you if a shield imp got killed by that particular monster
+  1. Added a row to the log coloring to make it look a little nicer (well I think it does)
 
-## Revision 48 (on Google Code) changes
+## Revision 58 (on Google Code) changes
 ### Major
   1. Script updated to work for any server at fallensword.com. If you installed the script prior to this version you will need to add http://*.fallensword.com/* to your list of included sites.
   1. Quick Potion Search function added to auction screen that puts one click links for searching for popular higher level potions.
@@ -14,11 +19,11 @@ A version by version list of changes made to the script
   1. Enabled auction functionality for search results (this wasn't working previously).
   1. Removed a space from the stamina mouseover to make it look prettier.
 
-## Revision 47 (on Google Code) changes
+## Revision 57 (on Google Code) changes
 ### Minor
   1. Fix to item coloring where sometimes the item was not colored correctly.
 
-## Revision 46 (on Google Code) changes
+## Revision 56 (on Google Code) changes
 ### Major
   1. Kill all monsters functionality updated to include kill single and kill type of monster.
 ### Minor
@@ -29,7 +34,7 @@ A version by version list of changes made to the script
   1. Small fix to Chat from world function.
   1. Error fix for FF2 for the group stats calculation function
 
-## Revision 45 (on Google Code) changes
+## Revision 55 (on Google Code) changes
 ### Major
   1. Added widgets to guild log chat to diminish recall messages not associated with self.
   1. Change hide guild logic to use X similar to how they work on the profile screen.
@@ -40,7 +45,7 @@ A version by version list of changes made to the script
   1. Fix to kill all monsters toggle from world.
   1. Minor color fixes on guild list.
 
-## Revision 44 (on Google Code) and older changes
+## Revision 54 (on Google Code) and older changes
 (To be tidied up if someone has time and energy).
   1. Holds a list with the current guild, friendly guilds, old guilds and enemy guilds, so that when you see a profile for member of either guild, a message appears under their name (color and message are customizable).
   1. A chat box is displayed, with the latest 10 (configurable - set to 0 to disable) chat messages. This only updates when needed.
