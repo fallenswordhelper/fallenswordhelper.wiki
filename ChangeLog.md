@@ -2,6 +2,11 @@
 
 A version by version list of changes made to the script
 
+## Revision 64 (on Google Code) changes
+### Minor
+  1. Added a button to fetch group stats rather than calculating them every time.
+  1. Colored the group leader green if they were online.
+
 ## Revision 60 (on Google Code) changes
 ### Minor
   1. Fixed some minor typos
@@ -10,7 +15,7 @@ A version by version list of changes made to the script
 
 ## Revision 48 (on Google Code) changes
 ### Major
-  1. Script updated to work for any server at fallensword.com. If you installed the script prior to this version you will need to add http://*.fallensword.com/* to your list of included sites.
+  1. Script updated to work for any server at fallensword.com. If you installed the script prior to this version you will need to add **`http://*.fallensword.com/*`** to your list of included sites.
   1. Quick Potion Search function added to auction screen that puts one click links for searching for popular higher level potions.
   1. Auction one click bid and buyout functionality added. You can now bid on or buyout an item with one click. Also, if there is already a bid, there is a link to outbid by 5% (also one click).
 ### Minor
