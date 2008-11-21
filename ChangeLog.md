@@ -68,7 +68,11 @@ A version by version list of changes made to the script
   1. Tightened up guild list (to make room for chat box)
   1. Added developer credits and website
 
-## Revision 40 (on Google Code) and older changes
+## Revision 40 (on Google Code)
+### Minor
+  1. Bugfix for using only own guild settings for all other cases (friendly, past, enemy)
+
+## Revision 39 (on Google Code) and older changes
 (To be tidied up if someone has time and energy).
   1. Holds a list with the current guild, friendly guilds, old guilds and enemy guilds, so that when you see a profile for member of either guild, a message appears under their name (color and message are customizable).
   1. When you try to dispose of an item (optionally), it retrieves data from the server to find out about the item color, and paints the text of the item with that color. This makes it easy to get rid of e.g. all white (common) items. There's even an option to disable this.
