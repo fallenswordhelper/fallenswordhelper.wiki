@@ -2,6 +2,10 @@
 
 A version by version list of changes made to the script
 
+## Revision 73 (on Google Code) changes
+### Minor
+  1. Centralize server discovery into a function.
+
 ## Revision 70 (on Google Code) changes
 ### Minor
   1. Presentation clean-up. Several colors changes to be more consistent with the web site itself (and be more eye-friendly)
