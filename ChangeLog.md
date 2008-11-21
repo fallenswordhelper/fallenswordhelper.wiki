@@ -2,6 +2,10 @@
 
 A version by version list of changes made to the script
 
+## Revision 68 (on Google Code) changes
+### Minor
+  1. Version check and update are now done completely from code.google.com. Userscripts.org will only be kept as discovery point, new versions should only appear here
+
 ## Revision 66 (on Google Code) changes
 ### Minor
   1. Re-added website information to credits
