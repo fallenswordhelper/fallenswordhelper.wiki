@@ -2,6 +2,13 @@
 
 A version by version list of changes made to the script
 
+## Revision 75 (on Google Code) changes
+### Major
+  1. Preliminary work for custom potion list
+### Minor
+  1. Fixed issue 2 (on Google Code). Now control, alt and meta (Mac's Command) keys are not handled. Extra feature: now you can even copy stuff from the page
+  1. Fixed issue 20 (on Google Code). Guilds are only searched in profile page, not recruits.
+
 ## Revision 73 (on Google Code) changes
 ### Minor
   1. Centralize server discovery into a function.
