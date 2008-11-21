@@ -2,6 +2,11 @@
 
 A version by version list of changes made to the script
 
+## Revision 66 (on Google Code) changes
+### Minor
+  1. Re-added website information to credits
+  1. Changed default location for auto update (I have also changed userscripts.org to reflect this)
+
 ## Revision 64 (on Google Code) changes
 ### Minor
   1. Added a button to fetch group stats rather than calculating them every time.
