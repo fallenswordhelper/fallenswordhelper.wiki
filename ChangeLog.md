@@ -2,13 +2,13 @@
 
 A version by version list of changes made to the script
 
-## Revision 59 (on Google Code)/60 changes
+## Revision 60 (on Google Code) changes
 ### Minor
   1. Fixed some minor typos
   1. Added text to world summary when auto kill is running to notify you if a shield imp got killed by that particular monster
   1. Added a row to the log coloring to make it look a little nicer (well I think it does)
 
-## Revision 58 (on Google Code) changes
+## Revision 48 (on Google Code) changes
 ### Major
   1. Script updated to work for any server at fallensword.com. If you installed the script prior to this version you will need to add http://*.fallensword.com/* to your list of included sites.
   1. Quick Potion Search function added to auction screen that puts one click links for searching for popular higher level potions.
@@ -19,11 +19,11 @@ A version by version list of changes made to the script
   1. Enabled auction functionality for search results (this wasn't working previously).
   1. Removed a space from the stamina mouseover to make it look prettier.
 
-## Revision 57 (on Google Code) changes
+## Revision 47 (on Google Code) changes
 ### Minor
   1. Fix to item coloring where sometimes the item was not colored correctly.
 
-## Revision 56 (on Google Code) changes
+## Revision 46 (on Google Code) changes
 ### Major
   1. Kill all monsters functionality updated to include kill single and kill type of monster.
 ### Minor
@@ -34,7 +34,7 @@ A version by version list of changes made to the script
   1. Small fix to Chat from world function.
   1. Error fix for FF2 for the group stats calculation function
 
-## Revision 55 (on Google Code) changes
+## Revision 45 (on Google Code) changes
 ### Major
   1. Added widgets to guild log chat to diminish recall messages not associated with self.
   1. Change hide guild logic to use X similar to how they work on the profile screen.
@@ -45,14 +45,37 @@ A version by version list of changes made to the script
   1. Fix to kill all monsters toggle from world.
   1. Minor color fixes on guild list.
 
-## Revision 54 (on Google Code) and older changes
+## Revision 44 (on Google Code)
+### Major
+  1. Chat box is now fully functional, you can send text to the guild chat.
+### Minor
+  1. Key handling routine is disabled on the page and replicated inside the script.
+  1. "0" key works on any screen, effectively either going back to the "world" page or refreshing it.
+
+## Revision 43 (on Google Code)
+### Minor
+  1. Bugfix for credits
+
+## Revision 42 (on Google Code)
+### Minor
+  1. Change chat box color each time new messages appear
+
+## Revision 41 (on Google Code)
+### Major
+  1. Chat box displays last 10 (configurable) messages from guild chat (readonly).
+  1. Stamina calculator displays estimated time for when stamina will be full.
+### Minor
+  1. Tightened up guild list (to make room for chat box)
+  1. Added developer credits and website
+
+## Revision 40 (on Google Code) and older changes
 (To be tidied up if someone has time and energy).
   1. Holds a list with the current guild, friendly guilds, old guilds and enemy guilds, so that when you see a profile for member of either guild, a message appears under their name (color and message are customizable).
-  1. A chat box is displayed, with the latest 10 (configurable - set to 0 to disable) chat messages. This only updates when needed.
   1. When you try to dispose of an item (optionally), it retrieves data from the server to find out about the item color, and paints the text of the item with that color. This makes it easy to get rid of e.g. all white (common) items. There's even an option to disable this.
   1. Displays a list of all members of the guild that are currently online, when at the world or chat pages. You can directly buff a player from that list. Any player that has logged in in the last 15 seconds or so, is displayed in yellow (in order to reduce the calls to the server, I don't update the guild list if it has been updated less than 15 seconds ago).
   1. I also incorporated the code and functionality from Fallensword Buffing, with a bit of extra functionality for guild administrators.
   1. Optionally (go to Character > Preferences to enable this) kills all monsters on the spot.
+  1. Improved kill functionality - you can optionally kill monsters as usual but with no new page opening, kill all monsters of a single type, or kill every monster on the square you just moved to.
   1. In guild management report page, the list of guild members is used to show which members are online.
   1. In auction house pages, text about the offered item is automatically retrieved.
   1. In guild groups page, statistics about each group are automatically retrieved. Also the level of the group creator.
@@ -64,8 +87,5 @@ A version by version list of changes made to the script
   1. On the player log screen, it adds a link to trade with the player between Reply and Buff. It also colors guildmate names green.
   1. When on the drop item page, you can immediately search the item in the auction house, or even sell it.
   1. On the questbook page all completed quests are hidden and all incomplete quests from other pages are also loaded and displayed (optional).
-  1. Mouseover for stamina also shows when stamina will be full.
-  1. Improved kill functionality - you can optionally kill monsters as usual but with no new page opening, kill all monsters of a single type, or kill every monster on the square you just moved to.
-  1. Since I had to disable and replicate the default keypress functionality, now you can press "0" to refresh the world at any point. Also arrow keys (when nothing is selected) work as they should
   1. The preferences page have some mouseover help.
   1. Finally, it is able to auto update itself (it checks once a day or you can check manually).
