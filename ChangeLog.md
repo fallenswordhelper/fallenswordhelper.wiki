@@ -2,6 +2,10 @@
 
 A version by version list of changes made to the script
 
+## Revision 100 (on Google Code) changes
+  1. (Major) Hunting buffs list is now customizable (from Character > Preferences)
+  1. (minor) Cleaned up and streamlined help link ("[?]") code
+
 ## Revision 97 (on Google Code) changes
   1. (Major) Fix for issue 25 (on Google Code), hover your mouse over the battle result to see a hit by hit combat report
   1. (minor) Preemptive cleanup for FF3 possible issue (using non-unique html element ids)
