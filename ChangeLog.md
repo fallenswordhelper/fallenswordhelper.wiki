@@ -2,6 +2,10 @@
 
 A version by version list of changes made to the script
 
+## Revision ?? changes
+### Minor
+  1. Fixed a link for the "Join all" button in profile page
+
 ## Revision 77 (on Google Code) changes
 ### Major
   1. Added warning message to marketplace if you try and buy FSP for less than 100k or more than 110k
