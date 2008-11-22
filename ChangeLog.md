@@ -93,24 +93,144 @@ A version by version list of changes made to the script
 ## Revision 40 (on Google Code)
   1. (minor) Bugfix for using only own guild settings for all other cases (friendly, past, enemy)
 
-## Revision 39 (on Google Code) and older changes
-(To be tidied up if someone has time and energy).
-  1. Holds a list with the current guild, friendly guilds, old guilds and enemy guilds, so that when you see a profile for member of either guild, a message appears under their name (color and message are customizable).
-  1. When you try to dispose of an item (optionally), it retrieves data from the server to find out about the item color, and paints the text of the item with that color. This makes it easy to get rid of e.g. all white (common) items. There's even an option to disable this.
-  1. Displays a list of all members of the guild that are currently online, when at the world or chat pages. You can directly buff a player from that list. Any player that has logged in in the last 15 seconds or so, is displayed in yellow (in order to reduce the calls to the server, I don't update the guild list if it has been updated less than 15 seconds ago).
-  1. I also incorporated the code and functionality from Fallensword Buffing, with a bit of extra functionality for guild administrators.
-  1. Optionally (go to Character > Preferences to enable this) kills all monsters on the spot.
-  1. Improved kill functionality - you can optionally kill monsters as usual but with no new page opening, kill all monsters of a single type, or kill every monster on the square you just moved to.
-  1. In guild management report page, the list of guild members is used to show which members are online.
-  1. In auction house pages, text about the offered item is automatically retrieved.
-  1. In guild groups page, statistics about each group are automatically retrieved. Also the level of the group creator.
-  1. You can hide the top banner and some guild info (to get to the "good part").
-  1. You can see shield imps and if you're missing hunting buffs at the world page.
-  1. You can see relic notification when you're about to capture a relic.
-  1. There is a relic defender calculator, that does everything except check for inactive players.
-  1. The logs are colored based on the age of the message. New messages since your last visit are yellow background, messages older than 20 minutes will have a brown background. This works for guild chat, guild log and player chat.
-  1. On the player log screen, it adds a link to trade with the player between Reply and Buff. It also colors guildmate names green.
-  1. When on the drop item page, you can immediately search the item in the auction house, or even sell it.
-  1. On the questbook page all completed quests are hidden and all incomplete quests from other pages are also loaded and displayed (optional).
-  1. The preferences page have some mouseover help.
-  1. Finally, it is able to auto update itself (it checks once a day or you can check manually).
+## Revision 39 (on Google Code)
+  1. (Major) Customizable messages and colors for different guild types (self, friendly, past and enemy)
+  1. (minor) Cleanup preferences mouseover help
+
+## Revision 38 (on Google Code)
+  1. (Major) Questbook to show only completed quests, with automatic retrieval of all pages.
+  1. (Major) Coloring of messages for chat, log and guild log.
+  1. (Major) Added link to message logs to trade with player that sent the message.
+  1. (Major) Relic calculcator additions to display relic defenders total attributes.
+  1. (minor) Fixes for Imp Shield calculator
+  1. (minor) Code cleanup.
+
+## Revision 37 (on Google Code)
+  1. (Major) Relic calculator additions
+  1. (Major) Special handling for Panic guild in relic defenders.
+  1. (Major) Combat group statistics updates.
+  1. (minor) Combat group statistics now include mercenaries.
+
+## Revision 36 (on Google Code)
+  1. (Major) Combat groups display level of leader
+  1. (minor) Caching of member names and ids in lookup array
+
+## Revision 35 (on Google Code)
+  1. (Major) Auto kill is enabled or disabled form the world page.
+  1. (Major) Relic calculator additions
+  1. (Major) Fixes for autokill when no kill is made. Incorporation of any information box data.
+  1. (Major) Added button to message user in guild members list
+  1. (minor) Cleanup findNode code.
+  1. (minor) Cleanup preferences page.
+  1. (minor) Only hide banner if banner exists.
+
+## Revision 34 (on Google Code)
+  1. (minor) Bugfix for auto update
+  1. (minor) Cleanup ajax calls
+
+## Revision 33 (on Google Code)
+  1. (minor) Relic calculator streamlining
+  1. (minor) Page dispatcher (onPageLoad) bugfixes
+
+## Revision 32 (on Google Code)
+  1. (Major) Add links to the drop items pages to immediately sell item in Auction House
+  1. (Major) Check if hunting buffs are on and display message if not.
+  1. (Major) Option to hide banner.
+  1. (Major) Option to hide extra guild info.
+  1. (Major) Option to hide guild avatar (logo).
+  1. (minor) Addition to autokill to parse negative (defeat) values.
+  1. (minor) Guild member list cleanup
+  1. (minor) Cleanup preferences page.
+  1. (minor) Cleanup drop items page.
+
+## Revision 31 (on Google Code)
+  1. (Major) Combat group statistics are automatically displayed on Groups page.
+  1. (minor) Code reorganization
+
+## Revision 30 (on Google Code)
+  1. (minor) Guild member list was always displayed as refreshed
+
+## Revision 29 (on Google Code)
+  1. (minor) Debug code cleanup
+
+## Revision 28 (on Google Code)
+  1. (Major) Auction house now displays item craft and hellforge attributes
+  1. (minor) Detect image server in one point
+
+## Revision 27 (on Google Code)
+  1. (Major) Added fallensword.com (sans www) to domains where FSH works
+  1. (Major) Auto repair each time there's more than one kill.
+  1. (Major) Display looted item if there's one in autokill.
+  1. (Major) Show online members in the report (recall) page.
+  1. (Major) Show links in the drop items page to search item in Auction House.
+  1. (minor) Item coloring is now optional (in drop items page)
+  1. (minor) The player is displayed in green in the guild members list.
+  1. (minor) Cleanup all document.evaluate methods to two functions, findNode and findNodes.
+  1. (minor) Cleanup page dispatcher to incorporate subcommands for all pages
+
+## Revision 26 (on Google Code)
+  1. (minor) removed debug code
+
+## Revision 25 (on Google Code)
+  1. (minor) removed debug code for auto update
+
+## Revision 24 (on Google Code)
+  1. (Major) Auto update functionality
+  1. (Major) Auto kill monsters (optionally) each time you move in the map. Up to 8 monsters can be killed (all that fits in one page), and only standard monsters (no elite, champion etc)
+
+## Revision 23 (on Google Code)
+  1. (Major) Insert link to guild bank in standard bank.
+  1. (minor) Cosmetic updates in guild member list
+  1. (minor) Cache item descriptions (for drop item page).
+  1. (minor) Streamline retrieving object data from GM variables
+  1. (minor) Removed repair all items and go to map links from profile page (redundant)
+  1. (minor) Proper initialization of guild relationship categories.
+
+## Revision 22 (on Google Code)
+  1. (minor) Bugfix for guild member list refreshing
+
+## Revision 21 (on Google Code)
+  1. (minor) Bugfix for guild member list refreshing
+
+## Revision 20 (on Google Code)
+  1. (minor) Bugfix for guild member list refreshing
+
+## Revision 19 (on Google Code)
+  1. (minor) Cosmetic bugfix for guild member list (there's no color named whitLe)
+
+## Revision 18 (on Google Code)
+  1. (Major) Re-added extra link buttons to profile page
+  1. (minor) Streamlined page dispatcher
+  1. (minor) Cosmetic updates in guild members list
+  1. (minor) Guild names are now more robust in parsing
+
+## Revision 17 (on Google Code)
+  1. (Major) Removed extra link buttons from profile page
+
+## Revision 16 (on Google Code)
+  1. (minor) Added numbers to guild members list
+  1. (minor) Re-added extra link buttons to profile page
+  1. (minor) Re-added administrative options
+
+## Revision 15 (on Google Code)
+  1. (Major) Cache guild member list (15 seconds) to prevent hitting the server too often.
+  1. (Major) When guild member list is really refreshed, change the color to a lighter one.
+
+## Revision 14 (on Google Code)
+  1. (minor) Cleanup code
+
+## Revision 13 (on Google Code)
+  1. (minor) Cleanup guild member list code
+  1. (minor) Removed extra link buttons from profile page
+
+## Revision 12 (on Google Code)
+### First published version
+  1. (Major) When viewing the profile of a user, the name color changes to reflect their guild relationship with your own, green for your own guild, yellow for friendly guilds and gray for enemy guilds.
+  1. (Major) Displays a list of all members of the guild that are currently online, when at the world or chat pages. You can directly buff a player from that list.
+  1. (Major) Extra link buttons to profile page (FallenSword Buffing greasemonkey script)
+  1. (Major) Extra link buttons for administrative options (for ranking)
+  1. (Major) When you try to dispose of an item, it retrieves data from the server to find out about the item color, and paints the text of the item with that color. This makes it easy to get rid of e.g. all white (common) items.
+  1. (Major) Preferences page to setup guild names
+
+## Revision 11 (on Google Code) and older
+  1. (Major) Creation of the code.google.com project site.
