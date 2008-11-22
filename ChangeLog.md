@@ -2,6 +2,9 @@
 
 A version by version list of changes made to the script
 
+## Revision 84 (on Google Code) changes
+  1. (minor) Removed border for avatar in profile.
+
 ## Revision 82 (on Google Code) changes
   1. (minor) Removed option to message yourself in the guild list.
 
