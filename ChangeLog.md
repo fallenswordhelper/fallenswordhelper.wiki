@@ -2,6 +2,9 @@
 
 A version by version list of changes made to the script
 
+## Revision 90 (on Google Code) changes
+  1. (minor) Some special characters were not displayed properly. One was rogue and was eliminated, the other one I escape in the text, so it should work now (issue 21 (on Google Code)).
+
 ## Revision 88 (on Google Code) changes
   1. (minor) A level for one quick potion was 0 (issue 21 (on Google Code))
 
