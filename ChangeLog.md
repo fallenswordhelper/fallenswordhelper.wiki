@@ -2,6 +2,13 @@
 
 A version by version list of changes made to the script
 
+## Revision 77 (on Google Code) changes
+### Major
+  1. Added warning message to marketplace if you try and buy FSP for less than 100k or more than 110k
+### Minor
+  1. Added debug messages for recall item functionality as people with FF3 were having trouble with it
+  1. Added commas to the overbid value shown in AH (just to make it easier to read)
+
 ## Revision 75 (on Google Code) changes
 ### Major
   1. Preliminary work for custom potion list
@@ -34,7 +41,7 @@ A version by version list of changes made to the script
 ## Revision 60 (on Google Code) changes
 ### Minor
   1. Fixed some minor typos
-  1. Added text to world summary when auto kill is running to notify you if a shield imp got killed by that particular monster
+  1. Added text to world summary when auto kill is running to notify you if a shield imp got killed by that particular monster issue 7 (on Google Code).
   1. Added a row to the log coloring to make it look a little nicer (well I think it does)
 
 ## Revision 48 (on Google Code) changes
