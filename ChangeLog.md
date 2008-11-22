@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 105 (on Google Code) changes
+  1. (minor) Bugfix for hunting buffs list
+
 ## Revision 102 (on Google Code) changes
   1. (minor) Bugfix for fast recall message not showing
 
