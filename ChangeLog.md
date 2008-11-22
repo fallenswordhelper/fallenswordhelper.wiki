@@ -2,7 +2,7 @@
 
 A version by version list of changes made to the script
 
-## Revision ?? changes
+## Revision 79 (on Google Code) changes
 ### Minor
   1. Fixed a link for the "Join all" button in profile page
 
