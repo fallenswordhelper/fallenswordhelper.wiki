@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 107 (on Google Code) changes
+  1. (minor) More information on the combat report mouseover: Chance buffs activated, level up or down message.
+
 ## Revision 105 (on Google Code) changes
   1. (minor) Bugfix for hunting buffs list
 
