@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 109 (on Google Code) changes
+  1. (Major) More visible combat log (can disable it) that is displayed under the monster list.
+  1. (minor) Removed links to search and sell in auction house from guild locked items (issue 5 (on Google Code))
+
 ## Revision 107 (on Google Code) changes
   1. (minor) More information on the combat report mouseover: Chance buffs activated, level up or down message.
 
