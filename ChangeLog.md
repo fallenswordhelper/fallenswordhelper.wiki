@@ -259,7 +259,7 @@
 ### First published version
   1. (Major) When viewing the profile of a user, the name color changes to reflect their guild relationship with your own, green for your own guild, yellow for friendly guilds and gray for enemy guilds.
   1. (Major) Displays a list of all members of the guild that are currently online, when at the world or chat pages. You can directly buff a player from that list.
-  1. (Major) Extra link buttons to profile page (FallenSword Buffing greasemonkey script)
+  1. (Major) Extra link buttons to profile page (Fallen Sword Buffing greasemonkey script)
   1. (Major) Extra link buttons for administrative options (for ranking)
   1. (Major) When you try to dispose of an item, it retrieves data from the server to find out about the item color, and paints the text of the item with that color. This makes it easy to get rid of e.g. all white (common) items.
   1. (Major) Preferences page to setup guild names
