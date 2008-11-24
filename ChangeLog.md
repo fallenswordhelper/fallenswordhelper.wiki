@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 116 (on Google Code) changes
+  1. (Major) Mouseover the "View Creature" button displays the data that would be retrieved from that page.
+  1. (minor) Settings are now properly initialized, in a function instead of relying to variable naming.
+  1. (minor) Cleanup of findNode function.
+
 ## Revision 109 (on Google Code) changes
   1. (Major) More visible combat log (can disable it) that is displayed under the monster list. Use page up and page down to scroll combat log.
   1. (minor) Removed links to search and sell in auction house from guild locked items (issue 5 (on Google Code)) - bound quest items remain (I don't have any to test)
