@@ -1,7 +1,7 @@
 # A version by version list of changes made to the script
 
 ## Revision 109 (on Google Code) changes
-  1. (Major) More visible combat log (can disable it) that is displayed under the monster list.
+  1. (Major) More visible combat log (can disable it) that is displayed under the monster list. Use page up and page down to scroll combat log.
   1. (minor) Removed links to search and sell in auction house from guild locked items (issue 5 (on Google Code)) - bound quest items remain (I don't have any to test)
 
 ## Revision 107 (on Google Code) changes
