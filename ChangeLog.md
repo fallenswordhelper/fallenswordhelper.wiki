@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 118 (on Google Code) changes
+  1. (minor) Removed debug code.
+
 ## Revision 116 (on Google Code) changes
   1. (Major) Mouseover the "View Creature" button displays the data that would be retrieved from that page.
   1. (minor) Settings are now properly initialized, in a function instead of relying to variable naming.
