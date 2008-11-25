@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 123 (on Google Code)
+  1. (major) added list of buffs the player already has to the bottom of the screen. It is not formatted well, but it is there. Also colored any skills at level 10 or less gray. Any skills the target player already has are green. issue 31 (on Google Code)
+  1. (minor) fixed the calculation for the number of relics held by the defending guild. issue 32 (on Google Code)
+  1. (minor) added a fix for an error I saw (straight return on error), and also removed a duplicate line in the script (didn't cause error, was just duplicate).
+
 ## Revision 121 (on Google Code)
   1. (minor) Optimization for "View Creature" mouseover - don't use when in "kill all" mode.
 
