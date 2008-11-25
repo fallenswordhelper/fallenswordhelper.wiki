@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 121 (on Google Code)
+  1. (minor) Optimization for "View Creature" mouseover - don't use when in "kill all" mode.
+
 ## Revision 118 (on Google Code) changes
   1. (minor) Removed debug code.
 
