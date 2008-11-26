@@ -1,6 +1,9 @@
 # A version by version list of changes made to the script
 
-## Revision 123 (on Google Code)
+## Revision 127 (on Google Code)
+  1. (minor) Added code to fetch buffs to creature evaluation section.
+
+## Revision 125 (on Google Code)
   1. (minor) Fix to quick buff for Shield Imp.
   1. (minor) Initial pass at creature evaluation. Ran out of time so checked in what I have done so far.
   1. (minor) Added note to mouseover for what doesn't work for FF2.
