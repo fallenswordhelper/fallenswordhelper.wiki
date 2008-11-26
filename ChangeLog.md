@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 135 (on Google Code)
+  1. (minor) A bit of browser detection for preferences help.
+
+## Revision 134 (on Google Code)
+  1. (minor) Converted getServer and getImageServer into properties.
+
 ## Revision 132 (on Google Code)
   1. (Major) Inserted character statistics into quick buffs window
   1. (minor) Formatted buff list into a table.
