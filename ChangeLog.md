@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 139 (on Google Code)
+  1. (Minor) Fixed error with relic calculator. Issue 36 (on Google Code)
+  1. (Minor) More updates to the creature evaluator ... just DD, CA and HF to go.
+
 ## Revision 137 (on Google Code)
   1. (Major) Displays calculated one-hit damage required into "View Creature" mousover. Issue 35 (on Google Code)
 
