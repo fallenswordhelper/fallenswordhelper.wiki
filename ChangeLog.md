@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 137 (on Google Code)
+  1. (Major) Displays calculated one-hit damage required into "View Creature" mousover. Issue 35 (on Google Code)
+
 ## Revision 135 (on Google Code)
   1. (minor) A bit of browser detection for preferences help.
 
