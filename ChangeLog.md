@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 130 (on Google Code)
+  1. (minor) Streamlined more settings.
+
 ## Revision 127 (on Google Code)
   1. (minor) Added code to fetch buffs to creature evaluation section.
 
