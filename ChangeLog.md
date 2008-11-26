@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 142 (on Google Code)
+  1. (Minor) More updates to the creature evaluator (DD and HF) ... just CA and KE to go.
+
 ## Revision 139 (on Google Code)
   1. (Minor) Fixed error with relic calculator. Issue 37 (on Google Code)
   1. (Minor) More updates to the creature evaluator ... just DD, CA and HF to go.
