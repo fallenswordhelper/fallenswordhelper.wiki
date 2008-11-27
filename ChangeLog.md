@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 159 (on Google Code)
+  1. (Major) Guild Advisor is now sortable, by clicking on the columns. Click again to reverse direction (issue 40 (on Google Code))
+
 ## Revision 157 (on Google Code)
   1. (minor) Fixes for missing quests
 
