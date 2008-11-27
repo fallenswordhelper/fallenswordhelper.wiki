@@ -1,6 +1,9 @@
 # A version by version list of changes made to the script
 
 ## Revision 148 (on Google Code)
+  1. (Major) Quest book updated to show level and location of quest. Also, if the full quest book is viewed then you can also see quests you might have missed.
+
+## Revision 148 (on Google Code)
   1. (Minor) Fixed bug in auction code that raised error if there were no unended auctions on the auction page.
 
 ## Revision 148 (on Google Code)
