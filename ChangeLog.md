@@ -1,17 +1,20 @@
 # A version by version list of changes made to the script
 
+## Revision 148 (on Google Code)
+  1. (Minor) Apparently KE is included in the profile attack value so no need to calculate for it. Creature evaluator is complete, just needs testing now. issue 3 (on Google Code)
+
 ## Revision 146 (on Google Code)
-  1. (Minor) Fixed bug in the creature evaluator when more than one buff was active.
+  1. (Minor) Fixed bug in the creature evaluator when more than one buff was active. issue 3 (on Google Code)
 
 ## Revision 144 (on Google Code)
-  1. (Minor) More updates to the creature evaluator (CA) ... just KE to go.
+  1. (Minor) More updates to the creature evaluator (CA) ... just KE to go. issue 3 (on Google Code)
 
 ## Revision 142 (on Google Code)
-  1. (Minor) More updates to the creature evaluator (DD and HF) ... just CA and KE to go.
+  1. (Minor) More updates to the creature evaluator (DD and HF) ... just CA and KE to go. issue 3 (on Google Code)
 
 ## Revision 139 (on Google Code)
   1. (Minor) Fixed error with relic calculator. Issue 37 (on Google Code)
-  1. (Minor) More updates to the creature evaluator ... just DD, CA and HF to go.
+  1. (Minor) More updates to the creature evaluator ... just DD, CA and HF to go. issue 3 (on Google Code)
 
 ## Revision 137 (on Google Code)
   1. (Major) Displays calculated one-hit damage required into "View Creature" mousover. Issue 35 (on Google Code)
@@ -30,11 +33,11 @@
   1. (minor) Streamlined more settings.
 
 ## Revision 127 (on Google Code)
-  1. (minor) Added code to fetch buffs to creature evaluation section.
+  1. (minor) Added code to fetch buffs to creature evaluation section. issue 3 (on Google Code)
 
 ## Revision 125 (on Google Code)
   1. (minor) Fix to quick buff for Shield Imp.
-  1. (minor) Initial pass at creature evaluation. Ran out of time so checked in what I have done so far.
+  1. (minor) Initial pass at creature evaluation. Ran out of time so checked in what I have done so far. issue 3 (on Google Code)
   1. (minor) Added note to mouseover for what doesn't work for FF2.
 
 ## Revision 123 (on Google Code)
