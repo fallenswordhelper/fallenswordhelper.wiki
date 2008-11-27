@@ -2,6 +2,7 @@
 
 ## Revision 159 (on Google Code)
   1. (Major) Guild Advisor is now sortable, by clicking on the columns. Click again to reverse direction (issue 40 (on Google Code))
+  1. (minor) Cosmetic changes on combat log report.
 
 ## Revision 157 (on Google Code)
   1. (minor) Fixes for missing quests
