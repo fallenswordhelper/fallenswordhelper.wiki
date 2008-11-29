@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 177 (on Google Code)
+  1. (Minor) Added total bio characters to the update bio screen. issue 44 (on Google Code)
+
 ## Revision 174 (on Google Code)
   1. (Minor) Updated bio counter to count carriage returns as double characters. issue 44 (on Google Code)
 
