@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 169 (on Google Code)
+## Revision 171 (on Google Code)
   1. (Minor) Added a character counter to the bio edit page. Also enbiggened the text area you type into.
 
 ## Revision 169 (on Google Code)
