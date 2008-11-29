@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 164 (on Google Code)
+  1. (Minor) Added sustain level to quick buff screen. Also changed height of the quick buff popup from the main screen menu and changed current buffs to show in 2 columns (to allow for more screen space). issue 39 (on Google Code)
+
 ## Revision 162 (on Google Code)
   1. (minor) Removed fallensword forums from the default sites the script should run on.
 
