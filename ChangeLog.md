@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 169 (on Google Code)
+  1. (Minor) Fix to layout on the world screen for missing buffs text.
+  1. (Minor) Potential fix to hide sell and AH link for bound items.
+
+## Revision 166 (on Google Code)
   1. (Minor) Quest log now shows missing quests before the first one and after the last one. It also shows the next 10 quests for you level after the last one on the page so you can compare with the next page to see missing quests between pages. issue 42 (on Google Code)
 
 ## Revision 164 (on Google Code)
