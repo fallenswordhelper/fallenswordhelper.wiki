@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 174 (on Google Code)
+  1. (Minor) Updated bio counter to count carriage returns as double characters.
+
 ## Revision 171 (on Google Code)
   1. (Minor) Added a character counter to the bio edit page. Also enbiggened the text area you type into.
 
