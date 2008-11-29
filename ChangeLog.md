@@ -1,5 +1,7 @@
 # A version by version list of changes made to the script
 
+  1. (Minor) Quest log now shows missing quests before the first one and after the last one. It also shows the next 10 quests for you level after the last one on the page so you can compare with the next page to see missing quests between pages. issue 42 (on Google Code)
+
 ## Revision 164 (on Google Code)
   1. (Minor) Added sustain level to quick buff screen. Also changed height of the quick buff popup from the main screen menu and changed current buffs to show in 2 columns (to allow for more screen space). issue 39 (on Google Code)
 
