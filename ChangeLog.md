@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 179 (on Google Code)
+  1. (Minor) Fix for bound items so they do not show up for AH or sell. issue 5 (on Google Code)
+
 ## Revision 177 (on Google Code)
   1. (Minor) Added total bio characters to the update bio screen. issue 44 (on Google Code)
 
