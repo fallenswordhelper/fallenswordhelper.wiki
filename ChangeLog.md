@@ -1,10 +1,10 @@
 # A version by version list of changes made to the script
 
 ## Revision 174 (on Google Code)
-  1. (Minor) Updated bio counter to count carriage returns as double characters.
+  1. (Minor) Updated bio counter to count carriage returns as double characters. issue 44 (on Google Code)
 
 ## Revision 171 (on Google Code)
-  1. (Minor) Added a character counter to the bio edit page. Also enbiggened the text area you type into.
+  1. (Minor) Added a character counter to the bio edit page. Also enbiggened the text area you type into. issue 44 (on Google Code)
 
 ## Revision 169 (on Google Code)
   1. (Minor) Fix to layout on the world screen for missing buffs text.
