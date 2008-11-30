@@ -1,8 +1,8 @@
 # A version by version list of changes made to the script
 
 ## Revision 184 (on Google Code)
-  1. (Minor) Shrunk down some long lines to hopefully avoid the binary problem.
-  1. (Minor) Added coloring to the bio character checker to indicate if you go over your max allowable (red color)
+  1. (Minor) Shrunk down some long lines to hopefully avoid the binary problem. issue 46 (on Google Code)
+  1. (Minor) Added coloring to the bio character checker to indicate if you go over your max allowable (red color) issue 44 (on Google Code)
 
 ## Revision 179 (on Google Code)
   1. (Minor) Fix for bound items so they do not show up for AH or sell. issue 5 (on Google Code)
