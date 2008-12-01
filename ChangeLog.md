@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 195 (on Google Code)
+  1. (Minor) Fix for Auction House to show the craft level and forge level of the item in the AH.
+
 ## Revision 193 (on Google Code)
   1. (Minor) Fix for issue 30 (on Google Code). Removing a space next to next gain broke the fallen sword addon. So removed this previous fix to ensure that the add still works.
 
