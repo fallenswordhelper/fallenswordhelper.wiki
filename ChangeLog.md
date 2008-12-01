@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 193 (on Google Code)
+  1. (Minor) Fix for issue 30 (on Google Code). Removing a space next to next gain broke the fallen sword addon. So removed this previous fix to ensure that the add still works.
+
 ## Revision 189 (on Google Code)
   1. (minor) Added note to quest book to indicate that if errors are found in the missing quests functionality to report it on the google code page.
   1. (minor) Added a buff link to the chat page.
