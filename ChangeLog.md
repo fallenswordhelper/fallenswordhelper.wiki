@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 197 (on Google Code)
+  1. (Minor) Added Wither potions to the quick search.
+
 ## Revision 195 (on Google Code)
   1. (Minor) Fix for Auction House to show the craft level and forge level of the item in the AH.
 
