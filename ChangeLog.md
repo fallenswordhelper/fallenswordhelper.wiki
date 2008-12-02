@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 219 (on Google Code)
+  1. (Minor) issue 81 (on Google Code). Fix for realm page when moving around the world.
+
 ## Revision 217 (on Google Code)
   1. (Minor) issue 75 (on Google Code). Fix for error shows up on login screen.
 
