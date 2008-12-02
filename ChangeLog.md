@@ -1,5 +1,13 @@
 # A version by version list of changes made to the script
 
+## Revision 213 (on Google Code)
+  1. (Minor) Added debug flag for hiding debug messages when they are not required (meant for developers only).
+  1. (Minor) issue 65 (on Google Code). Fixed code so it does not run on the create auction screen.
+  1. (Minor) issue 66 (on Google Code). Fixed code so it does not run if playerID is not found (i.e. for blank player name). Sustain query will still run though.
+  1. (Minor) issue 67 (on Google Code). Added option to turn off the guild Online list as requested.
+  1. (Minor) issue 62 (on Google Code). Fixed the quest that was showing up incorrectly. The quest name shown by HCS has an extra space so I added one to our static list. It should no longer show up.
+  1. (Minor) Fixed some instances of cursor setting that were specified incorrectly.
+
 ## Revision 210 (on Google Code)
   1. (Major) Removed quick kill all functionality.
   1. (minor) Fixed medal guide menu.
