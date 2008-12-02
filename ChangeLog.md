@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 210 (on Google Code)
+  1. (Major) Removed quick kill all functionality.
+  1. (minor) Fixed medal guide menu.
+  1. (minor) Fixed quickbuff.
+
 ## Revision 209 (on Google Code)
   1. (minor) Added link for medal guide.
 
