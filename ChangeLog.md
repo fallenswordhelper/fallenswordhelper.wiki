@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 217 (on Google Code)
+  1. (Minor) issue 75 (on Google Code). Fix for error shows up on login screen.
+
 ## Revision 215 (on Google Code)
   1. (Minor) issue 71 (on Google Code). Added extra space to our static list of quests to fix HCS error.
   1. (Minor) issue 73 (on Google Code). Fixed error on AH preferences page.
