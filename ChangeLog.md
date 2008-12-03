@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 227 (on Google Code)
+  1. (Major) issue 26 (on Google Code). Saved combat logs are now easy to copy and process with any external program.
+
 ## Revision 225 (on Google Code)
   1. (Major) issue 69 (on Google Code). Instant Portal to Krul button added to world screen with warning when clicked.
   1. (Minor) issue 84 (on Google Code). Tidied up Fury Caster so that it doesn't add an extra call to the server.
