@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 233 (on Google Code)
+  1. (Minor) issue 68 (on Google Code). Counter for guild history the same as on the update bio screen.
+  1. (Minor) issue 72 (on Google Code). Update so that quests with double spaces will not show up incorrectly. Also fixed two quests where the name is changed from that on the screen.
+
 ## Revision 231 (on Google Code)
   1. (minor) Fixed issue 70 (on Google Code), chat is no longer moved to the end when guild list is disabled.
 
