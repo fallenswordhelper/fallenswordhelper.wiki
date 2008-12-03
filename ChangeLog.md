@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 239 (on Google Code)
+  1. (Minor) Crude but effective Quick Plant Search added. issue 80 (on Google Code).
+
 ## Revision 237 (on Google Code)
   1. (Minor) issue 51 (on Google Code). Fix for DD damage bonus %. Typo.
 
