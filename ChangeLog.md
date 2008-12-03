@@ -1,22 +1,25 @@
 # A version by version list of changes made to the script
 
+## Revision 221 (on Google Code)
+  1. (Major) issue 26 (on Google Code). Added option to save combat logs and retrieve them from a new page.
+
 ## Revision 219 (on Google Code)
-  1. (Minor) issue 81 (on Google Code). Fix for realm page when moving around the world.
+  1. (minor) issue 81 (on Google Code). Fix for realm page when moving around the world.
 
 ## Revision 217 (on Google Code)
-  1. (Minor) issue 75 (on Google Code). Fix for error shows up on login screen.
+  1. (minor) issue 75 (on Google Code). Fix for error shows up on login screen.
 
 ## Revision 215 (on Google Code)
-  1. (Minor) issue 71 (on Google Code). Added extra space to our static list of quests to fix HCS error.
-  1. (Minor) issue 73 (on Google Code). Fixed error on AH preferences page.
+  1. (minor) issue 71 (on Google Code). Added extra space to our static list of quests to fix HCS error.
+  1. (minor) issue 73 (on Google Code). Fixed error on AH preferences page.
 
 ## Revision 213 (on Google Code)
-  1. (Minor) Added debug flag for hiding debug messages when they are not required (meant for developers only).
-  1. (Minor) issue 65 (on Google Code). Fixed code so it does not run on the create auction screen.
-  1. (Minor) issue 66 (on Google Code). Fixed code so it does not run if playerID is not found (i.e. for blank player name). Sustain query will still run though.
-  1. (Minor) issue 67 (on Google Code). Added option to turn off the guild Online list as requested.
-  1. (Minor) issue 62 (on Google Code). Fixed the quest that was showing up incorrectly. The quest name shown by HCS has an extra space so I added one to our static list. It should no longer show up.
-  1. (Minor) Fixed some instances of cursor setting that were specified incorrectly.
+  1. (minor) Added debug flag for hiding debug messages when they are not required (meant for developers only).
+  1. (minor) issue 65 (on Google Code). Fixed code so it does not run on the create auction screen.
+  1. (minor) issue 66 (on Google Code). Fixed code so it does not run if playerID is not found (i.e. for blank player name). Sustain query will still run though.
+  1. (minor) issue 67 (on Google Code). Added option to turn off the guild Online list as requested.
+  1. (minor) issue 62 (on Google Code). Fixed the quest that was showing up incorrectly. The quest name shown by HCS has an extra space so I added one to our static list. It should no longer show up.
+  1. (minor) Fixed some instances of cursor setting that were specified incorrectly.
 
 ## Revision 210 (on Google Code)
   1. (Major) Removed quick kill all functionality.
