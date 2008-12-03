@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 231 (on Google Code)
+  1. (minor) Fixed issue 70 (on Google Code), chat is no longer moved to the end when guild list is disabled.
+
 ## Revision 229 (on Google Code)
   1. (minor) Moved inventory manager to its own menu (not working yet).
 
