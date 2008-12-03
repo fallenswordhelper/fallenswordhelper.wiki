@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 229 (on Google Code)
+  1. (minor) Moved inventory manager to its own menu (not working yet).
+
 ## Revision 227 (on Google Code)
   1. (Major) issue 26 (on Google Code). Saved combat logs are now easy to copy and process with any external program.
 
