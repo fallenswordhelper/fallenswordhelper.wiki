@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 237 (on Google Code)
+  1. (Minor) issue 51 (on Google Code). Fix for DD damage bonus %. Typo.
+
 ## Revision 235 (on Google Code)
   1. (Minor) issue 51 (on Google Code). Added kill streak to the world screen if DD buff is active.
   1. (Minor) issue 92 (on Google Code). Minor error on log screen if player has no guild.
