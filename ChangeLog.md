@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 223 (on Google Code)
+  1. (Minor) Added new potions. issue 78 (on Google Code). Will not add any more potions - hopefully customizable functionality will be done sometime.
+  1. (Minor) Added link for Secure Trade to player on profile screen. issue 82 (on Google Code).
+  1. (Minor) Added Fury Caster Level to quick buff screen. issue 77 (on Google Code).
+
 ## Revision 221 (on Google Code)
   1. (Major) issue 26 (on Google Code). Added option to save combat logs and retrieve them from a new page.
 
