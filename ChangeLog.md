@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 225 (on Google Code)
+  1. (Major) issue 69 (on Google Code). Instant Portal to Krul button added to world screen with warning when clicked.
+  1. (Minor) issue 84 (on Google Code). Tidied up Fury Caster so that it doesn't add an extra call to the server.
+
 ## Revision 223 (on Google Code)
   1. (Minor) Added new potions. issue 78 (on Google Code). Will not add any more potions - hopefully customizable functionality will be done sometime.
   1. (Minor) Added link for Secure Trade to player on profile screen. issue 82 (on Google Code).
