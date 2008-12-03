@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 235 (on Google Code)
+  1. (Minor) issue 51 (on Google Code). Added kill streak to the world screen if DD buff is active.
+  1. (Minor) issue 92 (on Google Code). Minor error on log screen if player has no guild.
+
 ## Revision 233 (on Google Code)
   1. (Minor) issue 68 (on Google Code). Counter for guild history the same as on the update bio screen.
   1. (Minor) issue 72 (on Google Code). Update so that quests with double spaces will not show up incorrectly. Also fixed two quests where the name is changed from that on the screen.
