@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 251 (on Google Code)
+  1. (minor) Fixed "Extinguish  the Lights" in the quest list (issue 72 (on Google Code))
+
 ## Revision 249 (on Google Code)
   1. (minor) Added secure trade on the list of actions you can do to a player in the logs.
 
