@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 247 (on Google Code)
+  1. (Major) New functionality to be able to move from the map (by using the normal keyboard shortcuts)
+
 ## Revision 245 (on Google Code)
   1. (minor) Fixed potential problem with auto update using cached values
   1. (minor) Fixed potential problem with alternate log (issue 26 (on Google Code))
