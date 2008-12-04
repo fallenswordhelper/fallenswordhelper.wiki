@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 241 (on Google Code)
+  1. (Major) issue 91 (on Google Code). Bio and History editors now have preview panes as you type.
+
 ## Revision 239 (on Google Code)
   1. (Minor) Crude but effective Quick Plant Search added. issue 80 (on Google Code).
 
