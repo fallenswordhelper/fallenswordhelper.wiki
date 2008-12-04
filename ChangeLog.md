@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 245 (on Google Code)
+  1. (minor) Fixed potential problem with auto update using cached values
+  1. (minor) Fixed potential problem with alternate log (issue 26 (on Google Code))
+  1. (minor) Fixed problem with ranking players with an id with less than 5 digits (issue 86 (on Google Code))
+
 ## Revision 243 (on Google Code)
   1. (Major) Fixed problem with auto update.
 
