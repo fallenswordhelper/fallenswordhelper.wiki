@@ -1,21 +1,24 @@
 # A version by version list of changes made to the script
 
+## Revision 243 (on Google Code)
+  1. (Major) Fixed problem with auto update.
+
 ## Revision 241 (on Google Code)
   1. (Major) issue 91 (on Google Code). Bio and History editors now have preview panes as you type.
 
 ## Revision 239 (on Google Code)
-  1. (Minor) Crude but effective Quick Plant Search added. issue 80 (on Google Code).
+  1. (minor) Crude but effective Quick Plant Search added. issue 80 (on Google Code).
 
 ## Revision 237 (on Google Code)
-  1. (Minor) issue 51 (on Google Code). Fix for DD damage bonus %. Typo.
+  1. (minor) issue 51 (on Google Code). Fix for DD damage bonus %. Typo.
 
 ## Revision 235 (on Google Code)
-  1. (Minor) issue 51 (on Google Code). Added kill streak to the world screen if DD buff is active.
-  1. (Minor) issue 92 (on Google Code). Minor error on log screen if player has no guild.
+  1. (minor) issue 51 (on Google Code). Added kill streak to the world screen if DD buff is active.
+  1. (minor) issue 92 (on Google Code). Minor error on log screen if player has no guild.
 
 ## Revision 233 (on Google Code)
-  1. (Minor) issue 68 (on Google Code). Counter for guild history the same as on the update bio screen.
-  1. (Minor) issue 72 (on Google Code). Update so that quests with double spaces will not show up incorrectly. Also fixed two quests where the name is changed from that on the screen.
+  1. (minor) issue 68 (on Google Code). Counter for guild history the same as on the update bio screen.
+  1. (minor) issue 72 (on Google Code). Update so that quests with double spaces will not show up incorrectly. Also fixed two quests where the name is changed from that on the screen.
 
 ## Revision 231 (on Google Code)
   1. (minor) Fixed issue 70 (on Google Code), chat is no longer moved to the end when guild list is disabled.
@@ -28,12 +31,12 @@
 
 ## Revision 225 (on Google Code)
   1. (Major) issue 69 (on Google Code). Instant Portal to Krul button added to world screen with warning when clicked.
-  1. (Minor) issue 84 (on Google Code). Tidied up Fury Caster so that it doesn't add an extra call to the server.
+  1. (minor) issue 84 (on Google Code). Tidied up Fury Caster so that it doesn't add an extra call to the server.
 
 ## Revision 223 (on Google Code)
-  1. (Minor) Added new potions. issue 78 (on Google Code). Will not add any more potions - hopefully customizable functionality will be done sometime.
-  1. (Minor) Added link for Secure Trade to player on profile screen. issue 82 (on Google Code).
-  1. (Minor) Added Fury Caster Level to quick buff screen. issue 77 (on Google Code).
+  1. (minor) Added new potions. issue 78 (on Google Code). Will not add any more potions - hopefully customizable functionality will be done sometime.
+  1. (minor) Added link for Secure Trade to player on profile screen. issue 82 (on Google Code).
+  1. (minor) Added Fury Caster Level to quick buff screen. issue 77 (on Google Code).
 
 ## Revision 221 (on Google Code)
   1. (Major) issue 26 (on Google Code). Added option to save combat logs and retrieve them from a new page.
