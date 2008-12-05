@@ -1,5 +1,13 @@
 # A version by version list of changes made to the script
 
+## Revision 257 (on Google Code)
+  1. (Minor) issue 100 (on Google Code). world screen updates happen on visit to blacksmith for repairs.
+  1. (Minor) issue 51 (on Google Code). Fix to only check for kill streak if your imp disappears or if you have no imp and your damage bonus is less than 20%.
+  1. (Minor) issue 49 (on Google Code). Added forward and back arrorws to top of auction screen. Also added element to allow you to hide auction text.
+  1. (Minor) issue 64 (on Google Code). Added links to quest manager screen (for quests you have).
+  1. (Minor) issue 69 (on Google Code). Added debug messages to help fix instant portal to krul.
+  1. (Minor) Added extra &lt;br&gt; to the auction house screen to help avoid clicking bid link when trying to click on prev bidder name.
+
 ## Revision 255 (on Google Code)
   1. (minor) Added an icon to quest manager for missings quests, and used the option to hide completed quests.
 
