@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 265 (on Google Code)
+  1. (minor) Added guild store to inventory manager.
+
 ## Revision 263 (on Google Code)
   1. (Major) New feature: Inventory Manager. Displays all items worn or in backpack with their respective bonuses (attack, defense, damage, armor)
 
