@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 269 (on Google Code)
+  1. (Major) Separated inventory manager into two parts. A personal inventory manager and a guild inventory manager. I could see that players that belong to large guilds would have issues with the way the old implementation worked. It still needs tweaks (sorts, more data, etc), but it is getting there.
+
 ## Revision 267 (on Google Code)
   1. (Minor) Update for Inventory Manager. issue 116 (on Google Code) where empty bags and bags with just potions or quest items were not being processed properly. Also fixed it so some error messages shouldn't happen erroneously.
   1. (Minor) Fix for the double spaces in the quest manager and links to fallenswordguide.
