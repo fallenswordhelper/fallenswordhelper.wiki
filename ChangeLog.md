@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 261 (on Google Code)
+  1. (Minor) issue 69 (on Google Code). I think I might have fixed this now. It now saves your special link on the preferences page and uses it on the world page.
+  1. (Minor) issue 102 (on Google Code). Added link to Fallen Sword Guide.
+  1. (Minor) issue 106 (on Google Code). Updated code so it only checks for allies/enemies total updates when you visit the point screen. Saves a page fetch.
+
 ## Revision 257 (on Google Code)
   1. (Minor) issue 100 (on Google Code). world screen updates happen on visit to blacksmith for repairs.
   1. (Minor) issue 51 (on Google Code). Fix to only check for kill streak if your imp disappears or if you have no imp and your damage bonus is less than 20%.
