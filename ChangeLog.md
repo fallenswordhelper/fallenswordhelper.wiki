@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 279 (on Google Code)
+  1. (Minor) Fix for guild inventory if you haven't already retrieved guild data. issue 127 (on Google Code) .
+
 ## Revision 277 (on Google Code)
   1. (Minor) issue 127 (on Google Code). Added counter of guild items to guild inventory page.
   1. (Minor) issue 121 (on Google Code). Added link to wiki site to quest manager.
