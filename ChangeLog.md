@@ -1,7 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 275 (on Google Code)
+  1. (minor) Fixed problem with AH paging
+
 ## Revision 273 (on Google Code)
-  1. (Minor) Added sorting for both inventory managers. issue 118 (on Google Code).
+  1. (minor) Added sorting for both inventory managers. issue 118 (on Google Code).
 
 ## Revision 271 (on Google Code)
   1. (minor) issue 114 (on Google Code). Added go to first and last page in AH.
