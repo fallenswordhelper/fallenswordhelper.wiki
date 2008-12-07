@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 277 (on Google Code)
+  1. (Minor) issue 127 (on Google Code). Added counter of guild items to guild inventory page.
+  1. (Minor) issue 121 (on Google Code). Added link to wiki site to quest manager.
+  1. (Minor) issue 120 (on Google Code). Prevent double relic or group stats by hiding button after use.
+  1. (Minor) issue 128 (on Google Code). added onmouseover, forge level and craft level to the personal and guild inventory managers.
+
 ## Revision 275 (on Google Code)
   1. (minor) Fixed problem with AH paging
 
