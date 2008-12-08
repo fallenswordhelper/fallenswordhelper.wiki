@@ -1,16 +1,19 @@
 # A version by version list of changes made to the script
 
+## Revision 283 (on Google Code)
+  1. (minor) Fixed XSS bug on chat.
+
 ## Revision 281 (on Google Code)
-  1. (Minor) issue 129 (on Google Code). Added Online status checker for top 250 players. Checks each of the guilds on the page to fetch which players are online and then adds the online icon from the guild page to the top 250 page. You have to press a button to trigger it. Takes a few seconds (5-10ish) but not too bad.
+  1. (minor) issue 129 (on Google Code). Added Online status checker for top 250 players. Checks each of the guilds on the page to fetch which players are online and then adds the online icon from the guild page to the top 250 page. You have to press a button to trigger it. Takes a few seconds (5-10ish) but not too bad.
 
 ## Revision 279 (on Google Code)
-  1. (Minor) Fix for guild inventory if you haven't already retrieved guild data. issue 127 (on Google Code) .
+  1. (minor) Fix for guild inventory if you haven't already retrieved guild data. issue 127 (on Google Code) .
 
 ## Revision 277 (on Google Code)
-  1. (Minor) issue 127 (on Google Code). Added counter of guild items to guild inventory page.
-  1. (Minor) issue 121 (on Google Code). Added link to wiki site to quest manager.
-  1. (Minor) issue 120 (on Google Code). Prevent double relic or group stats by hiding button after use.
-  1. (Minor) issue 128 (on Google Code). added onmouseover, forge level and craft level to the personal and guild inventory managers.
+  1. (minor) issue 127 (on Google Code). Added counter of guild items to guild inventory page.
+  1. (minor) issue 121 (on Google Code). Added link to wiki site to quest manager.
+  1. (minor) issue 120 (on Google Code). Prevent double relic or group stats by hiding button after use.
+  1. (minor) issue 128 (on Google Code). added onmouseover, forge level and craft level to the personal and guild inventory managers.
 
 ## Revision 275 (on Google Code)
   1. (minor) Fixed problem with AH paging
