@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 294 (on Google Code)
+  1. (Minor) Fix for script if FS box is hidden. (issue 137 (on Google Code))
+  1. (Minor) Fix for quick buff if New box is hidden. (issue 138 (on Google Code))
+
 ## Revision 292 (on Google Code)
   1. (minor) Fixed wording for administrative options help (issue 130 (on Google Code)).
 
