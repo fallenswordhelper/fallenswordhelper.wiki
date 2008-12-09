@@ -1,10 +1,14 @@
 # A version by version list of changes made to the script
 
+## Revision 292 (on Google Code)
+  1. (minor) Fixed wording for administrative options help (issue 130 (on Google Code)).
+
 ## Revision 290 (on Google Code)
-  1. (Major) Added option to remove "new?" box (to gain some space) (issue 123 (on Google Code)).
+  1. (minor) Added option to remove "new?" box (to gain some space) (issue 123 (on Google Code)).
 
 ## Revision 288 (on Google Code)
-  1. (Major) Added option to move the FSbox on the left (for higher visibility).
+  1. (minor) Added option to move the FSbox on the left (for higher visibility).
+  1. (minor) Added option to remove hunting buffs (just enter an empty value to the hunting buffs preference).
 
 ## Revision 286 (on Google Code)
   1. (minor) issue 101 (on Google Code). Fixed it so that player should color correctly every time on the world screen ... let me know if anyone sees different.
