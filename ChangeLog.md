@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 286 (on Google Code)
+  1. (Minor) issue 101 (on Google Code). Fixed it so that player should color correctly every time on the world screen ... let me know if anyone sees different.
+  1. (Minor) issue 72 (on Google Code). Finally fixed the quests with the double spaces? Time will tell. Let me know if anyone sees any errors.
+  1. (Minor) issue 134 (on Google Code). Fixed kill streak counter on world screen and tested it while hunting.
+
 ## Revision 283 (on Google Code)
   1. (minor) Fixed XSS bug on chat.
 
