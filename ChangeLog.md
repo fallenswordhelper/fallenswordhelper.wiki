@@ -1,13 +1,16 @@
 # A version by version list of changes made to the script
 
+## Revision 298 (on Google Code)
+  1. (minor) Hunting buffs are now enabled/disabled with a checkbox, so you can keep your settings (issue 90 (on Google Code)).
+
 ## Revision 296 (on Google Code)
-  1. (Minor) issue 136 (on Google Code). Fix to fury caster. Grabs the value from your profile rather than looking at the level of the Fury Shrine in your guild.
-  1. (Minor) Set the default for the log coloring to true (because I think it is cool and I think many are missing out on this cool function).
-  1. (Minor) Added a control to the Profile>Manage and Guild>Manage page to enable players to turn off the AH and Sell links on this page. Can't find the issue for this one though.
+  1. (minor) issue 136 (on Google Code). Fix to fury caster. Grabs the value from your profile rather than looking at the level of the Fury Shrine in your guild.
+  1. (minor) Set the default for the log coloring to true (because I think it is cool and I think many are missing out on this cool function).
+  1. (minor) Added a control to the Profile>Manage and Guild>Manage page to enable players to turn off the AH and Sell links on this page. Can't find the issue for this one though.
 
 ## Revision 294 (on Google Code)
-  1. (Minor) Fix for script if FS box is hidden. (issue 137 (on Google Code))
-  1. (Minor) Fix for quick buff if New box is hidden. (issue 138 (on Google Code))
+  1. (minor) Fix for script if FS box is hidden. (issue 137 (on Google Code))
+  1. (minor) Fix for quick buff if New box is hidden. (issue 138 (on Google Code))
 
 ## Revision 292 (on Google Code)
   1. (minor) Fixed wording for administrative options help (issue 130 (on Google Code)).
