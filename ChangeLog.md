@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 300 (on Google Code)
+  1. (minor) Addition to credits.
+
 ## Revision 298 (on Google Code)
   1. (minor) Hunting buffs are now enabled/disabled with a checkbox, so you can keep your settings (issue 90 (on Google Code)).
 
