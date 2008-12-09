@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 288 (on Google Code)
+  1. (minor) Added option to move the FSbox on the left (for higher visibility).
+
 ## Revision 286 (on Google Code)
   1. (Minor) issue 101 (on Google Code). Fixed it so that player should color correctly every time on the world screen ... let me know if anyone sees different.
   1. (Minor) issue 72 (on Google Code). Finally fixed the quests with the double spaces? Time will tell. Let me know if anyone sees any errors.
