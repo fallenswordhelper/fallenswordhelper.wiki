@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 302 (on Google Code)
+  1. (Minor) Removed the injectDropItemsAuction function and merged its functions in to injectDropItems. There was no reasons to have this split.
+  1. (Minor) Added functionality to check all items of the same type. issue 103 (on Google Code).
+  1. (Minor) Fixed inventory manager if you have more than one backpack. issue 132 (on Google Code).
+  1. (Minor) Added indicator of the min join level you have set for you groups on the group page. issue 131 (on Google Code).
+
 ## Revision 300 (on Google Code)
   1. (minor) Addition to credits.
 
