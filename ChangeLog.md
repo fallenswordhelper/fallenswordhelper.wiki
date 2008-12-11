@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 304 (on Google Code)
+  1. (Minor) Fixed bug if target had Summon Shield Imp on for the Quick buff menu.
+  1. (Minor) Defaulted the links in the drop item section to on.
+
 ## Revision 302 (on Google Code)
   1. (Minor) Removed the injectDropItemsAuction function and merged its functions in to injectDropItems. There was no reasons to have this split.
   1. (Minor) Added functionality to check all items of the same type. issue 103 (on Google Code).
