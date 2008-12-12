@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## r306 (on Google Code)
+  1. (Minor) issue 146 (on Google Code). Added option to remove instant portal from world screen.
+  1. (Minor) issue 148 (on Google Code). Added option to remove Quick Kill options from world screen.
+
 ## Revision 304 (on Google Code)
   1. (Minor) Fixed bug if target had Summon Shield Imp on for the Quick buff menu.
   1. (Minor) Defaulted the links in the drop item section to on.
