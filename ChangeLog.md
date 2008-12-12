@@ -1,6 +1,10 @@
 # A version by version list of changes made to the script
 
 ## Revision 308 (on Google Code)
+  1. (minor) Streamlined default initial settings.
+  1. (Major) Added option to hide individual quests, configurabe from preferences. Issue 105 (on Google Code).
+
+## Revision 308 (on Google Code)
   1. (minor) Added HTTP referred to all asynchronous XMLHTTP, so that HCS can have more correct statistics.
 
 ## Revision 306 (on Google Code)
