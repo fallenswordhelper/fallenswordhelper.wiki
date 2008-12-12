@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 312 (on Google Code)
+  1. (Major) issue 152 (on Google Code). Added recipe manager along with options to hide recipes.
+  1. (Minor) issue 153 (on Google Code). Fixed mouseover in AH saying "auctionTable".
+
 ## Revision 308 (on Google Code)
   1. (minor) Streamlined default initial settings.
   1. (Major) Added option to hide individual quests, configurabe from preferences. Issue 105 (on Google Code).
