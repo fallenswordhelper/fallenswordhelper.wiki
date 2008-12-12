@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 314 (on Google Code)
+  1. (Minor) issue 150 (on Google Code). Hiding buffs from quick buff window ...anything lower than 75 will be grayed, other than CA and QF.
+  1. (Minor) issue 151 (on Google Code). Included item name as secondary sort
+  1. (Minor) issue 153 (on Google Code). Fixed auctionTable mouseover  ... again.
+
 ## Revision 312 (on Google Code)
   1. (Major) issue 152 (on Google Code). Added recipe manager along with options to hide recipes.
   1. (Minor) issue 153 (on Google Code). Fixed mouseover in AH saying "auctionTable".
