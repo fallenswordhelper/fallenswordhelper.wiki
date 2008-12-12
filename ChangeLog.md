@@ -1,18 +1,21 @@
 # A version by version list of changes made to the script
 
-## r306 (on Google Code)
-  1. (Minor) issue 146 (on Google Code). Added option to remove instant portal from world screen.
-  1. (Minor) issue 148 (on Google Code). Added option to remove Quick Kill options from world screen.
+## Revision 308 (on Google Code)
+  1. (minor) Added HTTP referred to all asynchronous XMLHTTP, so that HCS can have more correct statistics.
+
+## Revision 306 (on Google Code)
+  1. (minor) issue 146 (on Google Code). Added option to remove instant portal from world screen.
+  1. (minor) issue 148 (on Google Code). Added option to remove Quick Kill options from world screen.
 
 ## Revision 304 (on Google Code)
-  1. (Minor) Fixed bug if target had Summon Shield Imp on for the Quick buff menu.
-  1. (Minor) Defaulted the links in the drop item section to on.
+  1. (minor) Fixed bug if target had Summon Shield Imp on for the Quick buff menu.
+  1. (minor) Defaulted the links in the drop item section to on.
 
 ## Revision 302 (on Google Code)
-  1. (Minor) Removed the injectDropItemsAuction function and merged its functions in to injectDropItems. There was no reasons to have this split.
-  1. (Minor) Added functionality to check all items of the same type. issue 103 (on Google Code).
-  1. (Minor) Fixed inventory manager if you have more than one backpack. issue 132 (on Google Code).
-  1. (Minor) Added indicator of the min join level you have set for you groups on the group page. issue 131 (on Google Code).
+  1. (minor) Removed the injectDropItemsAuction function and merged its functions in to injectDropItems. There was no reasons to have this split.
+  1. (minor) Added functionality to check all items of the same type. issue 103 (on Google Code).
+  1. (minor) Fixed inventory manager if you have more than one backpack. issue 132 (on Google Code).
+  1. (minor) Added indicator of the min join level you have set for you groups on the group page. issue 131 (on Google Code).
 
 ## Revision 300 (on Google Code)
   1. (minor) Addition to credits.
