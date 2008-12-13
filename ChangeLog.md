@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 316 (on Google Code)
+  1. (Minor) Bug fix for when player has a number as part of their name.
+
 ## Revision 314 (on Google Code)
   1. (Minor) issue 150 (on Google Code). Hiding buffs from quick buff window ...anything lower than 75 will be grayed, other than CA and QF.
   1. (Minor) issue 151 (on Google Code). Included item name as secondary sort
