@@ -1,7 +1,7 @@
 # A version by version list of changes made to the script
 
 ## Revision 318 (on Google Code)
-  1. (Major) Added next level calculator, based only on level gain. (issue ??)
+  1. (Major) Added next level calculator, based only on level gain. (issue 15 (on Google Code))
   1. (minor) Fixed error for upper "go to page" control not working in auction house (issue 144 (on Google Code))
   1. (minor) Aesthetic fix for quick kill style in the world page, when it is set to off.
   1. (minor) Standardized the date formatting.
