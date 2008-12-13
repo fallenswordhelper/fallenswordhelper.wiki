@@ -1,16 +1,22 @@
 # A version by version list of changes made to the script
 
+## Revision 318 (on Google Code)
+  1. (Major) Added next level calculator, based only on level gain. (issue ??)
+  1. (minor) Fixed error for upper "go to page" control not working in auction house (issue ???)
+  1. (minor) Aesthetic fix for quick kill style in the world page, when it is set to off.
+  1. (minor) Standardized the date formatting.
+
 ## Revision 316 (on Google Code)
-  1. (Minor) Bug fix for when player has a number as part of their name.
+  1. (minor) Bug fix for when player has a number as part of their name.
 
 ## Revision 314 (on Google Code)
-  1. (Minor) issue 150 (on Google Code). Hiding buffs from quick buff window ...anything lower than 75 will be grayed, other than CA and QF.
-  1. (Minor) issue 151 (on Google Code). Included item name as secondary sort
-  1. (Minor) issue 153 (on Google Code). Fixed auctionTable mouseover  ... again.
+  1. (minor) issue 150 (on Google Code). Hiding buffs from quick buff window ...anything lower than 75 will be grayed, other than CA and QF.
+  1. (minor) issue 151 (on Google Code). Included item name as secondary sort
+  1. (minor) issue 153 (on Google Code). Fixed auctionTable mouseover  ... again.
 
 ## Revision 312 (on Google Code)
   1. (Major) issue 152 (on Google Code). Added recipe manager along with options to hide recipes.
-  1. (Minor) issue 153 (on Google Code). Fixed mouseover in AH saying "auctionTable".
+  1. (minor) issue 153 (on Google Code). Fixed mouseover in AH saying "auctionTable".
 
 ## Revision 308 (on Google Code)
   1. (minor) Streamlined default initial settings.
