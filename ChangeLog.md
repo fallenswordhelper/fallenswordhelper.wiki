@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 327 (on Google Code)
+  1. (minor) Fix to prevent sending a message to chat multiple times.
+
 ## Revision 325 (on Google Code)
   1. (Major) Added AH search for relevant plant from inventing screen.
 
