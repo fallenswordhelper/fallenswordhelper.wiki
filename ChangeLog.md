@@ -1,7 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 325 (on Google Code)
+  1. (Major) Added AH search for relevant plant from inventing screen.
+
 ## Revision 320 (on Google Code)
-  1. (Minor) Somehow spaces got turned into funky characters on checkin.
+  1. (minor) Somehow spaces got turned into funky characters on checkin.
 
 ## Revision 318 (on Google Code)
   1. (Major) Added next level calculator, based only on level gain. (issue 15 (on Google Code))
