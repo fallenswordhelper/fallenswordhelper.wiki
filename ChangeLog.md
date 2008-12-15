@@ -1,7 +1,7 @@
 # A version by version list of changes made to the script
 
 ## Revision 331 (on Google Code)
-  1. (Major) Reorganization of the whole script to split it to several smaller ones (more manageable).
+  1. (Major) Started reorganization of the whole script to split it to several smaller ones (more manageable).
 
 ## Revision 327 (on Google Code)
   1. (minor) Fix to prevent sending a message to chat multiple times.
