@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 341 (on Google Code)
+  1. (Major) Added last activity to quickbuff (issue 165 (on Google Code))
+
 ## Revision 336 (on Google Code)
   1. (Minor) issue 166 (on Google Code). Increased high warning to 125k.
   1. (Minor) Fixed issue with quickbuff if target had shield imp with zero HPS.
