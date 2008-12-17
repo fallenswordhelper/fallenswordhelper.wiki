@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 ## Revision 343 (on Google Code)
-  1. (Really Major) Very first edition of SigmaStorm 2 Helper! Also some serious
+  1. (Really Major) Very first edition of Sigma Storm 2 Helper! Also some serious
 reorg. This is definitely very very buggy right now, but some stuff do work.
 
 ## Revision 341 (on Google Code)
