@@ -1,11 +1,14 @@
 # A version by version list of changes made to the script
+## Revision 343 (on Google Code)
+  1. (Really Major) Very first edition of SigmaStorm 2 Helper! Also some serious
+reorg. This is definitely very very buggy right now, but some stuff do work.
 
 ## Revision 341 (on Google Code)
   1. (Major) Added last activity to quickbuff (issue 165 (on Google Code))
 
 ## Revision 336 (on Google Code)
-  1. (Minor) issue 166 (on Google Code). Increased high warning to 125k.
-  1. (Minor) Fixed issue with quickbuff if target had shield imp with zero HPS.
+  1. (minor) issue 166 (on Google Code). Increased high warning to 125k.
+  1. (minor) Fixed issue with quickbuff if target had shield imp with zero HPS.
 
 ## Revision 331 (on Google Code)
   1. (Major) Started reorganization of the whole script to split it to several smaller ones (more manageable).
