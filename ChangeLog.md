@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 354 (on Google Code)
+  1. (minor) Script reorganization
+
 ## Revision 352 (on Google Code)
   1. (minor) Fixed view creature bug
 
