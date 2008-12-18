@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 352 (on Google Code)
+  1. (minor) Fixed view creature bug
+
 ## Revision 350 (on Google Code)
   1. (minor) More script reorganization.
   1. (minor) Fixed quest sorting (issue 179 (on Google Code))
