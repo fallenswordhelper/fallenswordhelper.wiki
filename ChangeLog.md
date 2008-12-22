@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 359 (on Google Code)
+  1. (minor) Kill streak damage percent rounded to 2 decimal digits (issue 163 (on Google Code))
+
 ## Revision 357 (on Google Code)
   1. (minor) Fixed minimum raise on FSP auctions (issue 183 (on Google Code))
 
