@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 357 (on Google Code)
+  1. (minor) Fixed minimum raise on FSP auctions (issue 183 (on Google Code))
+
+## Revision 356 (on Google Code)
+  1. (minor) Fixed problem with fast recall not working (issue 184 (on Google Code))
+
 ## Revision 354 (on Google Code)
   1. (minor) Script reorganization
 
