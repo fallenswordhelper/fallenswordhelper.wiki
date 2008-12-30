@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 362 (on Google Code)
+  1. (Minor) issue 190 (on Google Code). Fix for all instances where number might have more than one comma in it.
+
 ## Revision 359 (on Google Code)
   1. (minor) Kill streak damage percent rounded to 2 decimal digits (issue 163 (on Google Code))
 
