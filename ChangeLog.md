@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 370 (on Google Code)
+  1. (minor) Added "Lead Astray" to quest list (issue 72 (on Google Code) / issue 187 (on Google Code)).
+
 ## Revision 368 (on Google Code)
   1. (minor) More code reorganization.
 
