@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 368 (on Google Code)
+  1. (minor) More code reorganization.
+
+## Revision 367 (on Google Code)
+  1. (minor) Code reorganization, streamlined some number parsing code.
+
 ## Revision 365 (on Google Code)
   1. (minor) Fixed issue 194 (on Google Code) - recipe manager not working.
 
