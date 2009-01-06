@@ -1,5 +1,16 @@
 # A version by version list of changes made to the script
 
+## Revision 376 (on Google Code)
+  1. (minor) Fixed casing of ToggleFootprints element id
+  1. (minor) Code Cleanup
+
+## Revision 375 (on Google Code)
+  1. (minor) Sync sigmastorm helper
+
+## Revision 374 (on Google Code)
+  1. (Major) New feature: Footprints. When you select the checkbox under the map, you can see where you've been (useful to track down creatures)
+  1. (minor) Code cleanup
+
 ## Revision 372 (on Google Code)
   1. (minor) Guild inventory now correctly shows guild menu on the left.
 
