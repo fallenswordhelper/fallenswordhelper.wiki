@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 382 (on Google Code)
+r380 (on Google Code) changes also made to sigma storm helper.
+
 ## Revision 380 (on Google Code)
 By request of HCS ... two "automation" items have been removed.
   1. (Minor) Script no longer does an auto repair, player must manually repair gear.
