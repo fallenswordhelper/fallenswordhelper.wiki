@@ -5,8 +5,8 @@ r380 (on Google Code) changes also made to sigma storm helper.
 
 ## Revision 380 (on Google Code)
 By request of HCS ... two "automation" items have been removed.
-  1. (Minor) Script no longer does an auto repair, player must manually repair gear.
-  1. (Minor) Script no longer allows a one click overbid, however still displays the 5% overbid value that players must type in manually.
+  1. (Minor) Script no longer does an auto repair, player must manually repair gear. issue 205 (on Google Code)
+  1. (Minor) Script no longer allows a one click overbid, however still displays the 5% overbid value that players must type in manually. issue 206 (on Google Code)
 
 ## Revision 376 (on Google Code)
   1. (minor) Fixed casing of ToggleFootprints element id
