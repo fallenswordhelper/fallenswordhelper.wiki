@@ -1,5 +1,14 @@
 # A version by version list of changes made to the script
 
+## Revision 388 (on Google Code)
+  1. (minor) Fix for large map movement.
+
+## Revision 387 (on Google Code)
+  1. (minor) Added function to trim strings.
+
+## Revision 386 (on Google Code)
+  1. (minor) Fix for SS2 colors.
+
 ## Revision 382 (on Google Code)
   1. r380 (on Google Code) changes also made to sigma storm helper.
 
