@@ -10,7 +10,7 @@
   1. (minor) Fix for SS2 colors.
 
 ## Revision 382 (on Google Code)
-  1. r380 (on Google Code) changes also made to sigma storm helper.
+  1. (minor) r380 (on Google Code) changes also made to sigma storm helper.
 
 ## Revision 380 (on Google Code)
 By request of HCS ... two "automation" items have been removed.
