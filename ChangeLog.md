@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 406 (on Google Code)
+  1. (minor) Synchronized Sigma Storm Helper
+
 ## Revision 404 (on Google Code)
   1. (minor) Footprints color is now customizable from preferences (enter a named color, such as black, red, green etc or a numeric color, such as #FA321B)
 
