@@ -1,5 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 410 (on Google Code)
+  1. (minor) Fixed quest manager (mission manager) for SS2 and updated quest list.
+  1. (minor) Fixed coloring issues for many SS2 pages.
+
+## Revision 408 (on Google Code)
+  1. (minor) Updated quest list (issue 226 (on Google Code))
+
 ## Revision 406 (on Google Code)
   1. (minor) Synchronized Sigma Storm Helper
 
