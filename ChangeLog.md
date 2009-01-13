@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 412 (on Google Code)
+## Revision 414 (on Google Code)
   1. (minor) Fixed a formatting issue in SS2 Mission Manager.
   1. (minor) Fixed a logging issue (writing the minute instead of the month).
 
