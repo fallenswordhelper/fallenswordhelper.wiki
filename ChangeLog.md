@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 404 (on Google Code)
+  1. (minor) Footprints color is now customizable from preferences (enter a named color, such as black, red, green etc or a numeric color, such as #FA321B)
+
 ## Revision 388 (on Google Code)
   1. (minor) Fix for large map movement.
 
