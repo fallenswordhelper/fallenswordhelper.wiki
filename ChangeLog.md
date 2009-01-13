@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 412 (on Google Code)
+  1. (minor) fixed more coloring issues in SS2
+  1. (minor) guild store now also has colors for guild store or guild report items
+  1. (minor) more quest fixes for SS2
+
 ## Revision 410 (on Google Code)
   1. (minor) Fixed quest manager (mission manager) for SS2 and updated quest list.
   1. (minor) Fixed coloring issues for many SS2 pages.
