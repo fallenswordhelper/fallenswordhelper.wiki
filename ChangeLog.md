@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 417 (on Google Code)
+  1. (Minor) FS. Added configurable AH Quick Search. Added link on auction page and remove plant quick search (visable via AH quick search).
+  1. (Minor) FS. Added order by to AH links on item page to automatically order by min bid as default.
+  1. (Minor) FS. issue 171 (on Google Code). Added Buffmaster status to quick buff screen.
+  1. (Minor) FS. issue 55 (on Google Code). Fixed ally/enemy counter for when you have players with the default avatar as your ally/enemy.
+
 ## Revision 414 (on Google Code)
   1. (minor) Fixed a formatting issue in SS2 Mission Manager.
   1. (minor) Fixed a logging issue (writing the minute instead of the month).
