@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 419 (on Google Code)
+  1. (Minor) FS. Added sort to PvP Arena page (Join Cost and Max Equip Level) and also did a little formatting to hopefully make it easier to read.
+
 ## Revision 417 (on Google Code)
   1. (Minor) FS. Added configurable AH Quick Search. Added link on auction page and remove plant quick search (visable via AH quick search).
   1. (Minor) FS. Added order by to AH links on item page to automatically order by min bid as default.
