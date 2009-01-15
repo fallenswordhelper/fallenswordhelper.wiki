@@ -1,13 +1,17 @@
 # A version by version list of changes made to the script
 
+## Revision 422 (on Google Code)
+  1. (minor) Error handling for dropping items (issue 237 (on Google Code))
+  1. (minor) Error handling for adding tags (issue 238 (on Google Code))
+
 ## Revision 419 (on Google Code)
-  1. (Minor) FS. Added sort to PvP Arena page (Join Cost and Max Equip Level) and also did a little formatting to hopefully make it easier to read.
+  1. (minor) FS. Added sort to PvP Arena page (Join Cost and Max Equip Level) and also did a little formatting to hopefully make it easier to read.
 
 ## Revision 417 (on Google Code)
-  1. (Minor) FS. Added configurable AH Quick Search. Added link on auction page and remove plant quick search (visable via AH quick search).
-  1. (Minor) FS. Added order by to AH links on item page to automatically order by min bid as default.
-  1. (Minor) FS. issue 171 (on Google Code). Added Buffmaster status to quick buff screen.
-  1. (Minor) FS. issue 55 (on Google Code). Fixed ally/enemy counter for when you have players with the default avatar as your ally/enemy.
+  1. (minor) FS. Added configurable AH Quick Search. Added link on auction page and remove plant quick search (visable via AH quick search).
+  1. (minor) FS. Added order by to AH links on item page to automatically order by min bid as default.
+  1. (minor) FS. issue 171 (on Google Code). Added Buffmaster status to quick buff screen.
+  1. (minor) FS. issue 55 (on Google Code). Fixed ally/enemy counter for when you have players with the default avatar as your ally/enemy.
 
 ## Revision 414 (on Google Code)
   1. (minor) Fixed a formatting issue in SS2 Mission Manager.
