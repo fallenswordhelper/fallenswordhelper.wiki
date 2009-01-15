@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 429 (on Google Code)
+  1. (Major) Auction House preferences are now inline in the main AH page - no need to set search preferences in a different page (issue 93 (on Google Code), issue 211 (on Google Code))
+  1. (minor) Moved potion list in FS to data.
+
 ## Revision 426 (on Google Code)
   1. (minor) Error handling for dropping items ( issue 237 (on Google Code) )
 

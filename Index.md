@@ -61,6 +61,8 @@ Actually, since features are added very frequently, there may be a lot more than
   1. Added navigation to top of auction screen for Auction House. Also added buttons to go to first and last page, and ability to hide auction text.
   1. Crude but effective Quick Plant Search added.
   1. Added AH search for relevant plant from inventing screen.
+  1. AH Quick search is customisable
+  1. Auction house preferences are inline, meaning you don't need to open a new page to set preferences.
 
 ## New screens
   1. Quest Manager displays all quests in one big sortable table, with levels and locations, and also to wiki.fallensword.com and fallen sword guide.
