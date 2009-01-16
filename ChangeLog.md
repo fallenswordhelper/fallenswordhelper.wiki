@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 433 (on Google Code)
+  1. (minor) Fixed SS2 Trade Hub (Auction House) - no quick search though.
+
 ## Revision 431 (on Google Code)
   1. (minor) Sync SigmaStorm 2
 
