@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 435 (on Google Code)
+  1. (minor) Added ignore to user actions (issue 241 (on Google Code)).
+
 ## Revision 433 (on Google Code)
   1. (minor) Fixed SS2 Trade Hub (Auction House) - no quick search though (issue 240 (on Google Code)).
 
