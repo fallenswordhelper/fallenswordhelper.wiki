@@ -1,7 +1,7 @@
 # A version by version list of changes made to the script
 
 ## Revision 433 (on Google Code)
-  1. (minor) Fixed SS2 Trade Hub (Auction House) - no quick search though.
+  1. (minor) Fixed SS2 Trade Hub (Auction House) - no quick search though (issue 240 (on Google Code)).
 
 ## Revision 431 (on Google Code)
   1. (minor) Sync SigmaStorm 2
@@ -11,14 +11,14 @@
   1. (minor) Moved potion list in FS to data.
 
 ## Revision 426 (on Google Code)
-  1. (minor) Error handling for dropping items ( issue 237 (on Google Code) )
+  1. (minor) Error handling for dropping items (issue 237 (on Google Code)).
 
 ## Revision 424 (on Google Code)
   1. (minor) FS. Fix to Arena sort and also added sorts for special and hellforge columns. issue 236 (on Google Code).
 
 ## Revision 422 (on Google Code)
-  1. (minor) Error handling for dropping items (issue 237 (on Google Code))
-  1. (minor) Error handling for adding tags (issue 238 (on Google Code))
+  1. (minor) Error handling for dropping items (issue 237 (on Google Code)).
+  1. (minor) Error handling for adding tags (issue 238 (on Google Code)).
 
 ## Revision 419 (on Google Code)
   1. (minor) FS. Added sort to PvP Arena page (Join Cost and Max Equip Level) and also did a little formatting to hopefully make it easier to read.
