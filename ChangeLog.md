@@ -3,7 +3,7 @@
 ## Revision 442 (on Google Code)
   1. (minor) Reorganisation of settings page.
   1. (minor) Corrected credits links for SS2.
-  1. (minor) Allow chat to be order bottom-to-top, as in guild chat page, as well as top-to-bottom, as in every other chat interface (issue ??).
+  1. (minor) Allow chat to be order bottom-to-top, as in guild chat page, as well as top-to-bottom, as in every other chat interface (issue 203 (on Google Code)).
 
 ## Revision 440 (on Google Code)
   1. (minor) Code cleanup
