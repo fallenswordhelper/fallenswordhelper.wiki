@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 442 (on Google Code)
+  1. (minor) Reorganisation of settings page.
+  1. (minor) Corrected credits links for SS2.
+  1. (minor) Allow chat to be order bottom-to-top, as in guild chat page, as well as top-to-bottom, as in every other chat interface (issue ??).
+
 ## Revision 440 (on Google Code)
   1. (minor) Code cleanup
   1. (minor) Fixed showing quick kill in SS2
