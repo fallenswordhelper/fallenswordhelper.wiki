@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 438 (on Google Code)
+  1. (minor) Fixed using chat box in chat page (issue 63 (on Google Code)).
+
 ## Revision 435 (on Google Code)
   1. (minor) Added ignore to user actions (issue 241 (on Google Code)).
 
