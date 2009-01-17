@@ -1,5 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 440 (on Google Code)
+  1. (minor) Code cleanup
+  1. (minor) Fixed showing quick kill in SS2
+  1. (minor) Sync changes from FS to SS2
+  1. (minor) Activated view creature in SS2 (issue 242 (on Google Code))
+  1. (minor) Fixed keyboard killing in SS2 (issue 243 (on Google Code))
+
 ## Revision 438 (on Google Code)
   1. (minor) Fixed using chat box in chat page (issue 63 (on Google Code)).
 
