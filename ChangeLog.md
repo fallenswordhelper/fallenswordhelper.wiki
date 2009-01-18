@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 448 (on Google Code)
+  1. (minor) Fixed level up calculator on SS2.
+
 ## Revision 445 (on Google Code)
   1. (minor) Fixed stamina (Energy) calculator for SS2.
   1. (minor) Fixed mini combat log for SS2, click also shows looted item information.
