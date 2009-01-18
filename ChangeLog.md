@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 445 (on Google Code)
+  1. (minor) Fixed stamina (Energy) calculator for SS2.
+  1. (minor) Fixed mini combat log for SS2, click also shows looted item information.
+  1. (minor) Fixed movement in PvP maps for SS2 (blindly, I haven't reached as high a level yet :))
+
 ## Revision 442 (on Google Code)
   1. (minor) Reorganisation of settings page.
   1. (minor) Corrected credits links for SS2.
@@ -96,6 +101,8 @@ By request of HCS ... two "automation" items have been removed.
 ## Revision 374 (on Google Code)
   1. (Major) New feature: Footprints. When you select the checkbox under the map, you can see where you've been (useful to track down creatures)
   1. (minor) Code cleanup
+  1. (minor) Map is opened in a new tab when key "m" is pressed (issue 95 (on Google Code)).
+  1. (minor) Quickbuff is opened in a new tab.
 
 ## Revision 372 (on Google Code)
   1. (minor) Guild inventory now correctly shows guild menu on the left.
