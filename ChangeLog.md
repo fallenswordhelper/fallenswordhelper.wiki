@@ -1,11 +1,16 @@
 # A version by version list of changes made to the script
 
+## Revision 450 (on Google Code)
+  1. (minor) Added item info for mini combat log. Clicking on the item on the mouseover displays the item info
+  1. (minor) Fixed advisor for SS2
+  1. (minor) Added highlights to advisor (to show the current row)
+
 ## Revision 448 (on Google Code)
   1. (minor) Fixed level up calculator on SS2.
 
 ## Revision 445 (on Google Code)
   1. (minor) Fixed stamina (Energy) calculator for SS2.
-  1. (minor) Fixed mini combat log for SS2, click also shows looted item information.
+  1. (minor) Fixed mini combat log for SS2.
   1. (minor) Fixed movement in PvP maps for SS2 (blindly, I haven't reached as high a level yet :))
 
 ## Revision 442 (on Google Code)
