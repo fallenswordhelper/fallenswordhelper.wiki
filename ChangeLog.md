@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 452 (on Google Code)
+  1. (minor) Fixed faction member list for SS2 (issue 247 (on Google Code))
+  1. (minor) Fixed quick recall for SS2 (issue 248 (on Google Code))
+  1. (minor) Fixed faction chat for SS2 (issue 249 (on Google Code))
+  1. (minor) Code cleanup.
+
 ## Revision 450 (on Google Code)
   1. (minor) Added item info for mini combat log. Clicking on the item on the mouseover displays the item info
   1. (minor) Fixed advisor for SS2
