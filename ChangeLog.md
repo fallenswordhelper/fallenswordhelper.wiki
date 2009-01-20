@@ -1,7 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 463 (on Google Code)
+  1. (minor) SS2: Fixed preferences not saving
+  1. (minor) SS2: Fixed guild list not refreshing
+  1. (minor) SS2: Fixed chat not showing
+
 ## Revision 462 (on Google Code)
-  1. (minor) corrected bug in profile.
+  1. (minor) Corrected bug in profile.
 
 ## Revision 460 (on Google Code)
   1. (minor) Code cleanup for fast take
