@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 458 (on Google Code)
+  1. (minor) Another update for SigmaStorm quest data (issue 254 (on Google Code)).
+
 ## Revision 456 (on Google Code)
   1. (minor) Added mass message to chat box (with confirmation) (issue 245 (on Google Code)).
   1. (minor) Update quest data for SigmaStorm (issue 254 (on Google Code)).
