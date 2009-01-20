@@ -1,9 +1,15 @@
 # A version by version list of changes made to the script
 
+## Revision 456 (on Google Code)
+  1. (minor) Added mass message to chat box (with confirmation) (issue 245 (on Google Code)).
+  1. (minor) Update quest data for SigmaStorm (issue 254 (on Google Code)).
+  1. (minor) Added some debug code to troubleshoot issue 252 (on Google Code).
+  1. (minor) Synchornised SS2 with changes in FS.
+
 ## Revision 454 (on Google Code)
-  1. (Minor) FS. issue 228 (on Google Code). Added Fast take to Guild Management screen.
-  1. (Minor) FS. issue 232 (on Google Code). Added ability to change timer of Online Guild List Refresh (default 15s).
-  1. (Minor) FS. Added refresh after you change preferences.
+  1. (minor) FS. issue 228 (on Google Code). Added Fast take to Guild Management screen.
+  1. (minor) FS. issue 232 (on Google Code). Added ability to change timer of Online Guild List Refresh (default 15s).
+  1. (minor) FS. Added refresh after you change preferences.
 
 ## Revision 452 (on Google Code)
   1. (minor) Fixed faction member list for SS2 (issue 247 (on Google Code))
