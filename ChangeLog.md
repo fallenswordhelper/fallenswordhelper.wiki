@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 462 (on Google Code)
+  1. (minor) corrected bug in profile.
+
 ## Revision 460 (on Google Code)
   1. (minor) Code cleanup for fast take
   1. (minor) Fixed SS2 guild page, two out the three "hide" toggles work now (statistics remaining).
