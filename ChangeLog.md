@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 460 (on Google Code)
+  1. (minor) Code cleanup for fast take
+  1. (minor) Fixed SS2 guild page, two out the three "hide" toggles work now (statistics remaining).
+
 ## Revision 458 (on Google Code)
   1. (minor) Another update for SigmaStorm quest data (issue 254 (on Google Code)).
 
