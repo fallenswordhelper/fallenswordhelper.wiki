@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 454 (on Google Code)
+  1. (Minor) FS. issue 228 (on Google Code). Added Fast take to Guild Management screen.
+  1. (Minor) FS. issue 232 (on Google Code). Added ability to change timer of Online Guild List Refresh (default 15s).
+  1. (Minor) FS. Added refresh after you change preferences.
+
 ## Revision 452 (on Google Code)
   1. (minor) Fixed faction member list for SS2 (issue 247 (on Google Code))
   1. (minor) Fixed quick recall for SS2 (issue 248 (on Google Code))
