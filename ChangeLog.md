@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 468 (on Google Code)
+  1. (minor) Some SS2 coloring
+
+## Revision 467 (on Google Code)
+  1. (minor) Small optimization for trim
+
 ## Revision 465 (on Google Code)
   1. (minor) SS2: Fixed preferences not saving
   1. (minor) SS2: Fixed guild list not refreshing
