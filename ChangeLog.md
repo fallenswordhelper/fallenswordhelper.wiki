@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 472 (on Google Code)
+  1. (minor) Added preview for FSBox (SSBox) and Shoutbox (issue 172 (on Google Code)).
+
 ## Revision 469 (on Google Code)
   1. (minor) Added action buttons to player profile for SS2 (issue 269 (on Google Code))
 
