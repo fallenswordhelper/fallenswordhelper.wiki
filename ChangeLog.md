@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 474 (on Google Code)
+  1. (minor) Quickbuff shows percentage of stamina of the player about to be buffed. (issue 271 (on Google Code))
+
 ## Revision 472 (on Google Code)
   1. (minor) Added preview for FSBox (SSBox) and Shoutbox (issue 172 (on Google Code)).
 
