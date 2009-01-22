@@ -1,7 +1,13 @@
 # A version by version list of changes made to the script
 
+## Revision 477 (on Google Code)
+  1. (Major) Quickbuff allows for quick self buffing (issue 147 (on Google Code)). Just click on the "[self](self.md)" link on the right.
+
+## Revision 476 (on Google Code)
+  1. (minor) SS2: Fix for Trade Hub navigation buttons (issue 264 (on Google Code)).
+
 ## Revision 474 (on Google Code)
-  1. (minor) Quickbuff shows percentage of stamina of the player about to be buffed. (issue 271 (on Google Code))
+  1. (Major) Quickbuff shows percentage of stamina of the player about to be buffed. (issue 271 (on Google Code))
 
 ## Revision 472 (on Google Code)
   1. (minor) Added preview for FSBox (SSBox) and Shoutbox (issue 172 (on Google Code)).
