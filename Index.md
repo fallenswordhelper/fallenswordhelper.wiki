@@ -49,7 +49,7 @@ Actually, since features are added very frequently, there may be a lot more than
   1. There's an option to save (keep) combat logs and retrieve them from a new page.
   1. Bio and History editors now have preview panes as you type, complete with total allowable bio characters (that turn red when you exceed them)
   1. On the questbook page all completed quests are hidden and all incomplete quests from other pages are also loaded and displayed (optional).
-  1. Displays calculated one-hit damage required into "View Creature" mousover.
+  1. Displays calculated one-hit damage required into "View Creature" mouseover.
 
 ## Auction House
   1. Auction house displays item craft and hellforge attributes.
@@ -83,11 +83,11 @@ Actually, since features are added very frequently, there may be a lot more than
 
 ## System
   1. Combat logs are saved and can be exported to be used with any external program.
-  1. Key handling routine replacd from inside the script (to handle stuff like chat). "0" key works on any screen, effectively either going back to the "world" page or refreshing it.
-  1. Preferences page has customisations for most of the functionality (mainly enable/disable).
+  1. Key handling routine replaced from inside the script (to handle stuff like chat). "0" key works on any screen, effectively either going back to the "world" page or refreshing it.
+  1. Preferences page has customizations for most of the functionality (mainly enable/disable).
   1. Auto update functionality - every six hours a request is made to see if there's a new version.
 
-My ingame name is Coccinella - feel free to contact me for any questions or remarks
+My in-game name is Coccinella - feel free to contact me for any questions or remarks
 
 [Installation](Installation.md)
 [FAQ](FAQ.md)
