@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 482 (on Google Code)
+  1. (Minor) FS. Added current combat moves to main screen of pvp arena.
+
 ## Revision 477 (on Google Code)
   1. (Major) Quickbuff allows for quick self buffing (issue 147 (on Google Code)). Just click on the "[self](self.md)" link on the right.
 
