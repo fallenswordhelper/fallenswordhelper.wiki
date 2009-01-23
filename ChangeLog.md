@@ -1,7 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 484 (on Google Code)
+  1. (minor) SS2: Fix action icons (under avatar) (issue 273 (on Google Code)).
+  1. (minor) Quick Auction House/Trade Hub preferences do not work in empty-result search page (issue 274 (on Google Code)).
+  1. (minor) SS2: Fix for Trade Hub features not being enabled in search result page (issue 275 (on Google Code)).
+
 ## Revision 482 (on Google Code)
-  1. (Minor) FS. Added current combat moves to main screen of pvp arena.
+  1. (Minor) FS: Added current combat moves to main screen of pvp arena.
 
 ## Revision 477 (on Google Code)
   1. (Major) Quickbuff allows for quick self buffing (issue 147 (on Google Code)). Just click on the "[self](self.md)" link on the right.
