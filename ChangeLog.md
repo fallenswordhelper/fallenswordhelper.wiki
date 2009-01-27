@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 498 (on Google Code)
+  1. (minor) Code clenaup
+  1. (minor) Fixed some coloring in SS2
+  1. (minor) Updated FS for default world page behavior.
+
 ## Revision 496 (on Google Code)
   1. (Major) Added Blueprint Manager in SS2. It has more functionality than the Recipe Manager in FS, as it also displays components for each blueprint.
   1. (Major) The class icon (to the right) links to class skills.
