@@ -1,5 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 500 (on Google Code)
+  1. (minor) Removed debug code
+  1. (minor) Code cleanup
+  1. (minor) SS2: Cleaned SS from several FS literates (issue 294 (on Google Code))
+  1. (minor) SS2: Cleaned up Character > Config (issue 294 (on Google Code))
+  1. (minor) SS2: Config now displays which options will retrieve data from network. Disable the options with the network icon to gain speed.
+
 ## Revision 498 (on Google Code)
   1. (minor) Code clenaup
   1. (minor) Fixed some coloring in SS2
