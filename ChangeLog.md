@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 502 (on Google Code)
+  1. (minor) SS2: Fixed display of combat log (issue 218 (on Google Code)).
+  1. (minor) SS2: Fixed Trade Hub Credit detection (issue 298 (on Google Code)).
+  1. (minor) SS2: Enable hit-calculation in view creature page (issue 299 (on Google Code)).
+  1. (minor) Enable coloring of craft level in TH/AH (issue 280 (on Google Code)).
+
 ## Revision 500 (on Google Code)
   1. (minor) Removed debug code
   1. (minor) Code cleanup
