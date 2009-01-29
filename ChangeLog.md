@@ -1,8 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 506 (on Google Code)
+  1. (minor) FS: Added quick change combat set to Fallen Sword as well.
+  1. (minor) Code cleanup.
+
 ## Revision 504 (on Google Code)
   1. (Major) SS2: Quick change combat set. Press Shift 1-5 to change to the relevant combat set (issue 307 (on Google Code)).
-  1. (minor) SS2: Fixed quick kill not working when view creature is off (issue 304 (on Google Code))
+  1. (minor) SS2: Fixed quick kill not working when view creature is off (issue 304 (on Google Code)).
 
 ## Revision 502 (on Google Code)
   1. (minor) SS2: Fixed display of combat log (issue 218 (on Google Code)).
