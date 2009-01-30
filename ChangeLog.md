@@ -1,5 +1,16 @@
 # A version by version list of changes made to the script
 
+## Revision 510 (on Google Code)
+  1. (minor) Fixed sort by HP in guild inventory
+
+## Revision 509 (on Google Code)
+  1. (minor) SS2: Fixed footprint
+  1. (minor) SS2: Added monster number
+
+## Revision 508 (on Google Code)
+  1. (minor) SS2: Add view online player page
+  1. (minor) SS2: Cleanup code
+
 ## Revision 506 (on Google Code)
   1. (minor) FS: Added quick change combat set to Fallen Sword as well.
   1. (minor) Code cleanup.
