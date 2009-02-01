@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 521 (on Google Code)
+  1. (minor) FS. Fix for hiding arena matches you already have the moves for (rows did not hide correctly before).
+  1. (minor) FS. issue 317 (on Google Code). Fixed recall message from GS if bags are full. Also fixed recall from report page if GS is full or someone else already recalled the item.
+  1. (minor) FS. issue 306 (on Google Code). Changed the color in the AH for Excellent items as it was hard to see the color against the background. Perfect now show up as green and Excellent show up as yellow.
+
 ## Revision 520 (on Google Code)
   1. (Major) FS: Add buff pack in Quick Buff page, add buttons to select all buffs, clear all.
 
