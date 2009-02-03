@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 530 (on Google Code)
+  1. (Major) Add shortcut key J to join all groups
+  1. (minor) SS2: fix chat log color for faction members
+
 ## Revision 529 (on Google Code)
   1. (Major) FS: Quick Link Manager: Go there to define quick links to easily go to prefered pages, without using the menu (issue 316 (on Google Code))
   1. (minor) FS: Cosmetic fixes for Buff Packs.
