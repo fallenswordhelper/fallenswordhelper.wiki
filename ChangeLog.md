@@ -1,12 +1,19 @@
 # A version by version list of changes made to the script
 
-## Revision 522 (on Google Code)
-  1. (Major) FS, SS2: add shortcut key N to toggle mini-map within the current page
+## Revision 529 (on Google Code)
+  1. (Major) FS: Quick Link Manager: Go there to define quick links to easily go to prefered pages, without using the menu (issue 316 (on Google Code))
+  1. (minor) FS: Cosmetic fixes for Buff Packs.
+  1. (minor) FS: Consistent quick buff window sizes (issue 320 (on Google Code)).
+  1. (minor) Some debug code to catch any errors with AH Quick Search
+  1. (minor) SS2: Updated mission manager data (issue 323 (on Google Code)).
+
+## Revision 523 (on Google Code)
+  1. (Major) Added shortcut key N to toggle mini-map within the current page
 
 ## Revision 521 (on Google Code)
-  1. (minor) FS. Fix for hiding arena matches you already have the moves for (rows did not hide correctly before).
-  1. (minor) FS. issue 317 (on Google Code). Fixed recall message from GS if bags are full. Also fixed recall from report page if GS is full or someone else already recalled the item.
-  1. (minor) FS. issue 306 (on Google Code). Changed the color in the AH for Excellent items as it was hard to see the color against the background. Perfect now show up as green and Excellent show up as yellow.
+  1. (minor) FS: Fix for hiding arena matches you already have the moves for (rows did not hide correctly before).
+  1. (minor) FS: issue 317 (on Google Code). Fixed recall message from GS if bags are full. Also fixed recall from report page if GS is full or someone else already recalled the item.
+  1. (minor) FS: issue 306 (on Google Code). Changed the color in the AH for Excellent items as it was hard to see the color against the background. Perfect now show up as green and Excellent show up as yellow.
 
 ## Revision 520 (on Google Code)
   1. (Major) FS: Add buff pack in Quick Buff page, add buttons to select all buffs, clear all.
