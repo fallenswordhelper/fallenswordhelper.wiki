@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 531 (on Google Code)
+  1. (Major) SS2: color champion, elite, HK monsters to green, yellow and red
+
 ## Revision 530 (on Google Code)
   1. (Major) Add shortcut key J to join all groups
   1. (minor) SS2: fix chat log color for faction members
