@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 540 (on Google Code)
+  1. (minor) FS. Fixed fsData.js so the helper loads correctly.
+
 ## Revision 539 (on Google Code)
   1. (minor) FS: Added item list in fsData.js (not used right now)
 
