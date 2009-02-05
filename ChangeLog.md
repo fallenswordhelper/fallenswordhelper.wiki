@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 542 (on Google Code)
+  1. (minor) SS2: Synchornised SS2 with Quick Link function in SS
+  1. (minor) SS2: fix the incorrect name in links ([Reply | Trade | ST | Ignore | Buff ](.md)) for buffers
+
 ## Revision 540 (on Google Code)
   1. (minor) FS. Fixed fsData.js so the helper loads correctly.
 
