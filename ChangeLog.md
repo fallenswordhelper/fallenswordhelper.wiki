@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 545 (on Google Code)
+## Revision 547 (on Google Code)
   1. (Minor) FS. Minor fix for "Fast Wear" functionality added in previous patch that caused a problem with moving items between bags. issue 253 (on Google Code).
 
 ## Revision 545 (on Google Code)
