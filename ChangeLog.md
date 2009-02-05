@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 539 (on Google Code)
+  1. (minor) FS: Added item list in fsData.js (not used right now)
+
 ## Revision 538 (on Google Code)
   1. (minor) FS. PvP arena - Added >> and << buttons to completed tournaments page to go to first and last page. Also updated the script to save arenas viewed here into the local variable for display on the view and join pages.
 
