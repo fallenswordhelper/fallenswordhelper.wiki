@@ -1,6 +1,9 @@
 # A version by version list of changes made to the script
 
 ## Revision 545 (on Google Code)
+  1. (Minor) FS. Minor fix for "Fast Wear" functionality added in previous patch that caused a problem with moving items between bags. issue 253 (on Google Code).
+
+## Revision 545 (on Google Code)
   1. (Minor) FS. Profile screen. Added "Fast Wear" functionality on the profile screen similar to "Fast Take" function on the Guild Store page. issue 253 (on Google Code).
 
 ## Revision 543 (on Google Code)
