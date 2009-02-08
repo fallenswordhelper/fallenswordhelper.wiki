@@ -1,5 +1,7 @@
 # A version by version list of changes made to the script
 
+## Revision 556 (on Google Code)
+  1. (minor) FS. Fix for quick wear functionality if you have quest item or potion in your bags. Should work for all folders if enabled. issue 348 (on Google Code).
 
 ## Revision 554 (on Google Code)
   1. (minor) FS. Added mouseover for relic picture on Guild>Relic List page with stats on the relic. If anyone sees any errors, please let me know (Tangtop) and I will fix them.
