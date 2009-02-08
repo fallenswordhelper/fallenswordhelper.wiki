@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 561 (on Google Code)
+  1. (minor) FS: add links to search current map in FSG and wiki on world page (issue 135 (on Google Code))
+
 ## Revision 560 (on Google Code)
   1. (Major) FS: sync level filter function in online player list from SS2
 
