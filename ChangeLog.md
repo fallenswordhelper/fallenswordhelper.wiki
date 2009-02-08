@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 558 (on Google Code)
+
+  1. (Major) SS2: add level filter in online player list, the list also remember last sorting order
+
 ## Revision 556 (on Google Code)
   1. (minor) FS. Fix for quick wear functionality if you have quest item or potion in your bags. Should work for all folders if enabled. issue 348 (on Google Code).
 
