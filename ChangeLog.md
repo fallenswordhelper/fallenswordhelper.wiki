@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 561 (on Google Code)
+## Revision 563 (on Google Code)
   1. (minor) SS2: fix sorting in Faction Advisor (issue 305 (on Google Code))
 
 ## Revision 561 (on Google Code)
