@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 565 (on Google Code)
+  1. (minor) Fixed issue with guilds having double spaces in their name. (issue 357 (on Google Code))
+
 ## Revision 564 (on Google Code)
   1. (Major) SS2: add monster log to keep monster information (min, max stats), can be enable in Config menu
 
@@ -158,6 +161,7 @@
 
 ## Revision 487 (on Google Code)
   1. (Major) New link to see all online players (issue 125 (on Google Code)). Note that it takes a lot of time (not more than the Guild Inventory though), and because of that, it may contain wrong data (because player list changed by the time it finished parsing).
+  1. (minor) Fixed guild members list not showing (issue 272 (on Google Code)).
 
 ## Revision 484 (on Google Code)
   1. (minor) SS2: Fix action icons (under avatar) (issue 273 (on Google Code)).
