@@ -1,7 +1,9 @@
 # A version by version list of changes made to the script
 
-## Revision 558 (on Google Code)
+## Revision 560 (on Google Code)
+  1. (Major) FS: sync level filter function in online player list from SS2
 
+## Revision 558 (on Google Code)
   1. (Major) SS2: add level filter in online player list, the list also remember last sorting order
 
 ## Revision 556 (on Google Code)
