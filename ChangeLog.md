@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 564 (on Google Code)
+  1. (Major) SS2: add monster log to keep monster information (min, max stats), can be enable in Config menu
+
 ## Revision 563 (on Google Code)
   1. (minor) SS2: fix sorting in Faction Advisor (issue 305 (on Google Code))
 
