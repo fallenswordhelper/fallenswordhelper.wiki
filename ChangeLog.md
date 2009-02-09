@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 566 (on Google Code)
+  1. (Major) At the request of HCS, I removed the quick kill by type functionality.
+
 ## Revision 565 (on Google Code)
   1. (minor) Fixed issue with guilds having double spaces in their name. (issue 357 (on Google Code))
 
