@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 567 (on Google Code)
+  1. (minor) SS2: fixed issue after the quick kill by type removal.
+
 ## Revision 566 (on Google Code)
   1. (Major) At the request of HCS, I removed the quick kill by type functionality.
 
