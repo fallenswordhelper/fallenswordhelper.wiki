@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 570 (on Google Code)
+  1. (minor) Fixed SS2 precaching (had FS scripts).
+
 ## Revision 569 (on Google Code)
   1. (minor) At the suggestion of HCS, I added the creature/entity image in the view mouseover.
 
