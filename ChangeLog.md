@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 569 (on Google Code)
+  1. (minor) At the suggestion of HCS, I added the creature/entity image in the view mouseover.
+
+## Revision 568 (on Google Code)
+  1. (Major) At the request of HCS, I removed the "click to bid/buyout" functionality.
+
 ## Revision 567 (on Google Code)
   1. (minor) SS2: fixed issue after the quick kill by type removal.
 
