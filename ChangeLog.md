@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 571 (on Google Code)
+  1. (minor) SS2: fixed bio character counter and preview, fixed allies/enermies counters
+
 ## Revision 570 (on Google Code)
   1. (minor) Fixed SS2 precaching (had FS scripts).
 
