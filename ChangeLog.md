@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 572 (on Google Code)
+  1. (minor) FS: Ported Recipe Manager (Blueprint manager) from SS2
+
 ## Revision 571 (on Google Code)
   1. (minor) SS2: fixed bio character counter and preview, fixed allies/enermies counters
 
