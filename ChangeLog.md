@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 576 (on Google Code)
+  1. (Major) Add shortcut "P" to go to profile page (issue 370 (on Google Code)).
+
 ## Revision 575 (on Google Code)
   1. (Major) Add shortcut ">" and "<" to navigate to next, previous pages where ">" and "<" are available (AH/TH, Logs, etc.)
 
