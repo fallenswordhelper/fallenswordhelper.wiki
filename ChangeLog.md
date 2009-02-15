@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 573 (on Google Code)
+  1. (minor) SS2: Fixed too high and too low messages for crystal marketplace (issue 368 (on Google Code)).
+  1. (minor) FS: Fixed some formatting in recipe manager.
+
 ## Revision 572 (on Google Code)
   1. (minor) FS: Ported Recipe Manager (Blueprint manager) from SS2
 
