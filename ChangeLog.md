@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 588 (on Google Code)
+  1. (minor) SS2: fixed the quick-change combat set (shortcut Shift+1, etc.) after the update
+
 ## Revision 587 (on Google Code)
   1. (Major) FS: Modified Inventory Manager (personal and guild) to add data from rubicksman's item list. You can now view and sort by where the item is and also by item type (gloves, helmet etc).
   1. (minor) FS: Cut down fsData.js for size.
