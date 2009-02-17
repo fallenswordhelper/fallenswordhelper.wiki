@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 584 (on Google Code)
+## Revision 585 (on Google Code)
   1. (minor) Re-added the second way to detect advisor page. Should only work in index.php (without ?xxx=yyy) now (issue 374 (on Google Code)).
 
 ## Revision 583 (on Google Code)
