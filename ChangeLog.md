@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 583 (on Google Code)
+  1. (minor) FS. temp rollback of r582 (on Google Code) FS change as it broke Profile and Arena pages. This will be updated again in a future update. issue 374 (on Google Code).
+
 ## Revision 581 (on Google Code)
   1. (minor) Corrected issue with advisor (added a more generic way to detect the page - should work at most similar pages)
 
