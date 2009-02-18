@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 592 (on Google Code)
+  1. (minor) SS2: Correct link to monster log in menu
+
 ## Revision 591 (on Google Code)
   1. (Major) FS: Ported monster log (creature log) from SS2.
   1. (Major) FS: Ported monster highlight (elites etc) from SS2.
