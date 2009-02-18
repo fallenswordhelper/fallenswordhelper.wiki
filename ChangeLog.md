@@ -1,7 +1,15 @@
 # A version by version list of changes made to the script
 
+## Revision 591 (on Google Code)
+  1. (Major) FS: Ported monster log (creature log) from SS2.
+  1. (Major) FS: Ported monster highlight (elites etc) from SS2.
+  1. (Major) SS2: Ported no kill list from FS.
+  1. (Major) SS2: Added filtering for level and item type to Blueprint Manager.
+  1. (minor) Added monster log (creature/entity log) to menu (when enabled).
+  1. (minor) SS2: Added item type to backpack manager (as in FS, but data is provided by SS2 itself, no reason for any external data, as in FS).
+
 ## Revision 589 (on Google Code)
-  1. (minor) FS. issue 376 (on Google Code). Updated script to prevent do not kill from showing creature in red if you are not using the quick kill function. The do not kill functionality only works if you are using the keyboard to kill and only if quick kill is enabled
+  1. (minor) FS: Updated script to prevent do not kill from showing creature in red if you are not using the quick kill function. The do not kill functionality only works if you are using the keyboard to kill and only if quick kill is enabled (issue 376 (on Google Code)).
 
 ## Revision 588 (on Google Code)
   1. (minor) SS2: fixed the quick-change combat set (shortcut Shift+1, etc.) after the update
