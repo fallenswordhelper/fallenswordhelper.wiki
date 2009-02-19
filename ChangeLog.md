@@ -1,5 +1,17 @@
 # A version by version list of changes made to the script
 
+## Revision 595 (on Google Code)
+  1. (minor) FS: Fixed missing function in Preferences (showMonsterLog)
+
+## Revision 594 (on Google Code)
+  1. (minor) Added option to disable monster coloring
+  1. (minor) FS: Fixed coloring of Super Elites (hopefully - I haven't seen any SE yet :))
+  1. (minor) Made links to the site more prominent.
+  1. (minor) Changed the default for quick kill to true (this will affect new players mostly - I hope all current players know you can enable quick kill [quick kill by type - that's gone!](not.md) from preferences).
+  1. (minor) FS: Fixed issue with image not appearing on mouseover of the "view creature" button.
+  1. (minor) Fixed cosmetic issues with monster log.
+  1. (minor) Fixed issue with not parsing monster stats larger than 1000 (issue 382 (on Google Code)). Of course existing data will still be corrupt.
+
 ## Revision 592 (on Google Code)
   1. (minor) SS2: Correct link to monster log in menu
 
