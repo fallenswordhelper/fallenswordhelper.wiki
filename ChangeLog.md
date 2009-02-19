@@ -1,7 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 597 (on Google Code)
+  1. (Major) Logged in status remains for 30 seconds (issue 41 (on Google Code))
+  1. (minor) Cleaned up some code (date serialization, storing JSON values)
+
 ## Revision 596 (on Google Code)
-  1. (minor) SS2: Fixed quick kill - it should now point to monsters (entities) instead of players!
+  1. (minor) SS2: Fixed quick kill - it should now point to monsters (entities) instead of players! (issue 388 (on Google Code) and issue 389 (on Google Code))
 
 ## Revision 595 (on Google Code)
   1. (minor) FS: Fixed missing function in Preferences (showMonsterLog)
