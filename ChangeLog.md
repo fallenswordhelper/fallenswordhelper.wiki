@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 600 (on Google Code)
+  1. (minor) FS: Fixed guild group creation
+  1. (minor) SS2: Added guild group creation / go to guild keyboard shortcuts
+
 ## Revision 599 (on Google Code)
   1. (minor) Added commas to the online members XP mouseover.
 
