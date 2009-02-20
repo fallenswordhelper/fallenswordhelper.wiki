@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 599 (on Google Code)
+  1. (minor) Added commas to the online members XP mouseover.
+
 ## Revision 598 (on Google Code)
   1. (Major) FS: Changed keyboard shortcuts: "g" (lower case) goes to guild, "G" (upper case) creates a group.
   1. (minor) SS2: Updated Mission Manager (issue 396 (on Google Code))
