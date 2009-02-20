@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 601 (on Google Code)
+  1. (Major) I think I finally fixed the auto update issue! (latest victim was in issue 390 (on Google Code))
+
 ## Revision 600 (on Google Code)
   1. (minor) FS: Fixed guild group creation
   1. (minor) SS2: Added guild group creation / go to guild keyboard shortcuts
