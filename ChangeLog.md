@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 598 (on Google Code)
+  1. (Major) FS: Changed keyboard shortcuts: "g" (lower case) goes to guild, "G" (upper case) creates a group.
+  1. (minor) SS2: Updated Mission Manager (issue 396 (on Google Code))
+
 ## Revision 597 (on Google Code)
   1. (Major) Logged in status remains for 30 seconds (issue 41 (on Google Code))
   1. (minor) Cleaned up some code (date serialization, storing JSON values)
