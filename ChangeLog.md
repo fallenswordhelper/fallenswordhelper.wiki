@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 609 (on Google Code)
+  1. (Major) SS2: Ported preview player's infor in quick buff screen
+  1. (minor) SS2: Fixed the quick-change combat set
+
 ## Revision 607 (on Google Code)
   1. (minor) Added more firefox related browsers in browser detection.
   1. (minor) Fix for guild online list error when a new member is added to the guild.
