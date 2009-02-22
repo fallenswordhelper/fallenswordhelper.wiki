@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 607 (on Google Code)
+  1. (minor) Added more firefox related browsers in browser detection.
+  1. (minor) Fix for guild online list error when a new member is added to the guild.
+
 ## Revision 606 (on Google Code)
   1. (minor) Fixes for autoupdate.
 
