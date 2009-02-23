@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 611 (on Google Code)
+  1. (minor) SS2: Fixed error in popup pages (e.g. quick buff).
+
 ## Revision 610 (on Google Code)
   1. (Major) SS2: Ported preview player's infor in quick buff screen (may need a reinstall to get calfSystem updated)
   1. (minor) SS2: Fixed the quick-change combat set
