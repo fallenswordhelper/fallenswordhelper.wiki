@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 613 (on Google Code)
+  1. (Major) FS: Ported template in private message screen (issue 379 (on Google Code))
+
 ## Revision 612 (on Google Code)
   1. (Major) SS2: Added template in private message screen (issue 379 (on Google Code))
 
