@@ -1,5 +1,19 @@
 # A version by version list of changes made to the script
 
+## Revision 616 (on Google Code)
+  1. (Major) Make entity log sortable with default sort by level and with larger image tooltip(issue 416 (on Google Code))
+  1. (minor) SS2: fixed a time display format in combat log
+
+## Revision 615 (on Google Code)
+  1. (Major) Added option to quick send money to another player from the world screen (issue 167 (on Google Code))
+  1. (minor) SS2: Ported bio compression from FS
+  1. (minor) SS2: Changed warning message for "Do Not Kill List" to cyan from blue.
+
+## Revision 614 (on Google Code)
+  1. (minor) Inventory Manager (personal/guild/faction) cosmetic changes
+  1. (minor) Inventory Manager fix for when an item is removed from GS when parsing (issue 411 (on Google Code))
+  1. (minor) Changed warning message for "Do Not Kill List" to blue, to avoid confusing with Super Elite (issue 415 (on Google Code))
+
 ## Revision 613 (on Google Code)
   1. (Major) FS: Ported template in private message screen (issue 379 (on Google Code))
 
