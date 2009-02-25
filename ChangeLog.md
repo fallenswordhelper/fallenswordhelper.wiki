@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 617 (on Google Code)
+  1. (minor) SS2: Fixed Backpack Manager (not show wearable items in backpack before)
+
 ## Revision 616 (on Google Code)
   1. (Major) Make entity log sortable with default sort by level and with larger image tooltip(issue 416 (on Google Code))
   1. (minor) SS2: fixed a time display format in combat log
