@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 618 (on Google Code)
+  1. (Major) SS2: Ported fast wear from FS
+
 ## Revision 617 (on Google Code)
   1. (minor) SS2: Fixed Backpack Manager (not show wearable items in backpack before)
 
