@@ -1,9 +1,9 @@
 # A version by version list of changes made to the script
 
 ## Revision 619 (on Google Code)
-  1. (minor) FS. issue 421 (on Google Code). Fixed the issue that guild chat/log widgets can fail if the user has guild online list disabled or if the user doesn't have a guild.
-  1. (minor) FS. issue 295 (on Google Code). Added coloring to the logs if an ally or enemy sends you a message (Blue for Ally, Red for Enemy). Only works if you first visit the Profile page.
-  1. (minor) FS. issue 394 (on Google Code). Fixed the issue with Arena moves no longer showing on the join screen.
+  1. (minor) FS: Fixed the issue that guild chat/log widgets can fail if the user has guild online list disabled or if the user doesn't have a guild (issue 421 (on Google Code)).
+  1. (minor) FS: Added coloring to the logs if an ally or enemy sends you a message (Blue for Ally, Red for Enemy). Only works if you first visit the Profile page (issue 295 (on Google Code)).
+  1. (minor) FS: Fixed the issue with Arena moves no longer showing on the join screen (issue 394 (on Google Code)).
 
 ## Revision 618 (on Google Code)
   1. (Major) SS2: Ported fast wear from FS
@@ -12,7 +12,7 @@
   1. (minor) SS2: Fixed Backpack Manager (not show wearable items in backpack before)
 
 ## Revision 616 (on Google Code)
-  1. (Major) Make entity log sortable with default sort by level and with larger image tooltip(issue 416 (on Google Code))
+  1. (Major) Make entity log sortable with default sort by level and with larger image tooltip (issue 416 (on Google Code))
   1. (minor) SS2: fixed a time display format in combat log
 
 ## Revision 615 (on Google Code)
