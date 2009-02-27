@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 620 (on Google Code)
+  1. (minor) Fixed issue with "Show Only Useable Items" is one level out (issue 432 (on Google Code))
+
 ## Revision 619 (on Google Code)
   1. (minor) FS: Fixed the issue that guild chat/log widgets can fail if the user has guild online list disabled or if the user doesn't have a guild (issue 421 (on Google Code)).
   1. (minor) FS: Added coloring to the logs if an ally or enemy sends you a message (Blue for Ally, Red for Enemy). Only works if you first visit the Profile page (issue 295 (on Google Code)).
