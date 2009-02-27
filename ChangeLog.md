@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 624 (on Google Code)
+  1. (Major) SS2: Added class skill quick cast popup when click on class icon next to kill power bar (issue 433 (on Google Code))
+
 ## Revision 623 (on Google Code)
   1. (minor) Fixed issue with "Show Only Useable Items" is one level out (issue 432 (on Google Code))
 
