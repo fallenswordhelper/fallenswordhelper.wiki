@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 620 (on Google Code)
+## Revision 623 (on Google Code)
   1. (minor) Fixed issue with "Show Only Useable Items" is one level out (issue 432 (on Google Code))
 
 ## Revision 619 (on Google Code)
