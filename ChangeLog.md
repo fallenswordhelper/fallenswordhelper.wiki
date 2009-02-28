@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 630 (on Google Code)
+  1. (minor) FS: Fixed advisor sorting (issue 434 (on Google Code))
+
 ## Revision 629 (on Google Code)
   1. (minor) FS: Ported lvl and rank column in advisor (issue 98 (on Google Code))
 
