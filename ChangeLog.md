@@ -1,8 +1,7 @@
 # A version by version list of changes made to the script
 
 ## Revision 638 (on Google Code)
-  1. (minor) FS: Bug fix for AH quick search saving of the text area introducted in
-r636 (on Google Code). Text area will not save without this fix.
+  1. (minor) FS: Bug fix for AH quick search saving of the text area introducted in r636 (on Google Code). Text area will not save without this fix.
 
 ## Revision 636 (on Google Code)
   1. (minor) FS: Fixed AH template enhancements so that you can delete the default template and also enter templates with null buy now values. issue 439 (on Google Code).
