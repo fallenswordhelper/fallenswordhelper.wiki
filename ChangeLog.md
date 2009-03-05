@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 633 (on Google Code)
+  1. (minor) Fixed case where a backslash ("\") would break drop item page (issue 449 (on Google Code)).
+  1. (minor) Fixed inventory manager to also wipe backslashes.
+
 ## Revision 632 (on Google Code)
   1. (minor) SS2: Add item class to Inventory Manager and update "Useable Items" to use class information
 
