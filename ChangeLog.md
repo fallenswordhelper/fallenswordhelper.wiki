@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 648 (on Google Code)
+  1. (minor) SS2: Fixed footprints in large map (issue 457 (on Google Code))
+
 ## Revision 646 (on Google Code)
   1. (minor) SS2: Fixed error refreshing Faction Inventory with resource (issue 450 (on Google Code))
 
