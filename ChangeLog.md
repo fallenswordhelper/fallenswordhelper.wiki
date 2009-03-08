@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 649 (on Google Code)
+  1. (minor) Some code cleanup.
+
 ## Revision 648 (on Google Code)
   1. (minor) SS2: Fixed footprints in large map (issue 457 (on Google Code))
 
