@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 651 (on Google Code)
+  1. (minor) SS2: Fixed faction history editor (enable character count, preview update on keypress, remove <br />)
+
 ## Revision 650 (on Google Code)
   1. (minor) SS2: Fixed quick heal (h) and map quick action (=) disabled after r649 (on Google Code).
 
