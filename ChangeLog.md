@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 657 (on Google Code)
+  1. (minor) SS2: Updated mission manager data for lvl 81-90 missions (issue 472 (on Google Code))
+
 ## Revision 653 (on Google Code)
   1. (minor) FS: Tweaked log coloring so more log messages show colored names if they are guildmates, allies or enemies. Also added [Reply | etc | Buff ](.md) links to more messages. Also made it so that [Reply | etc | Buff ](.md) is not split between lines (looked funny to me). Also removed ignore link for guildmates (that would just be rude).
   1. (minor) FS: Added button to online guild list that allows you to reset the saved memberlist if you are having issues with it (we had quite a few bug reports and until we track it down we are providing a means to reset it). Reseting the list will force it to refresh on a new page load (so most of the time you won't notice a difference). issue 460 (on Google Code).
