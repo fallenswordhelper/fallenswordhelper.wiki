@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 661 (on Google Code)
+  1. (minor) FS: Added Active arena count to arena screen. issue 257 (on Google Code)
+  1. (minor) FS: Fixed mouseover on X's on the guild manage page so it looks like it does on the profile page.
+  1. (minor) FS: Added links on creature page to FSG and Wiki. issue 209 (on Google Code)
+
 ## Revision 659 (on Google Code)
   1. (major) FS: New feature for create auction screen to show the item you are auctioning on the 2nd page of the auction screen (where you decide how much to list it for).
   1. (minor) FS: Fix for Fast Wear when you have no enemies. issue 431 (on Google Code)
