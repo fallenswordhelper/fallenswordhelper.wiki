@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 666 (on Google Code)
+  1. (minor) FS: Fix for imp counter caused by bug in feature added in r663 (on Google Code) where you stay on the world screen if you remove a buff. issue 50 (on Google Code)
+
 ## Revision 664 (on Google Code)
   1. (minor) FS: Fixed error in world screen when you don't have any buffs on
 
