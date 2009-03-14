@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 664 (on Google Code)
+  1. (minor) FS: Fixed error in world screen when you don't have any buffs on
+
 ## Revision 663 (on Google Code)
   1. (major) FS: After removing a buff from the world screen it will stay on the world screen (and refresh the page). issue 50 (on Google Code)
   1. (minor) Added scroll bars to quick buff screen. issue 429 (on Google Code)
