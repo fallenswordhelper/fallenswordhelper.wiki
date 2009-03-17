@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 668 (on Google Code)
+  1. (Major) SS2: Added evolution stat calculator in player's profile
+  1. (minor) SS2: Fixed large map not display current position (issue 457 (on Google Code))
+
 ## Revision 666 (on Google Code)
   1. (minor) FS: Fix for imp counter caused by bug in feature added in r663 (on Google Code) where you stay on the world screen if you remove a buff. issue 50 (on Google Code)
 
