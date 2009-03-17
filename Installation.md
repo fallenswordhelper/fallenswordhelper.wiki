@@ -13,9 +13,9 @@ For more information, see [UserScripts.org Guide](http://userscripts.org/about/i
   1. After installing Firefox, go to the [Greasemonkey installation page](https://addons.mozilla.org/en-US/firefox/addon/748)
   1. Click on the "Add to Firefox" button
   1. Restart your browser
-  1. Come back [here](http://code.google.com/p/fallenswordhelper/) and click on [Install Script](http://fallenswordhelper.googlecode.com/svn/trunk/fallenswordhelper.user.js)
+  1. Come back [here](http://code.google.com/p/fallenswordhelper/) and click on [FS Install Script](http://fallenswordhelper.googlecode.com/svn/trunk/fallenswordhelper.user.js) for FallenSword, or [SS2 Install Script](http://fallenswordhelper.googlecode.com/svn/trunk/sigmastormhelper.user.js) for SigmaStorm2.
   1. Press "Install" (you might have to wait 3 seconds before you can)
-  1. You're done. Return to [Fallen Sword](http://www.fallensword.com)
-  1. To check if the script was installed, go to [Character > Preferences](http://fallensword.com/index.php?cmd=settings) on the Fallen Sword menu. At the end of the preferences page, you should see a new section, called "Fallen Sword Helper configuration"
+  1. You're done. Return to [Fallen Sword](http://www.fallensword.com) or [SigmaStorm2](http://www.sigmastorm2.com)
+  1. To check if the script was installed, go to [Character > Preferences](http://fallensword.com/index.php?cmd=settings) on the Fallen Sword menu, or [Character > Config](http://sigmastorm2.com/index.php?cmd=settings) on the Sigma Storm 2 menu. At the end of the preferences page, you should see a new section, called "Fallen Sword Helper configuration" / "Sigma Storm Helper configuration"
 
 Enjoy!
