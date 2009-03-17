@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 669 (on Google Code)
+  1. (minor) SS2: (Ported from FS) Tweaked log coloring so more log messages show colored names if they are guildmates, allies or enemies. Also added [Reply | etc | Buff ](.md) links to more messages. Also made it so that [Reply | etc | Buff ](.md) is not split between lines (looked funny to me). Also removed ignore link for guildmates (that would just be rude).
+
 ## Revision 668 (on Google Code)
   1. (Major) SS2: Added evolution stat calculator in player's profile
   1. (minor) SS2: Fixed large map not display current position (issue 457 (on Google Code))
