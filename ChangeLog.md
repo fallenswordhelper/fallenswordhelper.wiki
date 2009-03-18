@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 672 (on Google Code)
+  1. (minor) SS2: Fixed Reply|Trade|... links in log (issue 483 (on Google Code))
+  1. (minor) SS2: Fixed ally color in chat (issue 482 (on Google Code))
+
 ## Revision 669 (on Google Code)
   1. (minor) SS2: (Ported from FS) Tweaked log coloring so more log messages show colored names if they are guildmates, allies or enemies. Also added [Reply | etc | Buff ](.md) links to more messages. Also made it so that [Reply | etc | Buff ](.md) is not split between lines (looked funny to me). Also removed ignore link for guildmates (that would just be rude).
 
