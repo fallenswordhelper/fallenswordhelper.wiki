@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 673 (on Google Code)
+  1. (minor) SS2: Fixed error if you have no enemies or allies
+
 ## Revision 672 (on Google Code)
   1. (minor) SS2: Fixed Reply|Trade|... links in log (issue 483 (on Google Code))
   1. (minor) SS2: Fixed ally color in chat (issue 482 (on Google Code))
