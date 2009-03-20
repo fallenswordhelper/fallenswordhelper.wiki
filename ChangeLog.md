@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 674 (on Google Code)
+  1. (minor) SS2: Fixed rank player button (issue 484 (on Google Code))
+  1. (minor) SS2: Ported reset faction list from FS: allows you to reset the saved memberlist if you are having issues with it.
+
 ## Revision 673 (on Google Code)
   1. (minor) SS2: Fixed error if you have no enemies or allies
 
