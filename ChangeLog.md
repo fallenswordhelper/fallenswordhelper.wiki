@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 675 (on Google Code)
+  1. (Major) FS: Add arena lvl filter, remember arena sort criteria from last view
+
 ## Revision 674 (on Google Code)
   1. (minor) SS2: Fixed rank player button (issue 484 (on Google Code))
   1. (minor) SS2: Ported reset faction list from FS: allows you to reset the saved memberlist if you are having issues with it.
