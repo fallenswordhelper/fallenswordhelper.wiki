@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 676 (on Google Code)
+  1. (minor) FS: Fixed quest data (issue 501 (on Google Code))
+  1. (minor) FS: Added more shortcut (shift + 6 to 9) for changing combat set (issue 474 (on Google Code))
+  1. (minor) FS: Added arena sort by State (Open / In Progress)  (issue 499 (on Google Code))
+
 ## Revision 675 (on Google Code)
   1. (Major) FS: Add arena lvl filter, remember arena sort criteria from last view
 
