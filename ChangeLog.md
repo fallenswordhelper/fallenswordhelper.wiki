@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 677 (on Google Code)
+  1. (minor) SS2: Fixed fast take / fast wear function not working after the stackable update
+  1. (minor) SS2: Remove "1/1" under items in profile inventory, faction store
+
 ## Revision 676 (on Google Code)
   1. (minor) FS: Fixed quest data (issue 501 (on Google Code))
   1. (minor) FS: Added more shortcut (shift + 6 to 9) for changing combat set (issue 474 (on Google Code))
