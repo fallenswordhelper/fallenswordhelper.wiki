@@ -1,5 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 678 (on Google Code)
+  1. (minor) FS: Added preference for auto sorting arena listings. Defaults to off. issue 502 (on Google Code)
+  1. (minor) FS: Hid the HCS added "Trade" link. The two options are now "Trade" (Regular Trade) and "ST" (Secure Trade). issue 504 (on Google Code) and issue 506 (on Google Code)
+  1. (minor) FS: Hid the "Wear" link for non-wearable gear (e.g. plants). issue 493 (on Google Code) and issue 511 (on Google Code)
+  1. (minor) FS: Removed Death Dealer and Vision from the skills that go gray if less than 75 points is invested. issue 480 (on Google Code)
+
+
 ## Revision 677 (on Google Code)
   1. (minor) SS2: Fixed fast take / fast wear function not working after the stackable update
   1. (minor) SS2: Remove "1/1" under items in profile inventory, faction store
