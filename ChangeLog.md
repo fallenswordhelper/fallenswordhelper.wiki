@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 683 (on Google Code)
+  1. (minor) Add ingame shortcut keys and links description in the wiki page (wiki/index)
+
 ## Revision 679 (on Google Code)
   1. (minor) SS2: Fixed bug not able to move items to folder (issue 518 (on Google Code))
 
