@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 679 (on Google Code)
+  1. (minor) SS2: Fixed bug not able to move items to folder (issue 518 (on Google Code))
+
 ## Revision 678 (on Google Code)
   1. (minor) FS: Added preference for auto sorting arena listings. Defaults to off. issue 502 (on Google Code)
   1. (minor) FS: Hid the HCS added "Trade" link. The two options are now "Trade" (Regular Trade) and "ST" (Secure Trade). issue 504 (on Google Code) and issue 506 (on Google Code)
