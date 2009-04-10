@@ -88,7 +88,31 @@ Actually, since features are added very frequently, there may be a lot more than
   1. Preferences page has customizations for most of the functionality (mainly enable/disable).
   1. Auto update functionality - every six hours a request is made to see if there's a new version.
 
-My in-game name is Coccinella - feel free to contact me for any questions or remarks
+## Ingame Shortcut Keys and Links
+  1. Moving: a, w, d, x, q, e, c, z as without this script
+  1. Moving: left, right, up, down arrow
+  1. Repair: r as without this script
+  1. Quick kill monster without going away from world screen: number 1 - 8
+  1. Create group/squad: G (Shift + g)
+  1. Go to guild/faction page: g
+  1. Join all groups/squad: j
+  1. Back pack: b
+  1. Return to world page: 0
+  1. Open map: m (map opened in new tab)
+  1. Go to profile/datasheet: p
+  1. Open mini map: n
+  1. Move to next/previous page: > < (only works in pages that have ">", "<" button to move, such as AH/TH, log page)
+  1. Change combat set: Shift + # where # is a number from 1 to 9
+  1. Scroll combat log: PageUp, PageDown (only in world page with visible combat log)
+  1. Toggle footprint: [[x](x.md)] or [[v](v.md)] icons under world map in world screen
+  1. Quick gold/credit send: gold/credit icon under world map in world screen (must enable this feature in Preference/Config page first)
+### Sigmastorm2 Specific Keys and Links
+  1. Open shop, augmentation center, engineering center, using health center: = (you must be at the shop, center)
+  1. Quick heal: h (you need to have your class healing skill, and have enough in skill power bar)
+  1. Quick heal link: the heart icon on the left of the health bar
+  1. Quick class skill cast: the class icon on the right of the skill power bar
+
+My Fallensword in-game name is Coccinella - feel free to contact me for any questions or remarks. For Sigmastorm2, please contact [dkwizard](http://www.sigmastorm2.com/index.php?cmd=profile&player_id=1191381).
 
 [Installation](Installation.md)
 [FAQ](FAQ.md)
