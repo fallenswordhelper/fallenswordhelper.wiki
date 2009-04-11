@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 684 (on Google Code)
+  1. (minor) FS: Added Fast Take to Mailbox screen. issue 409 (on Google Code)
+  1. (minor) FS: Added Fast Cancel to My Auctions screen. issue 266 (on Google Code)
+  1. (minor) FS: Fixed extremely minor bug that showed up if you tried to list an auction but had no slots left.
+
 ## Revision 683 (on Google Code)
   1. (minor) Add ingame shortcut keys and links description in the wiki page (wiki/index)
 
