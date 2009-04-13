@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 686 (on Google Code)
+  1. (minor) FS: Fixed minor bug with Fast Cancel for the AH. Only the first page was showing up the Fast Cancel functionality. issue 528 (on Google Code)
+
 ## Revision 684 (on Google Code)
   1. (minor) FS: Added Fast Take to Mailbox screen. issue 409 (on Google Code)
   1. (minor) FS: Added Fast Cancel to My Auctions screen. issue 266 (on Google Code)
