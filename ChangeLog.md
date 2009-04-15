@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 689 (on Google Code)
+  1. (minor) SS2: Fixed player stats calculator bug when set does not have 3 pieces
+
 ## Revision 688 (on Google Code)
   1. (minor) SS2: Ported Fast Cancel in My Auctions screen
   1. (minor) SS2: Ported Fast Take in Mailbox screen
