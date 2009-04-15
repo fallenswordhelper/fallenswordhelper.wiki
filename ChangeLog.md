@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 688 (on Google Code)
+  1. (minor) SS2: Ported Fast Cancel in My Auctions screen
+  1. (minor) SS2: Ported Fast Take in Mailbox screen
+  1. (minor) SS2: Fixed Backpack Manager (issue 529 (on Google Code))
+  1. (minor) SS2: Added more shortcut (shift + 6 to 9) for changing combat set (issue 474 (on Google Code))
+
 ## Revision 686 (on Google Code)
   1. (minor) FS: Fixed minor bug with Fast Cancel for the AH. Only the first page was showing up the Fast Cancel functionality. issue 528 (on Google Code)
 
