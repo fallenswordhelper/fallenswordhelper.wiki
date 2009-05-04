@@ -1,5 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 702 (on Google Code)
+  1. (minor) FS: Fixed issue with new stamina calculator on the upgrade page if you had more than 999 FSP on hand (damn commas - wish I had more than 999 FSP and actually had this issue).
+  1. (minor) FS: Fixed issue with relic calculator when one of the defenders was terminated or their profile no longer exists (although I am not sure what happens if the lead defender is terminated). This was happening at the Blue Chasm.
+  1. (minor) FS: Hid the list of offline defenders if you did not own the relic (i.e. it is only for figuring out who is not currently defending an already held relic - it is pointless if you do not hold it).
+  1. (minor) FS: Fixed level for Harvest quest (typo). issue 550 (on Google Code).
+  1. (minor) FS: Fixed minor error when looking at an expired or terminated player.
+
 ## Revision 700 (on Google Code)
   1. (minor) FS: Added "Bid no Refresh" button to the AH. If you use this button it will place your bid, but not refresh the screen (similar to fast wear, fast take, etc). issue 530 (on Google Code).
   1. (minor) FS: On the page where you spend your FSP, I removed the ability to sell 1FSP for 50k gold and put a link to the marketplace. I also added counters to both the + stam boxes that will show you how many stam you will get for the FSP you type in (capped at the amount you have on hand).
