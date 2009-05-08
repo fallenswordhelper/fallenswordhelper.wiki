@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 707 (on Google Code)
+  1. (minor) FS: Update to Quick Buff screen. Buff Packs can now have nicknames and show the total stamina required to cast the pack. Old packs will still work, but will not show a nickname or stamina total. Only new packs will show this data. issue 428 (on Google Code)
+
 ## Revision 705 (on Google Code)
   1. (minor) FS: Update to Online Players list to show guildless players. issue 477 (on Google Code).
 
