@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 709 (on Google Code)
+  1. (minor) SS2: Ported from FS: "Bid no Refresh" button to the TH.  If you use this button it will place your bid, but not refresh the screen (similar to fast wear, fast take, etc).
+  1. (minor) SS2: Ported from FS: On the page where you spend your FC, I removed the ability to sell 1FC for 1k credit and put a link to the crystal market. I also added counters to both the + energy boxes that will show you how many stam you will get for the FC you type in (capped at the amount you have on hand).
+  1. (minor) SS2: Fixed squad page, now it will display the local time that each squad will expire, an indicator of the min join level you have set for your squad, the level of leader, color the squad leader green if they were online, add button to show squad stats.
+
 ## Revision 707 (on Google Code)
   1. (minor) FS: Update to Quick Buff screen. Buff Packs can now have nicknames and show the total stamina required to cast the pack. Old packs will still work, but will not show a nickname or stamina total. Only new packs will show this data. issue 428 (on Google Code)
 
