@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 712 (on Google Code)
+  1. (minor) FS: If buff master buff is active, added the time remaining on buff as of when the window was opened. issue 557 (on Google Code)
+  1. (minor) FS: Fixed typo for the Assist buff. Any existing buff packs including this buff will need to be recreated to calculate the total stam cost of the buff pack correctly. issue 556 (on Google Code)
+  1. (minor) FS: Added quest info for levels 597-645 (thanks to andypearce). issue 558 (on Google Code)
+  1. (minor) FS: Fix AH sorts when you are looking at a players auctions. issue 195 (on Google Code)
+
 ## Revision 710 (on Google Code)
   1. (minor) FS: Added an as-you-click stamina counter that sums up how much stamina you will use for the currently selected buffs. issue 495 (on Google Code).
 
