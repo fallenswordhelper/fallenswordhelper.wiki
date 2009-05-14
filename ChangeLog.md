@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 716 (on Google Code)
+  1. (minor) FS: Added option to option quick links in a new window. issue 442 (on Google Code)
+  1. (minor) FS: Fixed typo for the Bloodthirst buff. Any existing buff packs including this buff will need to be recreated to calculate the total stam cost of the buff pack correctly. issue 563 (on Google Code)
+  1. (minor) FS: The guild member list updates every 5 mins if have the guild online list disabled (so correct lvls/ranks show in Advisor). issue 475 (on Google Code)
+  1. (minor) FS: Indicate on the creature evaluator if a lower level CA can be used. Note this only applies to the creature being viewed, not all creatures of that type, so viewer discretion is advised. issue 186 (on Google Code)
+
 ## Revision 714 (on Google Code)
   1. (minor) FS: Added auto sort to AH when you search for an item to sort by min bid when you first run the search instead of sorting by time remaining. issue 83 (on Google Code)
   1. (minor) FS: Added trim to hunting buffs in case a player puts a space at either end of each buff. issue 561 (on Google Code)
