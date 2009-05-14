@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 718 (on Google Code)
+  1. (minor) FS: Updated text on AH for Crystalline items to show durabiilty without having to mouseover. issue 481 (on Google Code)
+
 ## Revision 716 (on Google Code)
   1. (minor) FS: Added option to option quick links in a new window. issue 442 (on Google Code)
   1. (minor) FS: Fixed typo for the Bloodthirst buff. Any existing buff packs including this buff will need to be recreated to calculate the total stam cost of the buff pack correctly. issue 563 (on Google Code)
