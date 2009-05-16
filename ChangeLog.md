@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 722 (on Google Code)
+  1. (minor) FS: Added quick drop functionality. It defaults to "Off". You turn it on via the manage page (link at the top), there is a confirmation dialog when you turn the link on. THIS IS AN INSTANT QUICK DROP. Use it carefully. NO REFUNDS. If you don't like this feature, don't turn it on! issue 344 (on Google Code), issue 427 (on Google Code)
+
 ## Revision 721 (on Google Code)
   1. (minor) SS2: Cleaned up some code (removed relics, IMP & CA, arena related code)
   1. (minor) SS2: Changed Combat Evaluation to some more reasonable formula
