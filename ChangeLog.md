@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 725 (on Google Code)
+  1. (minor) SS2: Fixed footprint broken after FS Titan update.
+
 ## Revision 724 (on Google Code)
   1. (minor) FS & SS2: Fixed minimap (shortcut key 'n') broken after FS Titan update.
 
