@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 724 (on Google Code)
+  1. (minor) FS & SS2: Fixed minimap (shortcut key 'n') broken after FS Titan update.
+
 ## Revision 722 (on Google Code)
   1. (minor) FS: Added quick drop functionality. It defaults to "Off". You turn it on via the manage page (link at the top), there is a confirmation dialog when you turn the link on. THIS IS AN INSTANT QUICK DROP. Use it carefully. NO REFUNDS. If you don't like this feature, don't turn it on! issue 344 (on Google Code), issue 427 (on Google Code)
 
