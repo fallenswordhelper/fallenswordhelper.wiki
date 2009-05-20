@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 726 (on Google Code)
+  1. (minor) FS: Fixed minimap broken, fixed big world map not showing current posision.
+
 ## Revision 725 (on Google Code)
   1. (minor) SS2: Fixed footprint broken after FS Titan update.
 
