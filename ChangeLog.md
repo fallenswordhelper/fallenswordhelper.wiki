@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 731 (on Google Code)
+  1. (minor) FS: Added scout tower info to the Titan screen so you can get to all the information quickly from the main screen. issue 580 (on Google Code).
+
 ## Revision 729 (on Google Code)
   1. (minor) FS: Added check and calculation for the constitution buff to the calculate relic stats page. It also lists the effective defense for DC225 and DC175 (saves you having to calculate it yourself). issue 578 (on Google Code)
   1. (minor) FS: Added coloring to the AH screen if one of your guild mages (green), allies (blue) or enemies (red) has a current bid on an item. issue 565 (on Google Code)
