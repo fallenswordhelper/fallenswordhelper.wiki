@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 733 (on Google Code)
+  1. (minor) FS: Fixed minor bug in log messages if someone completed a bounty you listed. issue 582 (on Google Code)
+
 ## Revision 731 (on Google Code)
   1. (minor) FS: Added scout tower info to the Titan screen so you can get to all the information quickly from the main screen. issue 580 (on Google Code).
 
