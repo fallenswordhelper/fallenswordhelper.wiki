@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 735 (on Google Code)
+  1. (minor) FS: Another fix to issue 582 (on Google Code).
+
 ## Revision 733 (on Google Code)
   1. (minor) FS: Fixed minor bug in log messages if someone completed a bounty you listed. issue 582 (on Google Code)
 
