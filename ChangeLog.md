@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 736 (on Google Code)
+  1. (minor) SS2: Updated mission manager data for lvl 111-120 missions ( issue 586 (on Google Code))
+  1. (minor) SS2: Fixed quick class-skill buff to response within the page
+  1. (minor) SS2: Faction Inventory Manager is clickable, click on an item will go to the report page with that item filtered (should port to FS)
+
 ## Revision 735 (on Google Code)
   1. (minor) FS: Another fix to issue 582 (on Google Code).
 
