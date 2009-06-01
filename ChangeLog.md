@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 739 (on Google Code)
+  1. (minor) SS2: Fixed Config page layout
+
 ## Revision 738 (on Google Code)
   1. (minor) SS2: Added visible personal data (atk, def, arm, dmg, hp, skill power) to world screen
 
