@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 743 (on Google Code)
+  1. (Major) FS & SS2: Added 7-day summary in Guild/Faction Advisor (issue 52 (on Google Code))
+
 ## Revision 742 (on Google Code)
   1. (minor) SS2: Fixed quick extract when your components are full
   1. (minor) SS2: Fixed skill power in world screen, added bp information
