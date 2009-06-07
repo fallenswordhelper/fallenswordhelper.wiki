@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 744 (on Google Code)
+  1. (Major) SS2: Added minimal personal status in the Config page. When your attack, defense, armor, damage, HP, skill power do not meet these minimal requirement, they will turn red on the world screen. Also, the back pack status will be red if it is full.
+
 ## Revision 743 (on Google Code)
   1. (Major) FS & SS2: Added 7-day summary in Guild/Faction Advisor (issue 52 (on Google Code))
 
