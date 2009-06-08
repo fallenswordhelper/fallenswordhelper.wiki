@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 746 (on Google Code)
+  1. (Major) FS & SS2: Added quick wear/use/extract Manager (shortcut v, or Quick Wear from profile/datasheet page)
+  1. (minor) SS2: Fixed name of credit and FC in auction template (issue 602 (on Google Code))
+
 ## Revision 745 (on Google Code)
   1. (minor) FS: Fixed Guild Advisor of previous days
   1. (minor) FS: Added [All](Select.md),[None](Select.md) on Inventory Manager, some code optimization.
