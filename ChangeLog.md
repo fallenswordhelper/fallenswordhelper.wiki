@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 748 (on Google Code)
+  1. (minor) SS2: Updated mission manager data for lvl 121-130 missions (issue 605 (on Google Code))
+
 ## Revision 747 (on Google Code)
   1. (minor) FS: Fixed quick wear/use/extract Manager (shortcut "v") not display items not from main folder.
 
