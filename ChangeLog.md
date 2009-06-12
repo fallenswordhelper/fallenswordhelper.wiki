@@ -1,4 +1,5 @@
 # A version by version list of changes made to the script
+
 ## Revision 751 (on Google Code)
   1. (minor) SS: Edited mission manager data as the level 45-50 missions weren't correct.
 
