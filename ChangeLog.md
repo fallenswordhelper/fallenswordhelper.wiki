@@ -1,7 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 754 (on Google Code)
+  1. (minor) SS2: Fixed footprint and minimap broken after the Behemoth appearance
+  1. (minor) SS2: Added item stats to the Quick Wear Manager (you need to refresh Inventory Manager before you see the stats there)
+
 ## Revision 751 (on Google Code)
-  1. (minor) SS: Edited mission manager data as the level 45-50 missions weren't correct.
+  1. (minor) SS2: Edited mission manager data as the level 45-50 missions weren't correct.
 
 ## Revision 750 (on Google Code)
   1. (minor) FS: Added CA level needed info to combat evaluation. It will now give information about the CA level needed to 1-hit the creature you are looking at. issue 584 (on Google Code)
