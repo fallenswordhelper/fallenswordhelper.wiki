@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 756 (on Google Code)
+  1. (minor) FS: Fixed minor bug with the world screen combat logs inadvertantly introduced in the last update.
+
 ## Revision 754 (on Google Code)
   1. (minor) SS2: Fixed footprint and minimap broken after the Behemoth appearance
   1. (minor) SS2: Added item stats to the Quick Wear Manager (you need to refresh Inventory Manager before you see the stats there)
