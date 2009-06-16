@@ -1,8 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 758 (on Google Code)
+  1. (minor) SS2: Added filter in Quick Wear Manager (enable filter to easily access stims, health packs)
+
 ## Revision 757 (on Google Code)
-  1. (minor) SS: Added Shortcut key k to fill a Mind Stone for Purists.
-  1. (minor) SS: Added Shortcut key K to fill a Mind Shard for Purists.
+  1. (minor) SS2: Added Shortcut key k to fill a Mind Stone for Purists.
+  1. (minor) SS2: Added Shortcut key K to fill a Mind Shard for Purists.
 
 ## Revision 756 (on Google Code)
   1. (minor) FS: Fixed minor bug with the world screen combat logs inadvertantly introduced in the last update.
