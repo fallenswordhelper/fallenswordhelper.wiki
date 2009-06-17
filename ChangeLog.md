@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 761 (on Google Code)
+  1. (Major) SS2: Added shortcut key 't' to quick-buy item in shop. You will need to select an item in the item selector before using the shortcut key 't'.
+
 ## Revision 758 (on Google Code)
   1. (minor) SS2: Added filter in Quick Wear Manager (enable filter to easily access stims, health packs)
 
