@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 763 (on Google Code)
+  1. (minor) SS2: Added lvl filter for Faction Inventory Manager
+
 ## Revision 761 (on Google Code)
   1. (Major) SS2: Added shortcut key 't' to quick-buy item in shop. You will need to select an item in the item selector before using the shortcut key 't'.
 
