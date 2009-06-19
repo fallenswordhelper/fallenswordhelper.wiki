@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 765 (on Google Code)
+  1. (minor) FS: Added take all from mailbox button. issue 611 (on Google Code)
+
 ## Revision 763 (on Google Code)
   1. (minor) SS2: Added lvl filter for Faction Inventory Manager
 
