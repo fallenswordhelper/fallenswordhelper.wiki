@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 766 (on Google Code)
+  1. (minor) SS2: Ported Take All from mailbox button from FS
+  1. (Major) SS2: Added Import/Export Config, access from Config page (issue 454 (on Google Code))
+
 ## Revision 765 (on Google Code)
   1. (minor) FS: Added take all from mailbox button. issue 611 (on Google Code)
 
