@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 771 (on Google Code)
+  1. (minor) SS2: Updated Mission Manager for 131-140 Missions.
+
 ## Revision 769 (on Google Code)
   1. (minor) SS2: Fixed bug prevent moving items among folders (issue 625 (on Google Code))
 
