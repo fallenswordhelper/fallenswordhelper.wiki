@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 773 (on Google Code)
+  1. (minor) SS2: Fixed Error that Revision 772 (on Google Code) caused.
+
 ## Revision 772 (on Google Code)
   1. (minor) SS2: Updated Mission Manager for levels 5-100 to include starting locations for most missions.
 
