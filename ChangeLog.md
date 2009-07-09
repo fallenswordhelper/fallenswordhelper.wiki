@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 775 (on Google Code)
+  1. (minor) FS: Added minor change to send gold function to keep track of how much gold has been sent. Player can manually reset the total on the preferences screen. issue 628 (on Google Code).
+
 ## Revision 773 (on Google Code)
   1. (minor) SS2: Fixed Error that Revision 772 (on Google Code) caused.
 
