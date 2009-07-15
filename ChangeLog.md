@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 779 (on Google Code)
+  1. (minor) FS: Added code to update the online guild list if you are on the Guild>Manage page (i.e. while we are looking at the page, update the list and the timer). I doubt anyone will notice this change.
+  1. (minor) FS: Added a few items to the data list that were missing.
+
 ## Revision 777 (on Google Code)
   1. (major) FS: Added bounty tracking system. Defaults off - go to preferences to turn it on. Two parts to this upgrade - both panels on the sidebar of the main screen. 1) A way to track active bounties (any bounty you are currently attempting), and 2) A way to track specific players when they appear on the bounty screen. issue 640 (on Google Code).
 
