@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 782 (on Google Code)
+  1. (major) FS: Added Ally/Enemy online list (similar to the guild online list). It defaults to off (so you have to turn it on to use it) and a 60s refresh. You can seperately turn on either your ally list or your enemy list. Allies are blue, enemies are red. issue 414 (on Google Code).
+
 ## Revision 780 (on Google Code)
   1. (minor) SS2: Added PSI Shield warning message on commbat display
 
