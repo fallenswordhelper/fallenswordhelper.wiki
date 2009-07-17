@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 780 (on Google Code)
+  1. (minor) SS2: Added PSI Shield warning message on commbat display
+
 ## Revision 779 (on Google Code)
   1. (minor) FS: Added code to update the online guild list if you are on the Guild>Manage page (i.e. while we are looking at the page, update the list and the timer). I doubt anyone will notice this change.
   1. (minor) FS: Added a few items to the data list that were missing.
