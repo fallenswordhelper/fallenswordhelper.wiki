@@ -1,4 +1,8 @@
 # A version by version list of changes made to the script
+
+## Revision 790 (on Google Code)
+  1. (minor) SS2: Revert to r788 (on Google Code) (r789 (on Google Code) contains bugs that can't be installed)
+
 ## Revision 789 (on Google Code)
   1. (minor) SS2: Adjusted color coding for Faction Locked Information in Inventory Managers
 
