@@ -1,4 +1,6 @@
 # A version by version list of changes made to the script
+## Revision 788 (on Google Code)
+  1. (minor) SS2: Added Faction Locked information to the Inventory Manager(issue 424 (on Google Code))
 
 ## Revision 787 (on Google Code)
   1. (minor) FS,SS2: Fixed bug appeared in FF3.5 when refreshing online players (issue 634 (on Google Code))
