@@ -1,4 +1,7 @@
 # A version by version list of changes made to the script
+## Revision 789 (on Google Code)
+  1. (minor) SS2: Adjusted color coding for Faction Locked Information in Inventory Managers
+
 ## Revision 788 (on Google Code)
   1. (minor) SS2: Added Faction Locked information to the Inventory Manager(issue 424 (on Google Code))
 
