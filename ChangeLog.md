@@ -1,4 +1,7 @@
 # A version by version list of changes made to the script
+## Revision 792 (on Google Code)
+  1. (minor) SS2: Small typo correction.
+
 ## Revision 791 (on Google Code)
   1. (minor) SS2: Fixed Bugs from r789 (on Google Code)
 
