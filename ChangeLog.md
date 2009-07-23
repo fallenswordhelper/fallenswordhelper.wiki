@@ -1,4 +1,6 @@
 # A version by version list of changes made to the script
+## Revision 791 (on Google Code)
+  1. (minor) SS2: Fixed Bugs from r789 (on Google Code)
 
 ## Revision 790 (on Google Code)
   1. (minor) SS2: Revert to r788 (on Google Code) (r789 (on Google Code) contains bugs that can't be installed)
