@@ -1,4 +1,11 @@
 # A version by version list of changes made to the script
+
+## Revision 793 (on Google Code)
+  1. (Major) SS2: Added Self-Recall page to easily recall faction items on yourself, access from [SR](SR.md) link next to Faction Store (issue 189 (on Google Code))
+  1. (Major) SS2: Added Search for item of the same set, access from Faction Inventory
+  1. (minor) SS2: Ported Quick Drop (INSTANTLY DROP THE ITEM. NO REFUNDS OR DO-OVERS! Use at own risk.)
+  1. (minor) SS2: Fixed bug when player name is part of the faction item name (issue 603 (on Google Code))
+
 ## Revision 792 (on Google Code)
   1. (minor) SS2: Small typo correction.
 
