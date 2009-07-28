@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 794 (on Google Code)
+  1. (minor) SS2: Fixed faction chat position
+  1. (minor) SS2: Improved display in faction report search
+  1. (minor) SS2: Fixed a bug in Psi Shield hp display
+
 ## Revision 793 (on Google Code)
   1. (Major) SS2: Added Self-Recall page to easily recall faction items on yourself, access from [SR](SR.md) link next to Faction Store (issue 189 (on Google Code))
   1. (Major) SS2: Added Search for item of the same set, access from Faction Inventory
