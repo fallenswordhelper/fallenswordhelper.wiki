@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 796 (on Google Code)
+  1. (minor) FS: Added some more FS data, 2 quests (level 6 and 8), some relic data and 1 item. issue 636 (on Google Code) and issue 664 (on Google Code).
+
 ## Revision 794 (on Google Code)
   1. (minor) SS2: Fixed faction chat position
   1. (minor) SS2: Improved display in faction report search
