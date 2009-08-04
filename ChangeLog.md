@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 800 (on Google Code)
+  1. (major) FS: Added functionality to bulk list items on the AH. Works for one type of item at a time (so more suited to potion sellers). Does not differentiate between different forge levels or FF levels (so use at own risk - to the bulk list functionality a uncrafted 0FF Sword of Ursa is the same as a Perfect 5FF one - this is because of the way HCS labels their items). Defaults to disabled, you have to toggle a preference to turn it on. Need some testers please. I have tested this listing some potions, but would appreciate if others tested it too. issue 311 (on Google Code).
+  1. (minor) FS: Updated player online list to remove duplicates (I think).
+
 ## Revision 798 (on Google Code)
   1. (minor) FS: Slight tweak to display on groups page. All player names are now links, and the online/offline icons show up, rather than coloring the name of the player green.
   1. (minor) FS: Fixed typo in data file for Oneupmanship quest. issue 636 (on Google Code)
