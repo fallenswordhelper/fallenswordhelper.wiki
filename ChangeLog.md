@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 803 (on Google Code)
+  1. (minor) FS: Updated the script so that it works when you click on the upgrades page when you go to it via the purple dots button at the top of the screen. issue 311 (on Google Code)
+  1. (minor) FS: Added quick links to Trade and Secure trade to enable users to select different catagories of items (all, all plants, individual plants). Work in progress. I hope to make it work for all guild items, and different potions too. Thought is required before doing more though.
+
 ## Revision 801 (on Google Code)
   1. (Major) SS2: Ported functionality to bulk list items on the AH from FS. Works for one type of item at a time. Does not differentiate between different augmentation levels or FE (engineering) levels (so use at own risk). Defaults to disabled, you have to toggle a Config to turn it on.
   1. (minor) SS2: Added Shortcut key "I" (shift+i) to remove Mental Strength for Purists.
