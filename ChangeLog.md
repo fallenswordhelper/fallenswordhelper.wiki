@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 812 (on Google Code)
+  1. (Major) SS2: Ported Calculate Defenders Stat for artifact from FS
+  1. (minor) SS2: Fixed shortcut '=' to be able to view artifact if you are sitting on it.
+
 ## Revision 811 (on Google Code)
   1. (minor) FS: Minor fix for the select all option. issue 671 (on Google Code)
 
