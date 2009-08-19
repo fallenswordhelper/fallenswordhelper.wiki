@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 813 (on Google Code)
+  1. (Major) SS2,FS: Added log for recently seen FSBox, SigmaBox messages with the [log](log.md) link in the Box. Disable from Preference/Config page.
+  1. (Major) SS2,FS: Added guild/faction log summary that collects 15 pages of log into one page for easy searching.
+
 ## Revision 812 (on Google Code)
   1. (Major) SS2: Ported Calculate Defenders Stat for artifact from FS
   1. (minor) SS2: Fixed shortcut '=' to be able to view artifact if you are sitting on it.
