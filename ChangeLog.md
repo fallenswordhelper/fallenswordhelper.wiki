@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 815 (on Google Code)
+  1. (minor) SS2: Added lvl gain in advisor. These numbers are valid for 7-day summary only, with the assumption that all members have 25% tax rate.
+
 ## Revision 814 (on Google Code)
   1. (minor) FS: Ported Self-Recall page to easily recall guild items on yourself, access from [SR](SR.md) link next to Guild Store
   1. (minor) SS2: Clean up some code
