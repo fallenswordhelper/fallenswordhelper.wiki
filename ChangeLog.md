@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 814 (on Google Code)
+  1. (minor) FS: Ported Self-Recall page to easily recall guild items on yourself, access from [SR](SR.md) link next to Guild Store
+  1. (minor) SS2: Clean up some code
+
 ## Revision 813 (on Google Code)
   1. (Major) SS2,FS: Added log for recently seen FSBox, SigmaBox messages with the [log](log.md) link in the Box. Disable from Preference/Config page.
   1. (Major) SS2,FS: Added guild/faction log summary that collects 15 pages of log into one page for easy searching.
