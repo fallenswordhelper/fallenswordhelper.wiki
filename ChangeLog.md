@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 818 (on Google Code)
+  1. (minor) FS,SS2: Fixed time check in Guild/Faction log summary.
+  1. (minor) FS,SS2: Fixed order of FSBox/SigmaBox log displayed from recently seen to older messages.
+
 ## Revision 817 (on Google Code)
   1. (minor) FS: minor performance tweak to the world screen. Should improve performance slightly whether you use the donotkill list or not. issue 687 (on Google Code)
   1. (minor) FS: another tweak to the issue with the fast recall error messages. I need people who were having weird errors to keep testing for me. issue 679 (on Google Code)
