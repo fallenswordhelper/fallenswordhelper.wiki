@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 825 (on Google Code)
+  1. (minor) SS2: In Blueprint Manager, changed [Refresh](Refresh.md) to parse only unknown blueprints. Use [Reset](Reset.md) to reparse all blueprints.
+  1. (minor) SS2: Added maximum number of blueprint displayed in Blueprint Manager to 20 to render the page faster. Please use filters to customize the displayed blueprints.
+
 ## Revision 824 (on Google Code)
   1. (minor) FS: issue 699 (on Google Code). Added functionality to be able to quick send items to a specified player. Needs to be configured in preferences before use. Thanks for yuuzhan for submitting the code.
   1. (minor) FS: minor tweaks to FS data, typos in the relic data and added two more items to the item list.
