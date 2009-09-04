@@ -102,7 +102,7 @@ Actually, since features are added very frequently, there may be a lot more than
   1. Go to profile/datasheet: p
   1. Open mini map: n
   1. Move to next/previous page: > < (only works in pages that have ">", "<" button to move, such as AH/TH, log page)
-  1. Change combat set: Shift + # where # is a number from 1 to 9
+  1. Change combat set: Shift + # where # is a number from 1 to 9 (Only for QWERTY keyboard layouts - for more info see issue 698 (on Google Code))
   1. Scroll combat log: `PgUp`, `PgDn` (only in world page with visible combat log)
   1. Toggle footprint: `[x]` or `[v]` icons under world map in world screen
   1. Quick gold/credit send: gold/credit icon under world map in world screen (must enable this feature in Preference/Config page first)
