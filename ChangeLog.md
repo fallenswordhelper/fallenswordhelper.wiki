@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 826 (on Google Code)
+  1. (minor) SS2: Updated Calculate Relic Defense to allow for calculating of Relic Defense for Relics you currently own.  Not 100% pretty but it works.
+
 ## Revision 825 (on Google Code)
   1. (minor) SS2: In Blueprint Manager, changed [Refresh](Refresh.md) to parse only unknown blueprints. Use [Reset](Reset.md) to reparse all blueprints.
   1. (minor) SS2: Added maximum number of blueprint displayed in Blueprint Manager to 20 to render the page faster. Please use filters to customize the displayed blueprints.
