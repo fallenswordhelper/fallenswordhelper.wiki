@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 834 (on Google Code)
+  1. (minor) SS2: Added default value for quickLinks
+
 ## Revision 833 (on Google Code)
   1. (minor) FS: Tweaked quick kill display so that if you gain/lose a level, it should show up in the subtext for the fight in which it happened. issue 703 (on Google Code)
   1. (minor) FS: Tweaked the relic defense calculator to add in Nightmare Visage and Flinch calculations. Comments welcome. issue 704 (on Google Code)
