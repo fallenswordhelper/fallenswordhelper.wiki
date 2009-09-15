@@ -1,5 +1,13 @@
 # A version by version list of changes made to the script
 
+## Revision 833 (on Google Code)
+  1. (minor) FS: Tweaked quick kill display so that if you gain/lose a level, it should show up in the subtext for the fight in which it happened. issue 703 (on Google Code)
+  1. (minor) FS: Tweaked the relic defense calculator to add in Nightmare Visage and Flinch calculations. Comments welcome. issue 704 (on Google Code)
+  1. (minor) FS: Tweaked the offline relic defenders list so that it only checks for players that have been active less than 7 days. issue 705 (on Google Code)
+
+## Revision 831 (on Google Code)
+  1. (minor) FS: add default value for quickLinks
+
 ## Revision 830 (on Google Code)
   1. (Major) FS: Ported quick AH Preference template, access from the Search Preference in AH
   1. (Major) FS: Ported Quick Message template manager to replace the direct value editor
