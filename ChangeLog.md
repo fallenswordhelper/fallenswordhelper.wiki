@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 836 (on Google Code)
+  1. (minor) FS: Fix for offline relic defender activity check. Previously checked in version did not return the list of offline relic defenders correctly. issue 705 (on Google Code).
+
 ## Revision 834 (on Google Code)
   1. (minor) SS2: Added default value for quickLinks
 
