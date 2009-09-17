@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 838 (on Google Code)
+  1. (Major) FS: Added quick Scavenging (issue 210 (on Google Code), 291, 496, 517)
+  1. (minor) FS: Added backpack counter in Scavenging combat screen (if you ever go there again)
+
 ## Revision 837 (on Google Code)
   1. (minor) FS, SS2: Tweaked function used for AH/TH Quick Search to shorten and clean the code.
 
