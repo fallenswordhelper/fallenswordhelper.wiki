@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 842 (on Google Code)
+  1. (Major) SS2: Added Component Summary under the Components in Datasheet
+  1. (minor) SS2: Clean up some code for DataSheet screen
+
 ## Revision 841 (on Google Code)
   1. (Minor) FS: Added Second option to disable the HCS Guild Online Players List. (so you can have the ability to keep both disabled)
 
