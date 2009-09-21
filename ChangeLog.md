@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 839 (on Google Code)
+  1. (Major) FS: Repaired Allies/Enemies List, Guild Chat, and Guild Online Players after recent HCS addition of Guild Online Players, However haven't figured out how to hide HCS's Version yet.
+
 ## Revision 838 (on Google Code)
   1. (Major) FS: Added quick Scavenging (issue 210 (on Google Code), 291, 496, 517)
   1. (minor) FS: Added backpack counter in Scavenging combat screen (if you ever go there again)
