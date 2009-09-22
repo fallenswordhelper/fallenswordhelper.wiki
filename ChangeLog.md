@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 846 (on Google Code)
+  1. (minor) FS: Added buff all link on relic defense screen and group screen so you can buff all defenders or all members of a group using the quick buff screen. issue 713 (on Google Code)
+  1. (minor) FS: Tweaked player links on the groups page so the screen loads a little faster and also made it so the links are faster too (they don't cause a player search on the server).
+  1. (minor) FS: Added quests from level 645 to 710 (thanks to fallenswordguide.com).
+  1. (minor) FS: Added some missing item data (for inventory screens - 10 new items).
+
 ## Revision 844 (on Google Code)
   1. (minor) FS: Fix to QuickBuff screen to open consistently with the helper or native online guild list (i.e. show data from the target profile page (stats, stam, etc). Also increased the opening size of the quick buff screen to keep it consistent too.
   1. (minor) FS: Moved where the "you gain a level" message shows when using quick kill. issue 703 (on Google Code)
