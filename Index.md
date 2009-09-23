@@ -111,6 +111,9 @@ Actually, since features are added very frequently, there may be a lot more than
   1. Quick heal: h (you need to have your class healing skill, and have enough in skill power bar)
   1. Quick heal link: the heart icon on the left of the health bar
   1. Quick class skill cast: the class icon on the right of the skill power bar
+  1. Quick cast Mental Strength: i
+  1. Quick cast Mind Shard: k
+  1. Quick cast Mind Stone: K
 
 My Fallensword in-game name is Coccinella - feel free to contact me for any questions or remarks. For Sigmastorm2, please contact [dkwizard](http://www.sigmastorm2.com/index.php?cmd=profile&player_id=1191381).
 
