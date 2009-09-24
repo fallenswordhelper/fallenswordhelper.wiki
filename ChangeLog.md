@@ -1,9 +1,10 @@
 # A version by version list of changes made to the script
 
-## Revision 852 (on Google Code)
-  1. (minor) SS2: Fixed the insertion point for the Right bar when they removed "Communities".
+## Revision 855 (on Google Code)
+  1. (minor) SS2: Fixed Faction List updates every 5 mins if the faction online list disabled (ported from FS r716 (on Google Code))
 
-## Revision 852 (on Google Code)
+## Revision 854 (on Google Code)
+  1. (minor) SS2: Fixed the insertion point for the Right bar when they removed "Communities".
   1. (minor) FS: Adjusted the insertion point for the Right Side bar as if you hid the Game Stats, the FSH wouldnt be able to inject. now based on Support Fallensword!  Hopefully they wont get rid of that so we can stop adjusting the code.
 
 ## Revision 852 (on Google Code)
