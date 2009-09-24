@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 857 (on Google Code)
+  1. (minor) FS: Fix for latest HCS release so the helper does not break. To see the new buff selected functionality you will need to turn off the GuildInfo Widgets preference.
+
 ## Revision 855 (on Google Code)
   1. (minor) SS2: Fixed Faction List updates every 5 mins if the faction online list disabled (ported from FS r716 (on Google Code))
 
