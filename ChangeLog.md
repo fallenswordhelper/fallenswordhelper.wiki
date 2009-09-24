@@ -1,6 +1,9 @@
 # A version by version list of changes made to the script
 
 ## Revision 852 (on Google Code)
+  1. (minor) SS2: Fixed the insertion point for the Right bar when they removed "Communities".
+
+## Revision 852 (on Google Code)
   1. (minor) FS: Adjusted the insertion point for the Right Side bar as if you hid the Game Stats, the FSH wouldnt be able to inject. now based on Support Fallensword!  Hopefully they wont get rid of that so we can stop adjusting the code.
 
 ## Revision 852 (on Google Code)
