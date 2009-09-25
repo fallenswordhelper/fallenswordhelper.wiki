@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 859 (on Google Code)
+  1. (minor) FS: Another tweak to match HCS's tweak to get helper working again.
+
 ## Revision 857 (on Google Code)
   1. (minor) FS: Fix for latest HCS release so the helper does not break. To see the new buff selected functionality you will need to turn off the GuildInfo Widgets preference.
 
