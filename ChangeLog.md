@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 863 (on Google Code)
+  1. (minor) FS: Fix to buff link in log so that it opens quick buff screen to a consistent size as other similar links.
+  1. (minor) FS: Added missing items to the data file. issue 693 (on Google Code)
+
 ## Revision 860 (on Google Code)
   1. (minor) SS2: Added total count for Component Summary.
   1. (minor) SS2: Fixed a bug which the script did not update faction list, squad member list.
