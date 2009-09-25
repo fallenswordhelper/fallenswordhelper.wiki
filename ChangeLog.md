@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 860 (on Google Code)
+  1. (minor) SS2: Added total count for Component Summary.
+  1. (minor) SS2: Fixed a bug which the script did not update faction list, squad member list.
+
 ## Revision 859 (on Google Code)
   1. (minor) FS: Another tweak to match HCS's tweak to get helper working again.
 
