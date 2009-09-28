@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 864 (on Google Code)
+  1. (minor) FS: Removed FSH Quick Scavenging
+  1. (minor) FS: Added backpack counter and scavenging result to Multi-Scavenge
+
 ## Revision 863 (on Google Code)
   1. (minor) FS: Fix to buff link in log so that it opens quick buff screen to a consistent size as other similar links.
   1. (minor) FS: Added missing items to the data file. issue 693 (on Google Code)
