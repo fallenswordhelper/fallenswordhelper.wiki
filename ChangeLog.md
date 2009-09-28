@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 865 (on Google Code)
+  1. (minor) SS2: Fixed map alignment in minimap when players are in maps with artifacts. (You need to move to another map, use minimap, then go back for the update to take effects)
+
 ## Revision 864 (on Google Code)
   1. (minor) FS: Removed FSH Quick Scavenging
   1. (minor) FS: Added backpack counter and scavenging result to Multi-Scavenge
