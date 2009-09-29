@@ -1,4 +1,8 @@
 # A version by version list of changes made to the script
+
+## Revision 868 (on Google Code)
+  1. (Minor) FS: Added ability to play a sound when the "You have unread log messages." box is up. Firefox 3.5+ only. Can turn on and off from the world page (little speaker icon). (Issue 722 (on Google Code))
+
 ## Revision 867 (on Google Code)
   1. (Minor) FS: Added new preferences for rendering player bios. (Issues 726 and 727)
   1. (Minor) FS: Fixed Ask for buffs button not working with bio compression enabled.
