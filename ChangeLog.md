@@ -1,4 +1,7 @@
 # A version by version list of changes made to the script
+## Revision 874 (on Google Code)
+  1. (Minor) FS: AH auction time left over 60 minutes displays in hours. Time left over 24 hours displays in days, you get the idea, right? (Issue 654 (on Google Code))
+
 ## Revision 869 (on Google Code)
   1. (Very Minor) FS: small update to bio renderer
 
