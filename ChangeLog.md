@@ -1,4 +1,14 @@
 # A version by version list of changes made to the script
+
+## Revision 877 (on Google Code)
+  1. (minor) FS: Removed Guild Online List in favor of HCS's version. Internal logic will still check the guild list every 5 mins to update status for use in other processes. If you miss this list, then please turn on HCS's version, it works well and things will run faster for you.
+  1. (minor) FS: Reformatted Allies/Enemies list to match HCS's format. The hope is that HCS will implement this too so we can reduce the load caused by the helper (not to mention adding more info to the mouseover).
+  1. (minor) FS: Added links to the offline guild members for relic defense. issue 692 (on Google Code).
+  1. (minor) FS: Fixed the groups buff all functionality so that empty groups don't mistakenly show up with one member.
+  1. (minor) FS: Fixed groups buff all functionality so that mercenaries do not get included on the quick buff screen. issue 721 (on Google Code)
+  1. (minor) FS: Changed the buff all functionality on the relic defense and group screens so that it only buffs the first 16 (HCS has internal restrictions not to buff more than 16 players at once). issue 719 (on Google Code)
+  1. (minor) FS: Removed typo of extra ']' on the log screen (it was bugging me).
+
 ## Revision 874 (on Google Code)
   1. (Minor) FS: AH auction time left over 60 minutes displays in hours. Time left over 24 hours displays in days, you get the idea, right? (Issue 654 (on Google Code))
 
@@ -9,7 +19,7 @@
   1. (Minor) FS: Added ability to play a sound when the "You have unread log messages." box is up. Firefox 3.5+ only. Can turn on and off from the world page (little speaker icon). (Issue 722 (on Google Code))
 
 ## Revision 867 (on Google Code)
-  1. (Minor) FS: Added new preferences for rendering player bios. (Issues 726 and 727)
+  1. (Minor) FS: Added new preferences for rendering player bios. (Issue 726 (on Google Code) and issue 727 (on Google Code))
   1. (Minor) FS: Fixed Ask for buffs button not working with bio compression enabled.
   1. (Minor) FS: Added new buff tags `~ and ~` to look cleaner on non-FSH Script user screens. Old tags still work. (For now)
   1. (Minor) FS: Added {buffs} tag to buff greeting to choose where to place buff list.
