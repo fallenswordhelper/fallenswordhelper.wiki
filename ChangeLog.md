@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 877 (on Google Code)
+## Revision 880 (on Google Code)
   1. (minor) FS: Typo on newly formatted allies/enemies list cause a link not to work - fixed.
 
 ## Revision 877 (on Google Code)
