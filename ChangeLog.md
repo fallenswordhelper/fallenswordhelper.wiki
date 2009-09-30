@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 887 (on Google Code)
+  1. (Minor) FS: Added preference to show speaker icon on world map
+  1. (Minor) FS: Added preference to enable/disable playing a sound when you have an unread log message.
+
 ## Revision 885 (on Google Code)
   1. (Minor) FS: Fixed finding of the unread log messages notification box so sound will play if enabled.
 
