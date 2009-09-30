@@ -1,4 +1,6 @@
 # A version by version list of changes made to the script
+## Revision 869 (on Google Code)
+  1. (Very Minor) FS: small update to bio renderer
 
 ## Revision 868 (on Google Code)
   1. (Minor) FS: Added ability to play a sound when the "You have unread log messages." box is up. Firefox 3.5+ only. Can turn on and off from the world page (little speaker icon). (Issue 722 (on Google Code))
