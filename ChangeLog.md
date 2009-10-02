@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 901 (on Google Code)
+  1. (Minor) FS: Fixed issues with quick buff popup autoselecting buffs. (Issue 741 (on Google Code))
+  1. (Minor) FS: Added total cost of buying FSPs on the marketplace for gold on the marketplace create request screen.
+  1. (Minor) FS: Fixed null error when trying to select all guild locked items on the store items page when you have no guild locked items.
+
 ## Revision 900 (on Google Code)
   1. (minor) FS: Updated quickbuff to calculate stamina when buffing multiple players. issue 743 (on Google Code)
 
