@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 900 (on Google Code)
+  1. (minor) FS: Updated quickbuff to calculate stamina when buffing multiple players. issue 743 (on Google Code)
+
 ## Revision 896 (on Google Code)
   1. (minor) FS: Added Default CA level to the quick buff popup, you can now see what the current setting of your Default CA level is on the quick buff screen. I also added some colors to make it easier to see if BuffMaster is on and if Sustain and Fury Caster are at 100%.
   1. (minor) FS: Sorted preferences into catagories to make them easier to find and to make future additions easier to add in so people can find them. We might want to think about adding a **New** tag whenever we add a new preference that eventually gets removed when it gets old.
