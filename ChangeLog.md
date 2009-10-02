@@ -1,8 +1,18 @@
 # A version by version list of changes made to the script
 
+## Revision 895 (on Google Code)
+  1. (Minor) FS: Fixed storing of items bug introduced in last update (r894 (on Google Code))
+
+## Revision 894 (on Google Code)
+  1. (Minor) FS: Added ability to select all guild locked items from the "Store Items" part of the guild inventory. (Issue 234 (on Google Code))
+
+## Revision 893 (on Google Code)
+  1. (Minor) FS: Added ability to hide the "B M S T" links on the Guild Info Box.
+  1. (Minor) FS: Adjusted wording/location on preferences page for the Move Guild Info Box.
+
 ## Revision 892 (on Google Code)
   1. (Minor) FS: Added ability to change the level range to highlight for PvP targets (GvG in mind) on other guild lists. (Issue 737 (on Google Code))
-  1. (Minor) FS: Fixed the preference for highlighting players within the level range specified always been enabled, regardless of the preference state.
+  1. (Minor) FS: Fixed the preference for highlighting players within the level range specified always being enabled, regardless of the preference state.
 
 ## Revision 891 (on Google Code)
   1. (Majorish) FS: Added first round of auto selecting buffs from your character log in the quick buff window. For now, try to use the most common names/abbreviations for buffs to get the most out of this.
