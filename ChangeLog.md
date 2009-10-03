@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 903 (on Google Code)
+  1. (minor) SS2: Ported links to Trade and Secure Trade to enable users to select different catagories of items (all, all stims, all ammo, all resources).
+
 ## Revision 902 (on Google Code)
   1. (Minor) FS: Added preference to disable tracking your location, which is used in drawing footprints. If you disable this and drawing footprints, loading time for the world page will be increased.
 
