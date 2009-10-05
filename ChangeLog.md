@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 907 (on Google Code)
+  1. (minor) FS: Fixed the auto-select buffs feature always selecting rage.
+
 ## Revision 906 (on Google Code)
   1. (minor) SS2: Fixed a bug in Save Config from r905 (on Google Code)
   1. (minor) SS2: Fixed a bug in Component Summary total count
