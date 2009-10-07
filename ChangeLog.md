@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 909 (on Google Code)
+  1. (minor) FS: Added display of self and target player stats and buffs on the attack player screen so you can get a quick look at the side by side stat and buff view before you attack.
+  1. (minor) FS: Updated the relic mouseover stats to the latest available info.
+
 ## Revision 907 (on Google Code)
   1. (minor) FS: Fixed the auto-select buffs feature always selecting rage.
 
