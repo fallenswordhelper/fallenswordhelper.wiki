@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 911 (on Google Code)
+  1. (minor) FS,SS2: Improved buff checking function to speed up the script.
+  1. (minor) SS2: Cleaned up code, html source in injectSettings.
+
 ## Revision 910 (on Google Code)
   1. (Major) FS,SS2: Added a hunting mode (enable in Preference / Config), disable by clicking on the "[ON](ON.md)" on top right screen. The hunting mode will disable the additional menu and some features to make the script run 30-50% faster.
 
