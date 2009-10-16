@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 920 (on Google Code)
+  1. (minor) FS: Moved Scout Tower Info to the top of the Titan Kill Log Screen, added Scout Tower Graphic from HCS as well.
+
 ## Revision 919 (on Google Code)
   1. (minor) FS: Updated the quick buff screen to show the level of an active skill (in yellow) next to the skill that you are able to cast. (Issue 256 (on Google Code))
 
