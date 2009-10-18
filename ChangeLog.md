@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 922 (on Google Code)
+  1. (minor) FS: Added ability to auto-select buff packs from your character log. The buff pack name MUST match the name that buyers select when they select a buff pack from your bio. If you have a buff pack named 'Defense Buffs', you must display it to others as 'Defense Buffs', not 'Defense Buffs: Const,Deflect' etc... (Issue 736 (on Google Code))
+  1. (minor) FS: Doubled the size of the bio editor text area, with plans to make the size configurable.
+
 ## Revision 921 (on Google Code)
   1. (minor) FS: Made it easier to create buff packs on the Quick Buff Screen: Now whenever you want to create a buff pack, select all of the buffs in that pack first. Then click the Add button to add a new buff pack, all of the selected buffs will be added to that buff pack.
 
