@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 928 (on Google Code)
+  1. (minor) FS: Removed quest manager, quest data (level and location) and flag for hiding completed quests. All that remains is the functionality to hide individual quests. HCS did a great job in updating their quest log.
+  1. (minor) FS: Fixed the fast recall functionality after HCS's latest change so you can still fast recall to either backpack (BP) or guild store (GS). Also fixed the self recall (SR) link from the Guild>Manage page.
+
 ## Revision 926 (on Google Code)
   1. (minor) SS2: Fixed a bug in displaying the level of an active skill (in yellow) in quick buff page.
 
