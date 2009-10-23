@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 932 (on Google Code)
+  1. (minor) FS: Added link in bio to get the any players self-recall page.
+  1. (minor) FS: Added Fast Wear in guild recall page to recall to your backpack (you need to have at least one spare backpack) and wear it.
+
 ## Revision 930 (on Google Code)
   1. (minor) FS: Added link to the quest book for the fallen sword guide.
   1. (minor) FS: Added link to add/remove the creature from the Do Not Kill List to the creature screen. issue 764 (on Google Code)
