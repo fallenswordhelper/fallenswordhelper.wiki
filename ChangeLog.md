@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 933 (on Google Code)
+  1. (minor) FS: Changed checkbox for buffs in bio to clickable buff name: not selected buffs are blue, selected buffs are yellow.
+  1. (minor) FS: Code cleaned up for bio parsing.
+
 ## Revision 932 (on Google Code)
   1. (minor) FS: Added link in bio to get the any players self-recall page.
   1. (minor) FS: Added Fast Wear in guild recall page to recall to your backpack (you need to have at least one spare backpack) and wear it.
