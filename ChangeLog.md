@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 936 (on Google Code)
+  1. (minor) FS: Added skill description on mouseover on the skills page. (Issue 748 (on Google Code))
+
 ## Revision 935 (on Google Code)
   1. (minor) FS: Removed the 'Render Checkbox on Left' property since it is has been OBE.
   1. (minor) FS: Updated bio preview area to use the latest bio parsing code.
