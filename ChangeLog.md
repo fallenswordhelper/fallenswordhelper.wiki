@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 935 (on Google Code)
+  1. (minor) FS: Removed the 'Render Checkbox on Left' property since it is has been OBE.
+  1. (minor) FS: Updated bio preview area to use the latest bio parsing code.
+
 ## Revision 933 (on Google Code)
   1. (minor) FS: Changed checkbox for buffs in bio to clickable buff name: not selected buffs are blue, selected buffs are yellow.
   1. (minor) FS: Code cleaned up for bio parsing.
