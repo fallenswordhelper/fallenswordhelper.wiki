@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 943 (on Google Code)
+  1. (minor) FS: Fixed Calculate Defender Stats Button on Relic Page
+
 ## Revision 942 (on Google Code)
   1. (minor) FS: Added ability to track multiple quests.
 
