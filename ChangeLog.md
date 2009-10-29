@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 942 (on Google Code)
+  1. (minor) FS: Added ability to track multiple quests.
+
 ## Revision 941 (on Google Code)
   1. (minor) FS: Fixed the bulk create auction when you have backpack folders enabled. (Issue 667 (on Google Code))
 
