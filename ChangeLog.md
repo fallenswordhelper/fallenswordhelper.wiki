@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 946 (on Google Code)
+  1. (minor) FS: Code cleaned up in injectProfile.
+
 ## Revision 945 (on Google Code)
   1. (minor) FS: Fixed the bio buff tag feature not working if you have bio compression enabled. (Issue 780 (on Google Code))
 
