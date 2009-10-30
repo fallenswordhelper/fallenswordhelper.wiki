@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 947 (on Google Code)
+  1. (minor) FS: Added preference on the create auction page that allows you to choose if you want to bulk sell items across all folders, or just from your main folder. (Issue 778 (on Google Code))
+
 ## Revision 946 (on Google Code)
   1. (minor) FS: Code cleaned up in injectProfile.
 
