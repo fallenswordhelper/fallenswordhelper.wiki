@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 952 (on Google Code)
+  1. (minor) FS: Added image indicator of hunting mode on the world page. You can click this icon to toggle hunting mode on and off. (Issue 772 (on Google Code))
+  1. (minor) FS: Added code to fix HCS' implementation for the tooltip for the 'Empower Relic [?]' popup text. Will remove when they fix it.
+
 ## Revision 951 (on Google Code)
   1. (minor) FS: Changed checkbox for list bulk items from all bags or main bag only to a link on the create auction page. The text of the link tells the current setting.
 
