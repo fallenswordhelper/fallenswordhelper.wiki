@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 951 (on Google Code)
+  1. (minor) FS: Changed checkbox for list bulk items from all bags or main bag only to a link on the create auction page. The text of the link tells the current setting.
+
 ## Revision 950 (on Google Code)
   1. (minor) FS: Fixed bug when you have "Show rank controls" enabled (issue 786 (on Google Code))
 
