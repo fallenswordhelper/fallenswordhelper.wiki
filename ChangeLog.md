@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 950 (on Google Code)
+  1. (minor) FS: Fixed bug when you have "Show rank controls" enabled (issue 786 (on Google Code))
+
 ## Revision 949 (on Google Code)
   1. (minor) FS,SS2: Changed view creature info implementation. From now, when "Show Creature/Entity Info" is enable, the creature info will not be retrieved until you actually want to see it (by putting the mouse over the creature icon). However, if you have "Keep Creature/Entity Log" enable, all creatures' info will still be prefetched as before.
 
