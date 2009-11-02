@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 955 (on Google Code)
+  1. (minor) FS: Fixed ability to buff the first 16 group members on a relic you are defending, and group members.
+  1. (minor) FS: Added ability to buff second, third, fourth, etc.. groups of 16, unfortunately the buffs you choose won't be saved, you should make a buff pack that you want to buff these groups with.
+
 ## Revision 954 (on Google Code)
   1. (minor) FS: Fixed the Fetch defender stats button not always showing up, hopefully. (Issue 788 (on Google Code), Issue 784 (on Google Code), Issue 776 (on Google Code))
   1. (minor) FS: Fixed the bio update button not working since r953 (on Google Code). Sorry! (Issue 792 (on Google Code), Issue 791 (on Google Code))
