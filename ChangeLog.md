@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 954 (on Google Code)
+  1. (minor) FS: Fixed the Fetch defender stats button not always showing up, hopefully. (Issue 788 (on Google Code), Issue 784 (on Google Code), Issue 776 (on Google Code))
+  1. (minor) FS: Fixed the bio update button not working since r953 (on Google Code). Sorry! (Issue 792 (on Google Code), Issue 791 (on Google Code))
+  1. (minor) FS: Updated relic data for the latest relic update. I still need information on the following relics: Pillars of Lindorik, Statue of Elidoia and Darghei Statue. (Issue 775 (on Google Code))
+
 ## Revision 953 (on Google Code)
   1. (minor) FS: Added configurable property on the bio edit page for how many lines to show in the edit area. Max is 99. (Issue 746 (on Google Code))
 
