@@ -1,4 +1,8 @@
 # A version by version list of changes made to the script
+
+## Revision 958 (on Google Code)
+  1. (minor) FS: Added images that were hosted on a third-party website to the project, encoded in base64.
+
 ## Revision 957 (on Google Code)
   1. (minor) FS: Tweaked the checking for quests code a little bit
   1. (minor) FS: Added FS Wiki and FSG buttons to the view quest pages since clicking on a quest name from the world page brings you to that page.
