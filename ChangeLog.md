@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 959 (on Google Code)
+  1. (minor) FS: Added code to remember the last page you went to in the Quest Book. This means if you sort by level or name, this will be remembered the next time you go to that section. There is a separate setting for each of the three tabs (Active/Complete/Not Started).
+
 ## Revision 958 (on Google Code)
   1. (minor) FS: Added images that were hosted on a third-party website to the project, encoded in base64.
 
