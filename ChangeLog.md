@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 962 (on Google Code)
+  1. (minor) FS: Moved code for changing the Quest Book menu item link to injectMenu. (Issue 796 (on Google Code))
+  1. (minor) FS: Added a new preference to parse your character log for 'Chat' messages. If enabled, this chat will then be inserted into the 'Send Message' page to give you an idea of what you are replying to. (Issue 423 (on Google Code))
+
 ## Revision 961 (on Google Code)
   1. (minor) FS: Fixed a big that was introduced with the last revision. Sorry!
 
