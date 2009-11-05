@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 961 (on Google Code)
+  1. (minor) FS: Fixed a big that was introduced with the last revision. Sorry!
+
 ## Revision 960 (on Google Code)
   1. (minor) FS: Added code to change your Character->Quest Book link on the lefthand menu to your last quest book page for active quests if this value is set.
 
