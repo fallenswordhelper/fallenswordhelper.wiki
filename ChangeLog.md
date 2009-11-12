@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 969 (on Google Code)
+  1. (minor) FS: With the marketplace prices going higher, tweaked the upper price on the selling warning for FSP.
+
 ## Revision 967 (on Google Code)
   1. (minor) FS: Added Buff Log option to Preferences page, that will record all buffs you cast, and a link to the log in the Character Area. (Issue 110 (on Google Code))
   1. (minor) FS: Ported Quick Buy From SS2 to the shops in FS (Issue 686 (on Google Code)) and (Issue 797 (on Google Code))
