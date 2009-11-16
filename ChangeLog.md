@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 970 (on Google Code)
+  1. (minor) SS2: Changed shortcut "Repair at Mechanic" back to 'r'
+  1. (minor) SS2: Changed shortcut "use a Repair Kit" to 'f'
+  1. (minor) SS2: Changed shortcut "use a Medipack" to 'm'
+  1. (minor) SS2: Changed shortcut "Open map in tab" to 'M'
+
 ## Revision 969 (on Google Code)
   1. (minor) FS: With the marketplace prices going higher, tweaked the upper price on the selling warning for FSP.
 
