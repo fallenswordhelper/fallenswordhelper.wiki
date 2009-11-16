@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 971 (on Google Code)
+  1. (minor) SS2: Fixed a bug in TH after the new SS2 recruiment update.
+
 ## Revision 970 (on Google Code)
   1. (minor) SS2: Changed shortcut "Repair at Mechanic" back to 'r'
   1. (minor) SS2: Changed shortcut "use a Repair Kit" to 'f'
