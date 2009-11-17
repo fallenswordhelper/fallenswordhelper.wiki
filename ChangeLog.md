@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 981 (on Google Code)
+  1. (minor) FS: Added stamina used to the buff log.
+
 ## Revision 980 (on Google Code)
   1. (minor) FS: Fixed an error in fsdata.js. Sorry!
 
