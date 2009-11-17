@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 980 (on Google Code)
+  1. (minor) FS: Fixed an error in fsdata.js. Sorry!
+
 ## Revision 979 (on Google Code)
   1. (minor) FS: Guild inventory parsing should be working again.
   1. (minor) FS: Changed instances of 'Faction' to 'Guild'.
