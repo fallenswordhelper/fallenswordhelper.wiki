@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 979 (on Google Code)
+  1. (minor) FS: Guild inventory parsing should be working again.
+  1. (minor) FS: Changed instances of 'Faction' to 'Guild'.
+  1. (minor) FS: Added some more items in fsdata.js.
+
 ## Revision 978 (on Google Code)
   1. (minor) FS: Added quick extract functionality. Link appears under profile components. This enables you to extract all similar resources easily. (yuuzhan)
 
