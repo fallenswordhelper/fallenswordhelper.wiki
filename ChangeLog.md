@@ -1,7 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 975 (on Google Code)
+  1. (minor) FS: Fixed the Auction House (hopefully).
+
 ## Revision 974 (on Google Code)
-  1. (minor) FS: Fixed the preference screen (The exclusive box dorks up the code a little =) )
+  1. (minor) FS: Fixed the preference screen (The exclusive box dorks up the code a little =) ) (Issue 807 (on Google Code))
 
 ## Revision 973 (on Google Code)
   1. (minor) FS: Added some items to the FS data list for mapping item to wear location. issue 799 (on Google Code)
