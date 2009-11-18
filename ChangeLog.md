@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 984 (on Google Code)
+  1. (minor) SS2: Fixed the repair kit shortcut [f](f.md) to new url
+
 ## Revision 983 (on Google Code)
   1. (minor) FS: Hide the Buff Log menu item if the buff log feature is disabled (Issue 805 (on Google Code))
   1. (minor) FS: When replying to a message from your character log (If you have Enable Log Parsing enabled) the little [?] box will no longer be focused by pressing tab after entering your message.
