@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 982 (on Google Code)
+  1. (minor) FS: You should now be able to hide the top banner again.
+
 ## Revision 981 (on Google Code)
   1. (minor) FS: Added stamina used to the buff log.
 
