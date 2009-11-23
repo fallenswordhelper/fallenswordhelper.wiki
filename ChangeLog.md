@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 985 (on Google Code)
+  1. (minor) FS: Added confirmation dialog to the activate PvP Prestige button on the attack player screen. (Issue 816 (on Google Code))
+
 ## Revision 984 (on Google Code)
   1. (minor) SS2: Fixed the repair kit shortcut [f](f.md) to new url
 
