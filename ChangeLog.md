@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 987 (on Google Code)
+  1. (minor) FS: Fixed the wiki link not showing up on the Quest Details page. (Issue 823 (on Google Code))
+
 ## Revision 986 (on Google Code)
   1. (minor) SS2: Fixed minimap not load error.
 
