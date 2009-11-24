@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 986 (on Google Code)
+  1. (minor) SS2: Fixed minimap not load error.
+
 ## Revision 985 (on Google Code)
   1. (minor) FS: Added confirmation dialog to the activate PvP Prestige button on the attack player screen. (Issue 816 (on Google Code))
 
