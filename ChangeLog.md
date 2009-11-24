@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 989 (on Google Code)
+  1. (minor) FS: Added preference to enable showing the backpack slot counter from the world page to your profile page above your backpack items, it defaults to being off. (Issue 631 (on Google Code))
+
 ## Revision 988 (on Google Code)
   1. (minor) FS: Fixed issue with quick links possibly screwing up the FSH. (Issue 351 (on Google Code))
 
