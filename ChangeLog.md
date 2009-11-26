@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 991 (on Google Code)
+  1. (minor) SS2: Fixed bug in dropping items after the new folder update.
+  1. (minor) SS2: Introduced new view mode in blueprint manager: the table mode for components. There is a summary of the total number of components needed at the end which should be useful when viewing the blueprints of one complete set.
+
 ## Revision 990 (on Google Code)
   1. (minor) SS2: Changed blueprint manager filter to be more visible.
   1. (minor) SS2: Added blueprint filter by name.
