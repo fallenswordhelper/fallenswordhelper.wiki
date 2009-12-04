@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 993 (on Google Code)
+  1. (minor) FS: Ported from SS2 bulk move items between folder, access from Manage Backpack (shortcut b) screen. Note that only personal item are displayed there, guild tagged items can not be move around this way.
+
 ## Revision 992 (on Google Code)
   1. (Major) SS2: Added bulk move items between folder, access from Manage Backpack [b](b.md) screen
   1. (minor) SS2: Moved the Hunting Mode indicator to the stats displaying area. You can toggle the mode on/off from world screen.
