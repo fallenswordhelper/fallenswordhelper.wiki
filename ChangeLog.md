@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 994 (on Google Code)
+  1. (minor) FS: Fixed some image bugs if you use the FS Image Pack. (Issue 827 (on Google Code))
+
 ## Revision 993 (on Google Code)
   1. (minor) FS: Ported from SS2 bulk move items between folder, access from Manage Backpack (shortcut b) screen. Note that only personal item are displayed there, guild tagged items can not be move around this way.
 
