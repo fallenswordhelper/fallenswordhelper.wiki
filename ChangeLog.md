@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 997 (on Google Code)
+  1. (minor) FS: Fixed the realm tile error code for **nix boxes. (thanks mind)**
+
 ## Revision 996 (on Google Code)
   1. (minor) FS: Fixed the background image on the quick kill combat result log if you have the FSIP enabled.
 
