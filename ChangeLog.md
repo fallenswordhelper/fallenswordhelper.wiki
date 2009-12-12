@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1000 (on Google Code)
+  1. (minor) FSH: The FSH has turned 1000 revisions old!!!
+  1. (minor) FS: Added a preference to navigate to your character log after a message is sent successfully. (Issue 551 (on Google Code))
+
 ## Revision 999 (on Google Code)
   1. (minor) FS: Fixed the quick buff screen not showing up with the last update... my bad.
 
