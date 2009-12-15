@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1005 (on Google Code)
+  1. (minor) SS2: Fixed quick use function (shortcut {,},|) to search in all folders (but you should put those items in main folder for fastest use).
+  1. (minor) SS2: Changed quick\_use result to be displayed in an alert box.
+
 ## Revision 1004 (on Google Code)
   1. (minor) SS2: Ported a preference to parse your character journal for 'Chat' messages. If enabled (default), this chat will then be inserted into the 'Send Message' page to give you an idea of what you are replying to.
   1. (minor) SS2: Ported a preference to navigate to your last page (usually character journal) after a message is sent successfully
