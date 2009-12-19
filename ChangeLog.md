@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1006 (on Google Code)
+  1. (minor) SS2: Ported Doppler Array Info to the top of the Behemoth Kill Log Screen
+
 ## Revision 1005 (on Google Code)
   1. (minor) SS2: Fixed quick use function (shortcut {,},|) to search in all folders (but you should put those items in main folder for fastest use).
   1. (minor) SS2: Changed quick\_use result to be displayed in an alert box.
