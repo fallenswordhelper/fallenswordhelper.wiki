@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1007 (on Google Code)
+  1. (minor) SS2: Fixed bug in Faction Inventory when you have Mission Item in store (issue 834 (on Google Code))
+
 ## Revision 1006 (on Google Code)
   1. (minor) SS2: Ported Doppler Array Info to the top of the Behemoth Kill Log Screen
 
