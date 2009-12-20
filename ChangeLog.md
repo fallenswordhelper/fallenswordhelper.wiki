@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1008 (on Google Code)
+  1. (minor) FS: Added option to show the current server time and date (from the Game Stats block) in the banner area over the dragon's head. Make sure you don't hide the banner and don't use HCS' option to hide the Game Stats if you want to use this. (Issue 156 (on Google Code))
+
 ## Revision 1007 (on Google Code)
   1. (minor) SS2: Fixed bug in Faction Inventory when you have Mission Item in store (issue 834 (on Google Code))
 
