@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1010 (on Google Code)
+  1. (minor) FS: Ally/enemy list should show again, along with the guild chat. (Issue 835 (on Google Code))
+
 ## Revision 1009 (on Google Code)
   1. (minor) FS: Fixed the server time showing up in the top right.
 
