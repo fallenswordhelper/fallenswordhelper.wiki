@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1011 (on Google Code)
+  1. (minor) FS: Added code to update your inventory on the world page while you are quick hunting (Issue 829 (on Google Code), thanks joseph)
+
 ## Revision 1010 (on Google Code)
   1. (minor) FS: Ally/enemy list should show again, along with the guild chat. (Issue 835 (on Google Code))
 
