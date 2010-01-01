@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1017 (on Google Code)
+  1. (minor) FS: The Quest(s) not completed line should REALLY be on its own line all the time now.
+
 ## Revision 1016 (on Google Code)
   1. (minor) FS: Added a quick-link underneath the Local Image Directory text box to make it easier to play the game from multiple machines. The value will be saved whenever you update your game settings. To test this, you can turn greasemonkey off, set the image location value. Then turn GM back on, and set it again. The quick link should be underneath the box now.
 
