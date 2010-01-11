@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1018 (on Google Code)
+  1. (minor) SS2: Made items in blueprint linked to search in TH.
+  1. (minor) SS2: Added link to hightlight points of interest (POI) in mini map and world map.
+
 ## Revision 1017 (on Google Code)
   1. (minor) FS: The Quest(s) not completed line should REALLY be on its own line all the time now.
 
