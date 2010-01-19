@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1026 (on Google Code)
+  1. (minor) FS: Minor tweak to screen display of kill streak tracker if disabled.
+
 ## Revision 1024 (on Google Code)
   1. (minor) FS: Added links to buff players hunting titans on the scout tower screen.
 
