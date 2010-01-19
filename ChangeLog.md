@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1024 (on Google Code)
+  1. (minor) FS: Added links to buff players hunting titans on the scout tower screen.
+
 ## Revision 1022 (on Google Code)
   1. (minor) FS: Fixed scout tower details showing on the titan log screen.
   1. (minor) FS: Fixed quick links so it doesn't screw up your layout on the world screen (if it is a little longer) and also fixed it so that it will wrap around with many links.
