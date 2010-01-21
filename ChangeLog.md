@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1028 (on Google Code)
+  1. (minor) FS: Calculator on upgrade page that shows you how many stamina you get for the FSP you are spending was not working with the image pack on.
+
 ## Revision 1026 (on Google Code)
   1. (minor) FS: Minor tweak to screen display of kill streak tracker if disabled.
 
