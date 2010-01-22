@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1029 (on Google Code)
+  1. (minor) SS2: Added "Combine Selected" button on Manage Backpack (shortcut b) screen.
+
 ## Revision 1028 (on Google Code)
   1. (minor) FS: Calculator on upgrade page that shows you how many stamina you get for the FSP you are spending was not working with the image pack on.
 
