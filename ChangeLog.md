@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1036 (on Google Code)
+  1. (minor) FS: Added links to world screen, creature screen and quest pages to link to the ultimate fallen sword guide. I don't have a good icon for it yet, so for now use the green square.
+
 ## Revision 1034 (on Google Code)
   1. (minor) FS: Added option to hide the new recruiting box (defaults to off).
 
