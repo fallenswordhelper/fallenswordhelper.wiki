@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1045 (on Google Code)
+  1. (minor) FS: Added option to turn off saving quest book links in the rare occasion where the last page no longer exists.
+
 ## Revision 1043 (on Google Code)
   1. (minor) FS: Fix to recruiting box hide function so it does not hide the guild recruiting page, only the side tab. issue 855 (on Google Code)
   1. (minor) FS: Fix to mini map no loading error. issue 840 (on Google Code)
