@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1041 (on Google Code)
+  1. (minor) FS: Fix to hide top banner that caused the login screen not to show.
+  1. (minor) FS: Added [All](Join.md) link to the indicator to show if a new attack group has been created (saves a click if you are always joining all groups).
+  1. (minor) FS: More minor code cleanup.
+
 ## Revision 1036 (on Google Code)
   1. (minor) FS: On inventory screens, tidied up the (set) link so it only shows for sets (will require a refresh), also changed it so the (set) link attempts to search for all items in that set using the "|" functionality added in a recent patch.
   1. (minor) FS: Fixed a bugs introduced in the last patch with minor issues with the relic stats and the guild log coloring.
