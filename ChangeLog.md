@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1043 (on Google Code)
+  1. (minor) FS: Fix to recruiting box hide function so it does not hide the guild recruiting page, only the side tab. issue 855 (on Google Code)
+  1. (minor) FS: Fix to mini map no loading error. issue 840 (on Google Code)
+
 ## Revision 1041 (on Google Code)
   1. (minor) FS: Fix to hide top banner that caused the login screen not to show.
   1. (minor) FS: Added [All](Join.md) link to the indicator to show if a new attack group has been created (saves a click if you are always joining all groups).
