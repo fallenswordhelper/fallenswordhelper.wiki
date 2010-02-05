@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1049 (on Google Code)
+  1. (minor) FS: Fixed issue where krul portal on world screen did not work if you did not have footprints enabled ever.
+  1. (minor) FS: Fixed issue where bio expander did not work in a certain circumstance. issue 857 (on Google Code)
+  1. (minor) FS: Fixed an issue where gold auction templates showed up as FSP (display issue only). issue 858 (on Google Code)
+
 ## Revision 1047 (on Google Code)
   1. (minor) FS: Tweak to the join all on the main page so it uses the right link and you actually join some groups.
 
