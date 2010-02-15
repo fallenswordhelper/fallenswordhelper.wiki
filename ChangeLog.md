@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1056 (on Google Code)
+  1. (minor) FS: Added option to turn off font size change in the Guild Info Chat section.
+
 ## Revision 1054 (on Google Code)
   1. (minor) FS: Fixed sidebar for FSH version of guild chat.
   1. (minor) FS: Fixed sidebar for allies/enemies list.
