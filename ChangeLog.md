@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1052 (on Google Code)
+  1. (minor) FS: Quick fix to stop sidebar from hiding when recruiting box hidden. Better fix for side bar coming soon. issue 863 (on Google Code)
+
 ## Revision 1050 (on Google Code)
   1. (minor) SS2: Changed Port 1,2,3 and Socket Mk 1 to active skills (can be activated in class buff skill page)
   1. (minor) SS2: Colorized POIs in minimap: mission POIs blue, gates green, other POIs red.
