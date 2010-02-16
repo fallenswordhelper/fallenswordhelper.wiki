@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1058 (on Google Code)
+  1. (minor) FS: Fixed issue with Game Info box disappearing if you had both game stats and Support box hidden. issue 866 (on Google Code)
+  1. (minor) FS: Added some items to the data list for use on the inventory screens (wear location).
+  1. (minor) FS: Fixed an issue with the guild inventory set search sometimes not using the correct search text (3 different bugs).
+  1. (minor) FS: Fixed an issue with the HF damage showing up as negative if you did not have enough damage to beat the creatures armor.
+
 ## Revision 1056 (on Google Code)
   1. (minor) FS: Added option to turn off font size change in the Guild Info Chat section.
 
