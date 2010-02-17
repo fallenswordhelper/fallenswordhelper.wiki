@@ -1,8 +1,7 @@
 # A version by version list of changes made to the script
 
 ## Revision 1060 (on Google Code)
-  1. (minor) FS: Added fix for latest guild info chat changes if you did not have
-enough guild chat to make 3 entries.
+  1. (minor) FS: Added fix for latest guild info chat changes if you did not have enough guild chat to make 3 entries.
 
 ## Revision 1058 (on Google Code)
   1. (minor) FS: Fixed issue with Game Info box disappearing if you had both game stats and Support box hidden. issue 866 (on Google Code)
