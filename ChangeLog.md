@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1067 (on Google Code)
+  1. (minor) FS: If you have the track conflicts on the guild manage page option turned on, this functionality will now show all your conflicts, not just the first page.
+
 ## Revision 1065 (on Google Code)
   1. (minor) FS: Fix for AH item widgets not showing up in the AH after the last fix.
 
