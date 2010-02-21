@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1069 (on Google Code)
+  1. (minor) FS: Added indicator to Online Players list for players within x levels of you. issue 870 (on Google Code)
+(minor) FS: Fixed issue with estimating buff cost when summing buffs. issue 821 (on Google Code)
+(minor) FS: Added some missing items from the item data list. issue 860 (on Google Code)
+(minor) FS: Removed countdown timer (too many people having memory issues). issue 831 (on Google Code)
+
 ## Revision 1067 (on Google Code)
   1. (minor) FS: If you have the track conflicts on the guild manage page option turned on, this functionality will now show all your conflicts, not just the first page.
 
