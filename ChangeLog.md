@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1082 (on Google Code)
+  1. (minor) FS: Added some functionality to make a guild rank management easier. On the Ranks page (Guild>Manage>Ranks), it will now show you a list of which players are assigned to each rank.
+
 ## Revision 1080 (on Google Code)
   1. (minor) FS: Fixed bug introduced in last fix that prevented settings from being saved.
 
