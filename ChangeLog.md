@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1090 (on Google Code)
+  1. (minor) FS: Fixed for bug that some people were seeing with the menu items. issue 889 (on Google Code)
+
 ## Revision 1088 (on Google Code)
   1. (minor) FS: Added new way of viewing the Guild Log (beta). It includes filters and will bring back multiple pages of data (default 5 but configurable). Please add any feedback on this new feature to the forum post.
 
