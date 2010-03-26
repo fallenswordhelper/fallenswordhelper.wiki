@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1096 (on Google Code)
+  1. (minor) FS: Removed Guild Mailbox checking code as HCS added it to the core
+code.
+
 ## Revision 1094 (on Google Code)
   1. (minor) FS: Fix to the new guild log to make it a little faster and also some of the filters were not working correctly.
 
