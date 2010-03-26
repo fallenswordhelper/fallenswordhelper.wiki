@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1094 (on Google Code)
+  1. (minor) FS: Fix to the new guild log to make it a little faster and also some of the filters were not working correctly.
+
 ## Revision 1092 (on Google Code)
   1. (minor) FS: Fix for the quest links in the quest book so that you still have the wiki link functioning how it used to. Also the ultimate guide link takes you straight to the right page now. issue 893 (on Google Code)
 
