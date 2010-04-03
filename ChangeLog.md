@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1101 (on Google Code)
+  1. (minor) FS: Minor fix for the new guild log. Turning off the option did not correctly go back to the old guild log. Now it does.
+
 ## Revision 1099 (on Google Code)
   1. (minor) FS: Added cancel all displayed auctions button to the AH to enabled fast cancel for all the displayed auctions. It only does up to 8 at once (still can save up to 7 clicks though). issue 892 (on Google Code)
   1. (minor) FS: Fixed the stats for the Tower Orb relic mouseover. Also added mouseovers for some of the more recent relics. issue 900 (on Google Code)
