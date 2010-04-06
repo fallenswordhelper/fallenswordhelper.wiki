@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1109 (on Google Code)
+  1. (Major) SS2: Added compact backpack mode in Manage Backpack screen (click [BP Compact](Show.md) to enable). All items will be displayed as 10 items per line. Actions available: [S](S.md) (select all items of the same type), [TH](TH.md), [Sell](Sell.md) (as usual). Note that no quick drop link is availble in this mode.
+
 ## Revision 1108 (on Google Code)
   1. (minor) FS: minor fix to new guild log if the guild log message in the LHS column didn't exist. issue 904 (on Google Code)
 
