@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1110 (on Google Code)
+  1. (minor) SS2: Changed BP compact screen to 4 items per line with more info displayed.
+
 ## Revision 1109 (on Google Code)
   1. (Major) SS2: Added compact backpack mode in Manage Backpack screen (click [BP Compact](Show.md) to enable). All items will be displayed as 10 items per line. Actions available: [S](S.md) (select all items of the same type), [TH](TH.md), [Sell](Sell.md) (as usual). Note that no quick drop link is availble in this mode.
 
