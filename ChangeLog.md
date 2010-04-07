@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1113 (on Google Code)
+  1. (minor) FS: Fix to new guild log where sometimes and error would cause it to show notepad instead of loading correctly.
+
 ## Revision 1112 (on Google Code)
   1. (minor) FS: Fix to issue 906 (on Google Code) so that it casts SSI before it refreshes.
 
