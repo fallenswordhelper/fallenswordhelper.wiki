@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1114 (on Google Code)
+  1. (minor) SS2: Added class icon for items in TH screen.
+  1. (minor) SS2: Fixed a bug in faction store item screen.
+  1. (minor) SS2: Added info on the last 3 added artifacts.
+
 ## Revision 1113 (on Google Code)
   1. (minor) FS: Fix to new guild log where sometimes and error would cause it to show notepad instead of loading correctly.
 
