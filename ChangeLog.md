@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1115 (on Google Code)
+  1. (minor) FS: Added Best Damage wearing item check, accessible from any profile, "Check Items" link above the wearing set. The new screen will check the current wearing items with the Best Damage item available in the Ultimate Fallensword Guide, and show the result of the comparison. The items will be green if it is the best damage item (or in a full set), yellow if not. Please note that items are compared based on damange only, no other stats or set bonus is included.
+
 ## Revision 1114 (on Google Code)
   1. (minor) SS2: Added class icon for items in TH screen.
   1. (minor) SS2: Fixed a bug in faction store item screen.
