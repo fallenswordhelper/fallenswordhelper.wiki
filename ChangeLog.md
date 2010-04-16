@@ -1,6 +1,9 @@
 # A version by version list of changes made to the script
 
-## Revision 1119 (on Google Code)
+## Revision 1120 (on Google Code)
+  1. (minor) FS: Fixed bug introduced in the cross-browser fix from r1119 (on Google Code) where three functions stopped working (calc relic stats, return to page after message and attack player extra widgets)
+
+> ## Revision 1119 (on Google Code)
   1. (minor) FS: Added some cross-browser compatible function checks.
   1. (minor) FS: Fixed colors in Best Damage check screen.
 
