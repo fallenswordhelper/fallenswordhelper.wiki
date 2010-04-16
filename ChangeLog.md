@@ -1,9 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 1121 (on Google Code)
+  1. (minor) FS: Rebuilt the new guild log so that it caches data and so does not require a full set of page refreshes each time. i.e. made it faster.
+
 ## Revision 1120 (on Google Code)
   1. (minor) FS: Fixed bug introduced in the cross-browser fix from r1119 (on Google Code) where three functions stopped working (calc relic stats, return to page after message and attack player extra widgets)
 
-> ## Revision 1119 (on Google Code)
+## Revision 1119 (on Google Code)
   1. (minor) FS: Added some cross-browser compatible function checks.
   1. (minor) FS: Fixed colors in Best Damage check screen.
 
