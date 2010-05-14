@@ -1,7 +1,13 @@
 # A version by version list of changes made to the script
 
+## Revision 1129 (on Google Code)
+  1. (minor) FS: Fix to Auto-Walk in mini map. Now it should show up correctly when you hit 'n'. However, it does not do anything to prevent you from walking into walls, so use at your own risk. issue 928 (on Google Code)
+  1. (minor) FS: Updated some incorrect text parsing in the new guild log to correctly work for filters.
+  1. (minor) FS: Added slight delay to the refresh (1s) after joining all groups from the link on the LHS of the screen.
+  1. (minor) FS: Another attempt at fixing some strange bugs someone was experiencing. See issue 923 (on Google Code) for more details
+
 ## Revision 1128 (on Google Code)
-  1. (MAJOR) FS: Added Auto-Walk in mini map. On the mini map (turned on by press "n"), draw a path starting from current player's position, then press "N" and watch your position moving along the drawn path.
+  1. (MAJOR) FS: Added Auto-Walk in mini map. On the mini map (turned on by press "n"), draw a path starting from current player's position, then press "N" and watch your position moving along the drawn path. issue 928 (on Google Code)
 
 ## Revision 1127 (on Google Code)
   1. (minor) FS: Added an option to only join groups of x size and smaller. Defaults to on and size 11. This means that they old 'Join All' button and links are replaced by a "Join All < x' button and functionality. Bottom line, with this option turned on, the only way to join a group which is already size x or higher is to click on the join button for that group.
