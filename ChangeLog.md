@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1133 (on Google Code)
+  1. (minor) FS: Fix to check all button not showing up if no other options were enabled on profile manage page.
+  1. (minor) FS: Typo in previous fix made monster log display incorrectly.
+
 ## Revision 1132 (on Google Code)
   1. (minor) FS: Minor fix to join groups < x logic as some were experiencing issues.
   1. (minor) FS: Minor fix to font size, etc on the monster log to make it more readable.
