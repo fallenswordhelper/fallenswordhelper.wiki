@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1132 (on Google Code)
+  1. (minor) FS: Minor fix to join groups < x logic as some were experiencing issues.
+  1. (minor) FS: Minor fix to font size, etc on the monster log to make it more readable.
+
 ## Revision 1131 (on Google Code)
   1. (Major) SS2: Ported Auto-Walk from FS.
 
