@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1134 (on Google Code)
+  1. (minor) FS: Added functionality to log titan kills. This defaults off, so you need to turn it on. Each time you refresh a page it will log the current titan kills (assuming x minutes has past - configurable - default 5). You can view the history on the scout tower screen. This is stage 1, once this is tested, I will work on the titan log to match the kills up to what you have in your log. issue 916 (on Google Code)
+
 ## Revision 1133 (on Google Code)
   1. (minor) FS: Fix to check all button not showing up if no other options were enabled on profile manage page.
   1. (minor) FS: Typo in previous fix made monster log display incorrectly.
