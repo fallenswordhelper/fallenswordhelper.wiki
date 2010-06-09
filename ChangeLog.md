@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1138 (on Google Code)
+  1. (minor) FS: Minor tweak to code for rank management to ensure that the last name/rank shows up.
+
 ## Revision 1137 (on Google Code)
   1. (minor) FS: Minor javascript rounding error on calculating relic stats.
 
