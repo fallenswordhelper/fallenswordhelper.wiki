@@ -1,6 +1,7 @@
 # A version by version list of changes made to the script
 
-## Revision 1140 (on Google Code)
+## Revision 1141 (on Google Code)
+  1. (minor) SS2: Fixed bugs in create auction page.
   1. (minor) SS2: Fixed bugs in TH and Auto-walk after HCS updates.
 
 ## Revision 1139 (on Google Code)
