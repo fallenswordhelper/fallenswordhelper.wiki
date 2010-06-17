@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1139 (on Google Code)
+  1. (minor) FS: Minor tweak to bio rendering logic. You can now add a {cost} to the message text when you ask someone for buffs and it will include the cost total in the message. To change, go to your preferences page and change the Buy Buffs Greeting to something like 'Hello {playername}, can I buy {buffs} for {cost} please?'. issue 946 (on Google Code)
+  1. (minor) FS: Tweak to guild log widgets so it will provide a link to a players name if you invite them to the guild.
+
 ## Revision 1138 (on Google Code)
   1. (minor) FS: Minor tweak to code for rank management to ensure that the last name/rank shows up.
 
