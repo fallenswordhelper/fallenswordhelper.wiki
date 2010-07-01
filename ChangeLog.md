@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1142 (on Google Code)
+  1. (minor) SS2: Added Select All to the list of blueprint
+  1. (minor) SS2: Fixed blueprint manager parser after HCS updates
+  1. (minor) SS2: Changed some purist skills to active skills
+
 ## Revision 1141 (on Google Code)
   1. (minor) SS2: Fixed bugs in create auction page.
   1. (minor) SS2: Fixed bugs in TH and Auto-walk after HCS updates.
