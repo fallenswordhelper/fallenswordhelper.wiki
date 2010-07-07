@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1143 (on Google Code)
+  1. (minor) FS: Quick fix to enable the helper to work. Many sidebar functions (e.g. Ally/Enemy list) are still not working.
+
 ## Revision 1142 (on Google Code)
   1. (minor) SS2: Added Select All to the list of blueprint
   1. (minor) SS2: Fixed blueprint manager parser after HCS updates
