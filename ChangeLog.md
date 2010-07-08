@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1145 (on Google Code)
+  1. (minor) FS: Fixes for most of the rest of the issues. If you are still having problems after this patch, then post in the forum or PM Tangtop your issue.
+
 ## Revision 1144 (on Google Code)
   1. (minor) FS: Quick fix to enable the helper log messages to work.
 
