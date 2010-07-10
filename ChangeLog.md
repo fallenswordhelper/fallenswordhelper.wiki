@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1147 (on Google Code)
+  1. (minor) FS: Fix for the quick buffs. issue 965 (on Google Code)
+  1. (minor) FS: Fix for the item wear locations for inventory managers now that item wear location is in the mouseover. issue 953 (on Google Code) and 940
+
 ## Revision 1146 (on Google Code)
   1. (minor) FS: Fixed for the world screen. It is now 1:30am and I hope you appreciate the fixes. I have to work in the morning.
 
