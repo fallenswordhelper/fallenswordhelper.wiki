@@ -1,8 +1,14 @@
 # A version by version list of changes made to the script
 
+## Revision 1148 (on Google Code)
+  1. (minor) FS: Fix for send gold to player. issue 973 (on Google Code)
+  1. (minor) FS: Added durability to the two inventory managers (self and guild), it will color red if less than 20% durability (once you refresh). issue 974 (on Google Code)
+  1. (minor) FS: Added craft coloring to the two inventory managers.
+  1. (minor) FS: Fixed the recpie manager so it now looks in folders too. issue 959 (on Google Code)
+
 ## Revision 1147 (on Google Code)
-  1. (minor) FS: Fix for the quick buffs. issue 965 (on Google Code)
-  1. (minor) FS: Fix for the item wear locations for inventory managers now that item wear location is in the mouseover. issue 953 (on Google Code) and 940
+  1. (minor) FS: Fix for the quick buffs. issue 965 (on Google Code) and issue 964 (on Google Code)
+  1. (minor) FS: Fix for the item wear locations for inventory managers now that item wear location is in the mouseover. issue 953 (on Google Code) and issue 940 (on Google Code)
 
 ## Revision 1146 (on Google Code)
   1. (minor) FS: Fixed for the world screen. It is now 1:30am and I hope you appreciate the fixes. I have to work in the morning.
