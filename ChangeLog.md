@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1150 (on Google Code)
+  1. (minor) FS: Fixed minor bug with online allies/enemies list where sometimes it would show someone elses ally/enemy list.
+
 ## Revision 1149 (on Google Code)
   1. (minor) FS: Fixed mouseover on skills page. issue 976 (on Google Code)
   1. (minor) FS: Fixed quick links on pages it wasn't displaying on or displaying centered. issue 964 (on Google Code)
