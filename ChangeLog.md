@@ -1,5 +1,16 @@
 # A version by version list of changes made to the script
 
+## Revision 1149 (on Google Code)
+  1. (minor) FS: Fixed mouseover on skills page. issue 976 (on Google Code)
+  1. (minor) FS: Fixed quick links on pages it wasn't displaying on or displaying centered. issue 964 (on Google Code)
+  1. (minor) FS: Fixed quest tracker name on world screen. issue 978 (on Google Code)
+  1. (minor) FS: Fixed bio rendering, edit bio screen and compress bio functions.
+  1. (minor) FS: Fixed Quick Extract link on the profile page. issue 979 (on Google Code)
+  1. (minor) FS: Fixed Allies/Enemies counters on the profile page and allies/enemies list seen on any screen.
+  1. (minor) FS: Fixed buttons under the player avy when viewing someone elses profile.
+  1. (minor) FS: Added an alert to the LHS if you have no prayed in a while.
+  1. (minor) FS: Widened the notepad a little to make it easier to read.
+
 ## Revision 1148 (on Google Code)
   1. (minor) FS: Fix for send gold to player. issue 973 (on Google Code)
   1. (minor) FS: Added durability to the two inventory managers (self and guild), it will color red if less than 20% durability (once you refresh). issue 974 (on Google Code)
