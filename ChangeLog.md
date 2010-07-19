@@ -1,6 +1,10 @@
 # A version by version list of changes made to the script
 
-## Revision 1156 (on Google Code)
+## Revision 1157 (on Google Code)
+  1. (minor) FS: Fixed player log coloring and widgets from last HCS change.
+  1. (minor) FS: Fixed mouseover for skills on page 2 and 3. issue 991 (on Google Code)
+
+> ## Revision 1156 (on Google Code)
   1. (minor) FS: Added PvP rating to show up on the find player screen. issue 984 (on Google Code)
   1. (minor) FS: Fix to attack player show defender stats issue. issue 989 (on Google Code)
 
