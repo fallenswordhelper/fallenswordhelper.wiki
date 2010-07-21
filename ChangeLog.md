@@ -1,5 +1,15 @@
 # A version by version list of changes made to the script
 
+## Revision 1159 (on Google Code)
+Bunch of fixes for latest HCS update as follows:
+  1. (minor) FS: AH widgets removed, added coloring to craft and durability similar to how it used to work.
+  1. (minor) FS: Fixed the Guild Log screen widgets and coloring.
+  1. (minor) FS: Commented out quick preferences on the AH until it can be fixed more completely. issue 995 (on Google Code)
+  1. (minor) FS: Removed character counter from bio and history editor in favor of HCS version.
+Other fixes
+  1. (minor) FS: Tried another fix for the Quick Extract link not showing up. issue 980 (on Google Code)
+  1. (minor) FS: Fixed personal log so reply, etc links show up when you get buffed. issue 994 (on Google Code)
+
 ## Revision 1158 (on Google Code)
   1. (minor) FS: Fixed active and wanted bounty side bars. issue 990 (on Google Code)
   1. (minor) FS: Fixed AH search link in inventing. issue 983 (on Google Code)
