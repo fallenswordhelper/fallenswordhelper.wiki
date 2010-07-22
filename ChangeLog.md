@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1162 (on Google Code)
+  1. (minor) FS: Added configurable parameter for the number of titan logs retained. Defaults to 15.
+  1. (minor) FS: Fixed the bug where bulk listing items outside the main folder was not working.
+  1. (minor) FS: Fixed a bug with defender buffs not loading correctly.
+
 ## Revision 1161 (on Google Code)
   1. (minor) FS: Fixed coloring on log tab for guild mates and allies/enemies.
 
