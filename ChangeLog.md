@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1164 (on Google Code)
+  1. (minor) FS: Fix to Quick Extract Link not showing up. issue 980 (on Google Code). This should fix it for everyone I think.
+  1. (minor) FS: Fix to show defender buffs. issue 989 (on Google Code). This should also fix it for everyone I think.
+
 ## Revision 1163 (on Google Code)
   1. (minor) FS: Crude fix to the show item stat total. The mouseover will fix to a width of 800. Turn this option off to return to original HCS version.
 
