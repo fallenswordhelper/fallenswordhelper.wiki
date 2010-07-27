@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1163 (on Google Code)
+  1. (minor) FS: Crude fix to the show item stat total. The mouseover will fix to a width of 800. Turn this option off to return to original HCS version.
+
 ## Revision 1162 (on Google Code)
   1. (minor) FS: Added configurable parameter for the number of titan logs retained. Defaults to 15.
   1. (minor) FS: Fixed the bug where bulk listing items outside the main folder was not working.
