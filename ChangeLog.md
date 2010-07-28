@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1165 (on Google Code)
+  1. (minor) FS: Fixed the mouseover issue for the show item stat total. It should work now even if you have the item compare and the show stat total turned on.
+
 ## Revision 1164 (on Google Code)
   1. (minor) FS: Fix to Quick Extract Link not showing up. issue 980 (on Google Code). This should fix it for everyone I think.
   1. (minor) FS: Fix to show defender buffs. issue 989 (on Google Code). This should also fix it for everyone I think.
