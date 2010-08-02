@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1167 (on Google Code)
+  1. (minor) FS: Fixed new guild log where duplicate records were sometimes showing. issue 1002 (on Google Code)
+  1. (minor) FS: Fixed stamina price of avert gaze in data file (was 25, now 10).
+
 ## Revision 1166 (on Google Code)
   1. (minor) FS: Added functionality to auto populate the min bid value on the AH. There is an option to enable this functionality (default off). HCS has given us permission to include it in the helper. See details in issue 997 (on Google Code)
   1. (minor) FS: Fixed best damage item functionality (check items). issue 985 (on Google Code)
