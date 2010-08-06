@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1168 (on Google Code)
+  1. (minor) FS: More obvious text on the world screen if hunting mode is enabled (the most common people have with the helper is leaving hunting mode enabled).
+  1. (minor) FS: AH screen will now show an indicator if any filters are enabled and also has a quick link to reset all filters.
+  1. (minor) FS: Added a quick PvP Combat Summary to the log. This option can be disabled in the preferences.
+
 ## Revision 1167 (on Google Code)
   1. (minor) FS: Fixed new guild log where duplicate records were sometimes showing. issue 1002 (on Google Code)
   1. (minor) FS: Fixed stamina price of avert gaze in data file (was 25, now 10).
