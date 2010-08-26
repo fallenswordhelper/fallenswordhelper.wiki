@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1171 (on Google Code)
+  1. (minor) FS: Another fix for PvP highlighting for players under level 205. issue 1018 (on Google Code)
+  1. (minor) FS: Fixed functionality to empower a relic to a certain level with one click. It will also now stop after a max of 20 attempts if you don't reach your target.
+
 ## Revision 1170 (on Google Code)
   1. (minor) FS: Fixed find player PvP range for players under level 200. issue 1018 (on Google Code)
   1. (minor) FS: Added raw attack and defense stats to the relic defender calculator (NMV, Const are not calculated for raw stats). This is a partial step towards fixing the calculation.
