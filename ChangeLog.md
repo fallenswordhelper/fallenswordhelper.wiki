@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1174 (on Google Code)
+  1. (minor) FS: Added link to UFSG creature page to pull all creature data (max) back to the main page. The extra link can be disabled in preferences.
+
 ## Revision 1173 (on Google Code)
   1. (minor) FS: Fixed item drop line when using quick kill. issue 1028 (on Google Code)
   1. (minor) FS: Added fast wear to report page for items in your own backpack. issue 1028 (on Google Code)
