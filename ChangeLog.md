@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1178 (on Google Code)
+  1. (minor) FS: Added Quick Drink functionality to the profile page (this can be disabled in preferences).
+
 ## Revision 1177 (on Google Code)
   1. (minor) FS: Added functionailty to show VL on the PvP ladder page.
 
