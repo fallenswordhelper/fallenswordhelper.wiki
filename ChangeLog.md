@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1177 (on Google Code)
+  1. (minor) FS: Added functionailty to show VL on the PvP ladder page.
+
 ## Revision 1176 (on Google Code)
   1. (minor) FS: Fixed bug caused by ST shown in top banner (if you had it enabled), that would block HCS special offers.
   1. (minor) FS: Fixed bug with Fast Wear for items you are carrying. issue 1026 (on Google Code)
