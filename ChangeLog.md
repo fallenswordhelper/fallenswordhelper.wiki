@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1176 (on Google Code)
+  1. (minor) FS: Fixed bug caused by ST shown in top banner (if you had it enabled), that would block HCS special offers.
+  1. (minor) FS: Fixed bug with Fast Wear for items you are carrying. issue 1026 (on Google Code)
+
 ## Revision 1175 (on Google Code)
   1. (minor) FS: Level range indicators (guild>manage page, find player screen and online player screen) use VL instead of actual level. Note that if your VL does not match your level, you should go to the profile page to refresh this functionality if your VL changes. issue 1029 (on Google Code)
   1. (minor) FS: Changed indicator for high marketplace prices from 200k up to 250k.
