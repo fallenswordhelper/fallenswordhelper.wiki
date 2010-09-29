@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1180 (on Google Code)
+  1. (minor) FS: Fix to enhanced chat text entry so it posts to the right channel (general/leadership). issue 1038 (on Google Code)
+  1. (minor) FS: Fix allies/enemies list first entry B quick buff link. issue 1035 (on Google Code)
+
 ## Revision 1179 (on Google Code)
   1. (minor) FS: Fixed bug where imp counter would not show 11 imps when you had caged imp pot enabled. issue 1031 (on Google Code)
   1. (minor) FS: Fixed bug with one click relic empower where empower to 10 would often not work.
