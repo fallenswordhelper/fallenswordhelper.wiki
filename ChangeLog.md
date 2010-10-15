@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1182 (on Google Code)
+  1. (minor) FS: Fixed coloring on Online Allies Widget list to blue coloring for allies.
+
 ## Revision 1181 (on Google Code)
   1. (minor) FS: Fixed temple message so it will stay up until you pray (if enabled).
   1. (minor) FS: Fixed log message sound trigger (if enabled).
@@ -7,7 +10,7 @@
   1. (minor) FS: Added widgets to the Online Allies list (if you have it enabled).
   1. (minor) FS: Added option to move the Online Allies list to the top of the RHS sidebar.
 
-> ## Revision 1180 (on Google Code)
+## Revision 1180 (on Google Code)
   1. (minor) FS: Fix to enhanced chat text entry so it posts to the right channel (general/leadership). issue 1038 (on Google Code)
   1. (minor) FS: Fix allies/enemies list first entry B quick buff link. issue 1035 (on Google Code)
 
