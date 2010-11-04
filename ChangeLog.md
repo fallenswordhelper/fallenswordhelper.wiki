@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1186 (on Google Code)
+  1. (minor) FS: Fixed Guild Chat Leaders Area to include settings from Members area.
+
 ## Revision 1184 (on Google Code)
   1. (minor) FS: Fix to mouseover for Sacrifice (0.02% to 0.04%).
   1. (minor) FS: Fix to guild manage screen to color players by VL not level.
