@@ -1,7 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1188 (on Google Code)
+  1. (minor) FS: Enhanced Online Dots. Now dots will show as green for < 2 mins, yellow < 5 mins, orange < 30 mins. Optional.
+
 ## Revision 1187 (on Google Code)
-  1. (minor) Sigmastorm2: Ported Quick Extract from FS.
+  1. (minor) SS2: Ported Quick Extract from FS.
   1. (minor) SS2: Fixed loot item log in world screen.
   1. (Major) SS2: Added quick load ammo (any types of weapon) using shortcut "l" on world screen.
   1. (Major) SS2: Added quick combine charged psi ammo using shortcut "L" (so a fast charging section would be: in shop screen, select "Empty mind shard" for quick buy, the press "ttttKKKKLttttKKKKL" repeatedly).
