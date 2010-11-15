@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1190 (on Google Code)
+  1. (minor) FS: Tweaked relic calculator again (hopefully the last time) to display all group stats with correct calculations.
+
 ## Revision 1189 (on Google Code)
   1. (minor) FS: Updated Relic calculator so it now calculates Constitution, NMV and Flinch against group stats rather than just the lead defender. Also added Fortitude to the calculation.
 
