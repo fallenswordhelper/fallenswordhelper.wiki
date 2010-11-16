@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1191 (on Google Code)
+  1. (minor) FS: Fixed bug with creature evaluator that caused SES to be applied to Defense twice and Damage not at all (only for Super Elites).
+  1. (minor) FS: Added Chi Strike and Terrorize effects to both Relic Calculator and Creature Evaluator.
+
 ## Revision 1190 (on Google Code)
   1. (minor) FS: Tweaked relic calculator again (hopefully the last time) to display all group stats with correct calculations.
 
