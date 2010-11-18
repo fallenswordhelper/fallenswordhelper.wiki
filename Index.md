@@ -105,11 +105,14 @@ Actually, since features are added very frequently, there may be a lot more than
   1. Open map: m (map opened in new tab)
   1. Go to profile/datasheet: p
   1. Open mini map: n
+  1. Auto-Move in mini map: N (after open mini map and have selected the path with your mouse)
   1. Move to next/previous page: > < (only works in pages that have ">", "<" button to move, such as AH/TH, log page)
   1. Change combat set: Shift + # where # is a number from 1 to 9 (Only for QWERTY keyboard layouts - for more info see issue 698 (on Google Code))
   1. Scroll combat log: `PgUp`, `PgDn` (only in world page with visible combat log)
   1. Toggle footprint: `[x]` or `[v]` icons under world map in world screen
-  1. Quick gold/credit send: gold/credit icon under world map in world screen (must enable this feature in Preference/Config page first)
+  1. Quick gold/credit send: y - or gold/credit icon under world map in world screen (must enable this feature in Preference/Config page first)
+  1. Quick buy: t (in shop, after an item has been chosen from the top right list)
+  1. Quick wear manager: v
 ### Sigmastorm2 Specific Keys and Links
   1. Open shop, augmentation center, engineering center, using health center: = (you must be at the shop, center)
   1. Quick heal: h (you need to have your class healing skill, and have enough in skill power bar)
@@ -118,6 +121,10 @@ Actually, since features are added very frequently, there may be a lot more than
   1. Quick cast Mental Strength: i, Quick remove Mental Strength: I (Shift+i)
   1. Quick cast Mind Shard: k
   1. Quick cast Mind Stone: K
+  1. Quick use item: {, }, | (must setup first from Q\_Use in Data Sheet)
+  1. Load ammo: l (will look at main folder first)
+  1. Combine psi charged ammo: L
+  1. Open map: M (map opened in new tab) (note: m is for medikit as without SS2Helper)
 
 My Fallensword in-game name is Coccinella - feel free to contact me for any questions or remarks. For Sigmastorm2, please contact [dkwizard](http://www.sigmastorm2.com/index.php?cmd=profile&player_id=1191381).
 
