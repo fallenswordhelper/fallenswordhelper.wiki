@@ -1,8 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1196 (on Google Code)
+  1. (minor) FS: Fixed minor bug with find buff functionality where sometimes players > 1000 would not show up.
+
 ## Revision 1195 (on Google Code)
   1. (major) FS: New Feature! Find Buff functionality added to the top of the action menu. Use this feature to search recently online players for the specific buff you need. Try it today!
-  1. (minor) FS: Fixed temple alert in LHS column when functionality is disabled.
+  1. (minor) FS: Fixed temple alert in LHS column when functionality is disabled. issue 1072 (on Google Code)
 
 ## Revision 1194 (on Google Code)
   1. (minor) FS: Added another online status dot color to show offline for > 7 days.
