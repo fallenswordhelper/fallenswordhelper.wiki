@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1203 (on Google Code)
+  1. (minor) FS, SS2: Improved search to give better result in find buff feature, added bio preview.
+  1. (minor) SS2: Fixed FC price warning.
+
 ## Revision 1202 (on Google Code)
   1. (major) SS2: New Feature! ported Find Buff functionality from FS, added to the action menu. Use this feature to search recently online players for the specific buff you need. Try it today!
 
