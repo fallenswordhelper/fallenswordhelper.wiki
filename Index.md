@@ -73,6 +73,7 @@ Actually, since features are added very frequently, there may be a lot more than
   1. Quest Manager displays all quests in one big sortable table, with levels and locations, and also to wiki.fallensword.com and fallen sword guide.
   1. Personal and Guild Inventory Managers displays all items worn or in backpack (for personal IM) or in guild store or worn by members (for guild IM) with their respective bonuses (attack, defense, damage, armor). You can now better decide what to wear
   1. Recipe manager along with options to hide recipes.
+  1. Find buffs screen to search guild mates, profiles and online players to find the buff you need.
 
 ## World Additions
   1. Footprints functionality. When you select the checkbox under the map, you can see where you've been (useful to track down creatures)
@@ -105,6 +106,7 @@ Actually, since features are added very frequently, there may be a lot more than
   1. Open map: m (map opened in new tab)
   1. Go to profile/datasheet: p
   1. Open mini map: n
+  1. Use stairs (if available): s
   1. Auto-Move in mini map: N (after open mini map and have selected the path with your mouse)
   1. Move to next/previous page: > < (only works in pages that have ">", "<" button to move, such as AH/TH, log page)
   1. Change combat set: Shift + # where # is a number from 1 to 9 (Only for QWERTY keyboard layouts - for more info see issue 698 (on Google Code))

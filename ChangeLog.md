@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1204 (on Google Code)
+  1. (minor) FS: Added keyboard shortcut for stairs. Who would have known how easy it was. You can now use (s) to use stairs (if they exist). issue 935 (on Google Code)
+  1. (minor) FS: Fixed bug with temple notification that was causing quick buff enhancements not to work correctly. Thanks to boeffie for helping track it down.
+  1. (minor) FS: Fixed bug with group widgets if no groups existed.
+
 ## Revision 1203 (on Google Code)
   1. (minor) FS, SS2: Improved search to give better result in find buff feature, added bio preview.
   1. (minor) SS2: Fixed FC price warning.
@@ -11,6 +16,7 @@
   1. (minor) FS: Added functionality to find buffs to clear results, search another players profile for buffers. e.g. Add Tangtop to allies/enemies list and you can search my enemies list for buffers.
   1. (minor) FS: Fixed bug when searching a player for buffs that had no allies/enemies.
   1. (minor) FS: Added functionality to check for active RP buffs before activating a RP pack (so you are less likely to activate it again).
+  1. (minor) FS: Added indicator on the world page if you have doubler 200 active.
 
 ## Revision 1197 (on Google Code)
   1. (minor) FS: Fixed minor bug with find buff functionality where sometimes sometimes online player search would not work.
