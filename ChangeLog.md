@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1209 (on Google Code)
+  1. (minor) FS: Fixed auto fill min bid price on AH to not exceed buyout price.
+
 ## Revision 1208 (on Google Code)
   1. (minor) FS: Fixed last activity not showing up on quick buff.
   1. (minor) FS: Added red coloring to quick buff if the target has less than 10% stamina left (so as not to buff if they don't have the stamina to hunt).
