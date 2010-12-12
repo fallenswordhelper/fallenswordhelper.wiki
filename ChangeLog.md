@@ -1,9 +1,12 @@
 # A version by version list of changes made to the script
 
-## Revision 1211 (on Google Code)
+## Revision 1215 (on Google Code)
+  1. (minor) FS: Short term fix to ask for buffs functionality and quick message (from chat>reply) and enter sends message (old message version only). issue 1085 (on Google Code)
+
+## Revision 1214 (on Google Code)
   1. (minor) FS: Minor changes to trade selectors.
 
-## Revision 1211 (on Google Code)
+## Revision 1212 (on Google Code)
   1. (minor) FS: Updated code and item list for checking all items in Secure Trades and Trades
 
 ## Revision 1210 (on Google Code)
