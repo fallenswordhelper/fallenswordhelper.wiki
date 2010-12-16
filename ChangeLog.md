@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1218 (on Google Code)
+  1. (minor) FS: Temporary fixed NaN on relic stats when someone use cloak. Assumption for stat: 5k for all, 200 for HP (issue 1087 (on Google Code)).
+
 ## Revision 1217 (on Google Code)
   1. (minor) SS2: Fixed buff link to use the new interface, please use with care as the interface from HCS is not bug-free yet (target name not change when choose another buff target).
 
