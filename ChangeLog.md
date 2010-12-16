@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1217 (on Google Code)
+  1. (minor) SS2: Fixed buff link to use the new interface, please use with care as the interface from HCS is not bug-free yet (target name not change when choose another buff target).
+
 ## Revision 1216 (on Google Code)
   1. (minor) FS: Fix to RP buff checker if you had SSI enabled.
 
