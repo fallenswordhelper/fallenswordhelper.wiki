@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1219 (on Google Code)
+  1. (minor) FS: Fix to hide buff selected which in rare circumstances could cause helper to break.
+
 ## Revision 1218 (on Google Code)
   1. (minor) FS: Temporary fixed NaN on relic stats when someone use cloak. Assumption for stat: 5k for all, 200 for HP (issue 1087 (on Google Code)).
 
