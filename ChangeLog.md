@@ -1,8 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 1221 (on Google Code)
+  1. (minor) FS: Fixed quick take on add tags screen. issue 1096 (on Google Code)
+  1. (minor) FS: Added indicator to find player screen if pvp protection is enabled (red dot next to name).
+
 ## Revision 1220 (on Google Code)
-  1. (major) FS: Implemented fast walk in the helper. Turns out it wasn't that hard after all. Use at your own risk, can be disabled if needed.
-  1. (major) FS: Fixed movement on the world map (it was broken it turned out), also enabled fast walk for movement on the world map also.
+  1. (minor) FS: Implemented fast walk in the helper. Turns out it wasn't that hard after all. Use at your own risk, can be disabled if needed.
+  1. (minor) FS: Fixed movement on the world map (it was broken it turned out), also enabled fast walk for movement on the world map also.
 
 ## Revision 1219 (on Google Code)
   1. (minor) FS: Fix to hide buff selected which in rare circumstances could cause helper to break.
