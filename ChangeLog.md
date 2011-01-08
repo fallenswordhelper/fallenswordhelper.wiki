@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1223 (on Google Code)
+  1. (minor) Fixed jQuery support to use existing site jQuery to avoid conflicts.
+
 ## Revision 1222 (on Google Code)
   1. (minor) Reorganized scripts, added jQuery support.
 
