@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1228 (on Google Code)
+  1. (major) SS2: Improved Hunting Guide page (accessed from menu Character) with items to wear and mission items, blueprints.
+  1. (minor) SS2: Added link to hunting guide in world page to allow access when hunting mode is on.
+
 ## Revision 1226 (on Google Code)
   1. (major) SS2: Introduced a hunting guide page (accessed from menu Character), with information on what/where to hunt, how to get there (up-to-date with The Ultimate Guide). Thinking of including a stripped-down mission guide (similar to wiki) for future version. Check back often :)
 
