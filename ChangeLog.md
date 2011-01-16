@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1229 (on Google Code)
+  1. (minor) SS2: Fixed Auto-Walk on minimap.
+  1. (minor) FS: Added more room for quick-search in AH for the new pots in game.
+  1. (minor) FS: Added quick setup for moves in Setup Combat Moves screen, click on the green link (issue 1047 (on Google Code)).
+
 ## Revision 1228 (on Google Code)
   1. (major) SS2: Improved Hunting Guide page (accessed from menu Character) with items to wear and mission items, blueprints.
   1. (minor) SS2: Added link to hunting guide in world page to allow access when hunting mode is on.
