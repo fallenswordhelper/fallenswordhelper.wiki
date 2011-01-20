@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1230 (on Google Code)
+  1. (minor) SS2: Ported auto fill min bid price from FS, can be disabled in Config / General.
+  1. (minor) SS2: Added links to the Ultimate Guide on mission view screen and creature view screen.
+  1. (minor) SS2: Updated artifact locations.
+  1. (minor) SS2: Added abbreviation for buff.
+
 ## Revision 1229 (on Google Code)
   1. (minor) SS2: Fixed Auto-Walk on minimap.
   1. (minor) FS: Added more room for quick-search in AH for the new pots in game.
