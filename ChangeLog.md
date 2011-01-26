@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1233 (on Google Code)
+  1. (minor) FS: Secure Trade check now also works on standard trade screen and AH screens (including bulk sell).
+
 ## Revision 1232 (on Google Code)
   1. (minor) FS: Items included in existing secure trades will now be indicated by red border.
 
