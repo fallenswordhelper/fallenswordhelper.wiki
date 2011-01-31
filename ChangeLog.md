@@ -1,8 +1,7 @@
 # A version by version list of changes made to the script
 
 ## Revision 1237 (on Google Code)
-  1. (minor) SS2: Temporary fixed for the error in energy calculator. Moving and
-shortcuts should be normal with helper enabled.
+  1. (minor) SS2: Temporary fixed for the error in energy calculator. Moving and shortcuts should be normal with helper enabled.
 
 ## Revision 1235 (on Google Code)
   1. (minor) FS: Added message template manager to the new pretty send-message dialog.
