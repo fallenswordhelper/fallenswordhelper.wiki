@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1240 (on Google Code)
+  1. (minor) FS: Fixed scout tower widgets if you have scout tower 3 and some dead titans in the log.
+
 ## Revision 1239 (on Google Code)
   1. (minor) FS: Added counter to figure out if you have secured a titan kill or how many kills more are needed (and percentage).
   1. (minor) FS: Fixed message for checking existing ST's.
