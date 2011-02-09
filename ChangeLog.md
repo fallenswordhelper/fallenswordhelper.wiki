@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1243 (on Google Code)
+  1. (minor) FS: Fixed some Helper Menu items not working in Hunting Mode (some action require page reload are still not work as intented).
+  1. (minor) FS: Added more items to Helper Menu.
+  1. (minor) FS: Added devs' contact to Helper Menu.
+
 ## Revision 1242 (on Google Code)
   1. (minor) FS: Fixed cursor for new Helper Menu (pointer and underlined links)
   1. (minor) FS: Fixed issue where conflicts were not showing up on the Guild>Manage page.
