@@ -1,5 +1,13 @@
 # A version by version list of changes made to the script
 
+## Revision 1244 (on Google Code)
+  1. (minor) SS2: Fixed max-energy estimator and skill bar number.
+  1. (minor) SS2: Added Helper Menu on the top left.
+  1. (minor) SS2: Ported view creature stats button in the Ultimate SS2 Guide.
+  1. (minor) SS2: Fixed a bug in buff dialog from HCS when trying to buff different players without refresh the page.
+  1. (minor) SS2: Add the current player's buffs to the buff dialog.
+  1. (minor) SS2: Fixed a bug in determining item class in TH.
+
 ## Revision 1243 (on Google Code)
   1. (minor) FS: Fixed some Helper Menu items not working in Hunting Mode (some action require page reload are still not work as intented).
   1. (minor) FS: Added more items to Helper Menu.
