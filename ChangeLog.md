@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1245 (on Google Code)
+  1. (minor) FS: issue 542 (on Google Code). Added 2 more hunting buffs sets and controls on the preferences screen to switch between the 3 sets.
+  1. (minor) FS: issue 1107 (on Google Code). Added link to guild chat from guild info sidebar.
+  1. (minor) FS: Added button to turn FastWalk on and off from the world screen (defaults to now show button).
+  1. (minor) FS: Added preference to hide Helper Menu (defaults to show the menu).
+
 ## Revision 1244 (on Google Code)
   1. (minor) SS2: Fixed max-energy estimator and skill bar number.
   1. (minor) SS2: Added Helper Menu on the top left.
