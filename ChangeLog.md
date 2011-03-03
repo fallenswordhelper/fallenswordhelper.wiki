@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1250 (on Google Code)
+  1. (minor) FS: issue 1127 (on Google Code). Fixed transpose of month and minute in combat log.
+  1. (minor) FS: Updated find buffs to use the new quick message dialog.
+
 ## Revision 1249 (on Google Code)
   1. (minor) FS: issue 1121 (on Google Code). Added logic to the recipe manager to skip any folder with "quest" in the folder name.
 
