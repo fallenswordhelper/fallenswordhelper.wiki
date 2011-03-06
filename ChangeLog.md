@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1251 (on Google Code)
+  1. (minor) SS2: Fixed the TH display cause by the new Ultimate Offer.
+
 ## Revision 1250 (on Google Code)
   1. (minor) FS: issue 1127 (on Google Code). Fixed transpose of month and minute in combat log.
   1. (minor) FS: Updated find buffs to use the new quick message dialog.
