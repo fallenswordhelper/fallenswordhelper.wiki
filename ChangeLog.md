@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1258 (on Google Code)
+  1. (minor) FS: Mouseover fix - fixed error with join all groups.
+
 ## Revision 1257 (on Google Code)
   1. (minor) FS: Mouseover fix - fixed join all groups.
 
