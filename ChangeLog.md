@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1257 (on Google Code)
+  1. (minor) FS: Mouseover fix - fixed join all groups.
+
+
 ## Revision 1256 (on Google Code)
   1. (minor) FS: Mouseover fix - fixed quick buff seeing buffs on target.
   1. (minor) FS: Mouseover fix - fixed ranking on guild>rank page.
