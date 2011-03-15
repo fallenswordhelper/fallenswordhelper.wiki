@@ -1,6 +1,10 @@
 # A version by version list of changes made to the script
 
-## Revision 1260 (on Google Code)
+## Revision 1262 (on Google Code)
+  1. (minor) FS: Mouseover fix - fixed a bunch of mouseovers.
+  1. (minor) FS: Mouseover fix - fixed recipe manager (mostly).
+
+## Revision 1261 (on Google Code)
   1. (minor) FS: Mouseover fix - fix bulk sell (again).
   1. (minor) FS: Mouseover fix - fix to profile quick wear and quick drink (I hope).
 
