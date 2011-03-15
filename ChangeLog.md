@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1254 (on Google Code)
+  1. (minor) FS: More mouseover fixes. All the easy fixes are done. Please post in forums for stuff that does not work.
+
 ## Revision 1253 (on Google Code)
   1. (minor) FS: Fix for new mouseovers in progress. This is a short term fix to get people up and running. Will continue when I have more time.
 
