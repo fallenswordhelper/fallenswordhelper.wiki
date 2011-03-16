@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1263 (on Google Code)
+  1. (minor) FS: Removed old redundant injectMessageTemplate and related functions.
+  1. (minor) FS: Fixed AH-search clickable items.
+  1. (minor) FS: Fixed tooltip in recipe manager, relic list, wanted list,
+  1. (minor) FS: Fixed creature preview in world screen (partially, need to mouseover twice).
+
 ## Revision 1262 (on Google Code)
   1. (minor) FS: Mouseover fix - fixed a bunch of mouseovers.
   1. (minor) FS: Mouseover fix - fixed recipe manager (mostly).
