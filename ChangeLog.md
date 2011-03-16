@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1266 (on Google Code)
+  1. (minor) FS: Fixed error in recipe manager where mouseover for components/items was not working right.
+  1. (minor) FS: Fixed hiding the guild log notification when using the new guild log.
+
 ## Revision 1265 (on Google Code)
   1. (minor) FS: Removed old redundant injectMessageTemplate and related functions.
   1. (minor) FS: Fixed AH-search clickable items.
