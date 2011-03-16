@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1267 (on Google Code)
+  1. (minor) FS: Fixed find player gold/pvp rating/pvp protection data fetch for this screen.
+  1. (minor) FS: Fixed Max stam time and Next level mouseover html tags and matched HCS color scheme.
+  1. (minor) FS: Fixed bulk extract.
+
 ## Revision 1266 (on Google Code)
   1. (minor) FS: Fixed error in recipe manager where mouseover for components/items was not working right.
   1. (minor) FS: Fixed hiding the guild log notification when using the new guild log.
