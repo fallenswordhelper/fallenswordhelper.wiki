@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1269 (on Google Code)
+  1. (minor) FS: Fixed quick kill parsing for drops
+
 ## Revision 1268 (on Google Code)
   1. (minor) FS: More minor mouseover fixes.
   1. (minor) FS: Fixed list item and bulk sell mouseovers.
