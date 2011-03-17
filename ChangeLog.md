@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1273 (on Google Code) (jesiegel)
+  1. (minor) FS: Adjusted groups slightly
+
+
 ## Revision 1272 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed (guild) inventory manager.
   1. (minor) FS: Fixed fetch group stats.
