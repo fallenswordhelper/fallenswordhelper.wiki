@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 1277 (on Google Code) (yuuzhan)
+## Revision 1278 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed item stat subtotal (thanks JT!)
 
 ## Revision 1277 (on Google Code) (Tangtop)
