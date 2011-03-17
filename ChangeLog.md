@@ -1,10 +1,10 @@
 # A version by version list of changes made to the script
 
-## Revision 1270 (on Google Code) (Tangtop)
+## Revision 1272 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed (guild) inventory manager.
   1. (minor) FS: Fixed fetch group stats.
 
-## Revision 1269 (on Google Code) (yuuzhan)
+## Revision 1270 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed quick kill parsing for drops
 
 ## Revision 1268 (on Google Code) (Tangtop)
