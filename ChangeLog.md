@@ -1,57 +1,61 @@
 # A version by version list of changes made to the script
 
-## Revision 1269 (on Google Code)
+## Revision 1270 (on Google Code) (Tangtop)
+  1. (minor) FS: Fixed (guild) inventory manager.
+  1. (minor) FS: Fixed fetch group stats.
+
+## Revision 1269 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed quick kill parsing for drops
 
-## Revision 1268 (on Google Code)
+## Revision 1268 (on Google Code) (Tangtop)
   1. (minor) FS: More minor mouseover fixes.
   1. (minor) FS: Fixed list item and bulk sell mouseovers.
   1. (minor) FS: Fixed ST item checker.
 
-## Revision 1267 (on Google Code)
+## Revision 1267 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed find player gold/pvp rating/pvp protection data fetch for this screen.
   1. (minor) FS: Fixed Max stam time and Next level mouseover html tags and matched HCS color scheme.
   1. (minor) FS: Fixed bulk extract.
 
-## Revision 1266 (on Google Code)
+## Revision 1266 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed error in recipe manager where mouseover for components/items was not working right.
   1. (minor) FS: Fixed hiding the guild log notification when using the new guild log.
 
-## Revision 1265 (on Google Code)
+## Revision 1265 (on Google Code) (dkwizard)
   1. (minor) FS: Removed old redundant injectMessageTemplate and related functions.
   1. (minor) FS: Fixed AH-search clickable items.
   1. (minor) FS: Fixed tooltip in recipe manager, relic list, wanted list,
   1. (minor) FS: Fixed creature preview in world screen (partially, need to mouseover twice).
 
-## Revision 1262 (on Google Code)
+## Revision 1262 (on Google Code) (Tangtop)
   1. (minor) FS: Mouseover fix - fixed a bunch of mouseovers.
   1. (minor) FS: Mouseover fix - fixed recipe manager (mostly).
 
-## Revision 1261 (on Google Code)
+## Revision 1261 (on Google Code) (Tangtop)
   1. (minor) FS: Mouseover fix - fix bulk sell (again).
   1. (minor) FS: Mouseover fix - fix to profile quick wear and quick drink (I hope).
 
-## Revision 1260 (on Google Code)
+## Revision 1260 (on Google Code) (jesiegel and dkwizard)
   1. (minor) FS: Mouseover fix - fixed error in dropitem screen.
   1. (minor) FS: Mouseover fix - fixed error when refresh inventory pages (still need fix in getting items type).
 
-## Revision 1258 (on Google Code)
+## Revision 1258 (on Google Code) (jesiegel)
   1. (minor) FS: Mouseover fix - fixed error with join all groups.
 
-## Revision 1257 (on Google Code)
+## Revision 1257 (on Google Code) (jesiegel)
   1. (minor) FS: Mouseover fix - fixed join all groups.
 
-## Revision 1256 (on Google Code)
+## Revision 1256 (on Google Code) (Tangtop)
   1. (minor) FS: Mouseover fix - fixed quick buff seeing buffs on target.
   1. (minor) FS: Mouseover fix - fixed ranking on guild>rank page.
 
-## Revision 1255 (on Google Code)
+## Revision 1255 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed a bug with the mouseover on the AH screen. Please post mouseover issues in the forum.
 
-## Revision 1254 (on Google Code)
+## Revision 1254 (on Google Code) (Tangtop)
   1. (minor) FS: More mouseover fixes. All the easy fixes are done. Please post in forums for stuff that does not work.
 
-## Revision 1253 (on Google Code)
+## Revision 1253 (on Google Code) (Tangtop)
   1. (minor) FS: Fix for new mouseovers in progress. This is a short term fix to get people up and running. Will continue when I have more time.
 
 ## Revision 1252 (on Google Code)
