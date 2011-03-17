@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1277 (on Google Code) (Tangtop)
+  1. (minor) FS: Fixed (guild) inventory manager again after minor HCS change.
+
 ## Revision 1275 (on Google Code) (yuuzhan)
   1. (minor) FS: fixed Chime on world
 
@@ -8,7 +11,6 @@
 
 ## Revision 1273 (on Google Code) (jesiegel)
   1. (minor) FS: Adjusted groups slightly
-
 
 ## Revision 1272 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed (guild) inventory manager.
