@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1274 (on Google Code) (jesiegel)
+  1. (minor) FS: Missed one spot, corrected it.
+
 ## Revision 1273 (on Google Code) (jesiegel)
   1. (minor) FS: Adjusted groups slightly
 
