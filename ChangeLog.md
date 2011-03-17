@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1268 (on Google Code)
+  1. (minor) FS: More minor mouseover fixes.
+  1. (minor) FS: Fixed list item and bulk sell mouseovers.
+  1. (minor) FS: Fixed ST item checker.
+
 ## Revision 1267 (on Google Code)
   1. (minor) FS: Fixed find player gold/pvp rating/pvp protection data fetch for this screen.
   1. (minor) FS: Fixed Max stam time and Next level mouseover html tags and matched HCS color scheme.
