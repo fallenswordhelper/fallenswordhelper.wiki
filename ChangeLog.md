@@ -1,5 +1,13 @@
 # A version by version list of changes made to the script
 
+## Revision 1288 (on Google Code) (yuuzhan)
+  1. (minor) FS: Updated summary of PvP attacks in logs(issue 1123 (on Google Code))
+  1. (minor) FS: Added date stamp to buff log (issue 813 (on Google Code))
+  1. (minor) FS: Added a Tick all option in the Block Buffs section (issue 1099 (on Google Code))
+  1. (minor) FS: Updated how helper checks for plants on quick pick, faster now
+  1. (minor) FS: added ability to not quick select items in STs
+  1. (minor) FS: limited the ST window to selecting 100 items (HCS limitation)
+
 ## Revision 1285 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed Active bounties.
   1. (minor) FS: Minor Tooltip stat subtotal optimization
