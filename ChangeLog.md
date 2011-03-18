@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1285 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed Active bounties.
+  1. (minor) FS: Minor Tooltip stat subtotal optimization
+
 ## Revision 1283 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed fetch relic stats.
   1. (minor) FS: Fixed view recipe widgets.
