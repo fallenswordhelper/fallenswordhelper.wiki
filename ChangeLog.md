@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1282 (on Google Code) (Tangtop)
+  1. (minor) FS: Added data for new skills so they show up on tool tips, stamina calculators, etc.
+
 ## Revision 1278 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed item stat subtotal (thanks JT!)
 
