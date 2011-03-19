@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1292 (on Google Code) (Tangtop)
+  1. (minor) FS: Fixed mouseover issue with check items and also fixed issue when using this function when over level 1000.
+
 ## Revision 1288 (on Google Code) (yuuzhan)
   1. (minor) FS: Updated summary of PvP attacks in logs(issue 1123 (on Google Code))
   1. (minor) FS: Added date stamp to buff log (issue 813 (on Google Code))
