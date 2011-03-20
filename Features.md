@@ -10,9 +10,8 @@ You will see **New updates** here shortly showing _all_ the features of the FSH
   * Headings, paragraphs, and lists
   * Automatic links to other wiki pages
 
-#summary User Guide for the Fallen Sword Helper
-
 I will go over page by page what feature the FSH adds to the game.
+
 # Section 1.	Purpose
 Fallen Sword Helper is a Greasemonkey script meant to enhance the experience of playing Fallen Sword, by removing repetitive tasks, presenting more information at a glance, enhancing the social aspect of the game and creating shortcuts to common tasks.   HuntedCow Studios bears no liability and no participation in the use or coding of the FSH.  The coders of the FSH bear no liability on any adverse affects it may have on your computer.  Please use at your own risk.
 
