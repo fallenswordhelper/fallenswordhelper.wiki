@@ -7,14 +7,14 @@ I will go over page by page what feature the FSH adds to the game.
 # Section 1.	Purpose
 Fallen Sword Helper is a Greasemonkey script meant to enhance the experience of playing Fallen Sword, by removing repetitive tasks, presenting more information at a glance, enhancing the social aspect of the game and creating shortcuts to common tasks.   HuntedCow Studios bears no liability and no participation in the use or coding of the FSH.  The coders of the FSH bear no liability on any adverse affects it may have on your computer.  Please use at your own risk.
 
-> # Section 2.	Installation
+# Section 2.	Installation
 
 For help in installing, look at Userscripts.org guide. In short: Firefox (preferably version 3+) and Greasemonkey are required.
 If you have what you need, you should be able to install the script by clicking here: Install Script
 # Section 3.	FSH Edited areas of the Game
-## I.	Home
+> ## I.	Home
 Changes here can be seen on the sides of your screen, this is where most of the general adjustments can be seen. No special adjustments made to the center area in this section
-## II.	Character
+> ## II.	Character
 ### (1)   Profile
 FSH adjustments have been made to the following areas of the profile page:
 #### (i)        Bio allows tags for quick buff use {cmd} to insert the button and ‘~BUFFNAME~’ to add buff followed by the fsp cost. (i.e. `~Wither~’ .25 FSP)
@@ -44,7 +44,7 @@ FSH adjustments have been made to the following areas of the profile page:
 #### (i)	Widened the notepad area on the page
 ### (12)	Preferences
 #### (i)	Area to setup all the FSH settings, see Section 4 for details.
-## III.	World
+> ## III.	World
 (1)	Map Area
 #### (i)	Links next to map name give you quick/easy access to: Search Map in FSG, Search Map in Wiki, Turn On/Off Hunting Mode, Turn on/off notification of new PM’s, Turn On/Off FastWalk
 #### (ii)	Pressing N will bring up the mini map which will let you drag your character to create a path to walk on. Pressing Shift+N will auto walk that path if its clear to walk (no walls in the way).  You can also see stairs to other boards and quest locations on the minimap.
@@ -60,7 +60,7 @@ FSH adjustments have been made to the following areas of the profile page:
 #### (v)	Show you Combat Evaluation
 #### (vi)	Quick Kill area to type number of monster to quick kill it without leaving world map
 #### (vii)	Tracking Quests will be displayed here with status.
-## IV.	Actions
+> ## IV.	Actions
 ### (1)	Find Player
 #### (i)	Added links to Get Pvp Targets
 #### (ii)	Added links to Get GvG Targets
@@ -112,7 +112,7 @@ FSH adjustments have been made to the following areas of the profile page:
 #### (i)	Checks to see if ST’s have been created
 #### (ii)	Added a Select area to quickly select groups of items
 #### (iii)	Added a Folder area to quickly show specific folder items
-## V.	Guild
+> ## V.	Guild
 ### (1)	Manage
 #### (i)	Members area – Adjusted to show player activity status
 ##### a.	Green = Active
@@ -203,7 +203,7 @@ Detailed Information of each preference option:
 ### (17)	Show FSG Icon - This will show the Fallen Sword Guide icon on the world page that links to the map for the page.
 ### (18)	Enable Fast Walk - This functionality will allow the user to send multiple move commands, each subsequent one assuming that the previous one succeeded.  It does not check for blocked squares, nor does it check to see that the move commands arrived at the server in the right order.  Depending on the lag you experience, the user may have to pause slightly between each move to make sure they reach the server in the right order.
 #### (i)	Show fast walk icon on world - Shows the FastWalk toggle icon on the world map.
-## IV.	Log Screen Preferences
+> ## IV.	Log Screen Preferences
 ### (1)	Cleanup Guild Log - Any log messages not related to the current player will be dimmed.
 ### (2)	Use New Guild Log - This will replace the HCS guild log with the helper version of the log, allowing you to view things by topics.
 ### (3)	New Guild Log History - This is the number of pages that the new guild log screen will go back in history.
@@ -214,14 +214,14 @@ Detailed Information of each preference option:
 ### (8)	Enable Chat Parsing - If enabled, your character log will be parsed for chat messages and show the chat message on the screen if you reply to that message.
 ### (9)	Add attack link to log - If enabled this will add an Attack link to each message in your log.
 ### (10)	Enhance Chat Text Entry - If enabled this will enhance the entry field for entering chat text on the guild chat page.
-## V.	Equipment Screen Preferences
+> ## V.	Equipment Screen Preferences
 ### (1)	Disable Item Coloring - Will disable the code that colors the item text based on the rarity of the item.
 ### (2)	Show Quick Send Item - This will show a link beside each item which gives the option to quick send the item to this person.
-## I.	Quest Preferences
+> ## VI.	Quest Preferences
 ### (1)	Hide Specific Quests - If enabled, this will hide quests whos names matches the list. This works on the Quest Manager an Quest Book pages.  Please enter names of quests exactly as they are spelled, separated by commas.
 ### (2)	Show Incomplete/Not Started Quests - If enabled the helper will check to see if you have quests that are not started or that are started , but not complete, and not being tracked.  The helper will only check this when you change worlds. Or if when it last checked, there were quests it detected for the current world.
 ### (3)	Store Last Quest Page - This will store the page and sort order of each of the three quest selection pages for next time you visit.  If you need to reset the links, turn this option off, click on the link you want to reset, and then turn back on.
-## VII.	Profile Preferences
+> ## VII.	Profile Preferences
 ### (1)	Show BP Slots in Profile - This will display a backpack counter on your profile page if enabled.
 ### (2)	Render Self Bio - This determines if your own bio will render the FSH Special bio tags.
 ### (3)	Render other players’ Bios - This will determine if other players bios will be rendered using the FSH Special bio tags.
@@ -229,19 +229,19 @@ Detailed Information of each preference option:
 ### (5)	Buy Buffs Greeting - This is the default text to open a message with when asking to buy buffs. You can use {playername} to insert the target players name.  You can also use {buffs} to insert the list of buffs and you can use {cost} to insert the total cost of the buffs.
 ### (6)	Show Stat Bonus Total - This will show a total of the item stats when you mouseover an item on the profile screen.
 ### (7)	Enable Quick Drink - This enables the quick drink functionality on the profile page.
-## VIII.	Arena Preferences
+> ## VIII.	Arena Preferences
 ### (1)	Auto Sort Arena List - This will automatically sort the arena list based on your last preference for sorting.
 ### (2)	Hide Arena Prizes - List the item id’s of arena prizes that should not display on the arena screen separated by commas.  To find the item ID you will have to view the source of the page or mouseover the item on the arena page.
-## IX.	Bounty Hunting Preferences
+> ## IX.	Bounty Hunting Preferences
 ### (1)	Show Active Bounties - This will show your active bounties on the right hand side of all pages.
 ### (2)	Show Wanted Bounties - This will show when someone you want is on the bounty board list.  The list is displayed on the right hand side of all pages.
 ### (3)	Wanted Names - The names of the people to display in the Show Wanted Bounties area.  Enter their full player names, separated by commas.
 ### (4)	Show Attack Helper - This will show extra information on the attack player screen about stats and buffs on you and your target to verify you can kill them before clicking attack.
 ### (5)	Show PvP Summary in Log - This will show a summary of the PvP results in the log.
-## X.	Auction House Preferences
+> ## X.	Auction House Preferences
 ### (1)	Enable Bulk Sell - This enables the functionality to bulk sell items of the same type. Once you select an item with this option enabled you will have an option to sell multiple versions of it providing you have the spaces for the auctions.
 ### (2)	Auto Fill Min Bid Price - This enables the functionality to automatically fill in the minimum bid price so you just have to click bid and your bid will be placed.
-## XI.	Other Preferences
+> ## XI.	Other Preferences
 ### (1)	Hide Specific Recipes - This will hide recipes whos name matches the list.  This works in the Recipe Manager.  Please enter the Full Recipe name, separated by commas.
 ### (2)	Hide Relic Offline - Hides the relic offline defenders checker.
 ### (3)	Enter Sends Message - Will send a message from the Send Message screen if you press enter.  You can still insert a new line by holding shift when you press enter.
@@ -252,9 +252,9 @@ Detailed Information of each preference option:
 ### (8)	Show Gold on Find Player - Shows gold on hand on the find player screen
 ### (9)	Titan Log Length - this is the number of titan logs that are stored on the scout tower page (including currently active titans)
 ### (10)	Add UFSG Widgets - Shows extra links on the guide.fallensword.com page.  First step is a link to pull back max critter data.
-## XII.	SAVE
+> ## XII.	SAVE
 Save every time you make an adjustment to the configuration page or they will be lost!
-## XIII.	Special Thanks
+> ## XIII.	Special Thanks
 ### (1)	Special Thanks
 #### (i)	Coccinella - for Creating the FSH on 9/23/08
 #### (ii)	JeSiegel - for helping Coccinella in creating the FSH and his code contributions, and for creating this guide.
