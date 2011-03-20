@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1293 (on Google Code) (Tangtop)
+  1. (minor) FS: Fixed the count of defenders at the relic (prevented double counting defender stats).
+  1. (minor) FS: Fixed the fsh additions to the guild>manage screen (pvp/gvg target coloring and online ball widgets).
+
 ## Revision 1292 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed mouseover issue with check items and also fixed issue when using this function when over level 1000.
 
