@@ -1,6 +1,11 @@
 # A version by version list of changes made to the script
 
 ## Revision 1293 (on Google Code) (Tangtop)
+  1. (minor) FS: Fixed level sorting in the arena.
+  1. (minor) FS: Fixed quick buff buff detect logic where it would detect Deflect instead of Anti Deflect.
+  1. (minor) FS: Fixed skill data nicknames based on suggestions from forum post.
+
+## Revision 1293 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed the count of defenders at the relic (prevented double counting defender stats).
   1. (minor) FS: Fixed the fsh additions to the guild>manage screen (pvp/gvg target coloring and online ball widgets).
 
