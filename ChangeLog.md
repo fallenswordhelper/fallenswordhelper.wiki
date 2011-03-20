@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 1293 (on Google Code) (Tangtop)
+## Revision 1300 (on Google Code) (Tangtop)
   1. (minor) FS: Fixed level sorting in the arena.
   1. (minor) FS: Fixed quick buff buff detect logic where it would detect Deflect instead of Anti Deflect.
   1. (minor) FS: Fixed skill data nicknames based on suggestions from forum post.
