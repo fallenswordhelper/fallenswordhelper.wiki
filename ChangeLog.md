@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1328 (on Google Code) (dkw)
+  1. (minor) FS: Fixed to make FSH compatible with recently released Firefox 4.0.
+
 ## Revision 1325 (on Google Code) (Tangtop)
   1. (minor) FS: Fix to quick buff screen from previous patch changes.
 
