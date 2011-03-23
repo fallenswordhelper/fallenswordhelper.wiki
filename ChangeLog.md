@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1322 (on Google Code) (Tangtop)
+  1. (minor) FS: Code maintenance - start of removing usage of findNode.
+
 ## Revision 1320 (on Google Code) (Coccinella)
   1. (minor) FS: Changed autoupdate to only use the main javascript file revision instead of the whole repository.
 
