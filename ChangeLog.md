@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1329 (on Google Code) (dkw)
+  1. (minor) SS2: Fixed to make SS2Helper compatible with Firefox 4.0. Some errors in display are expected, please PM dkw in SS2 about these errors.
+
 ## Revision 1328 (on Google Code) (dkw)
   1. (minor) FS: Fixed to make FSH compatible with recently released Firefox 4.0.
 
