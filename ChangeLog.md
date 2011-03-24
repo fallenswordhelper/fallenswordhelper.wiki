@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1338 (on Google Code) (jes)
+  1. (minor) FS: Prepping for catching of new map
+
 ## Revision 1330 (on Google Code) (jes)
   1. (minor) FS: Code maintenance
 
