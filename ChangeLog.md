@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1347 (on Google Code) (TT)
+  1. (minor) FS:  Fixed dialog not closing after auto update.
+
 ## Revision 1346 (on Google Code) (JES)
   1. (minor) FS:  Fixed minor issue with last update
 
