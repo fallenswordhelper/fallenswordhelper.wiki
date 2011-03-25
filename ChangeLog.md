@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1349 (on Google Code) (TT)
+  1. (minor) FS:  Updated auto update to use jquery dialog functions (i.e. make it work better).
+
 ## Revision 1347 (on Google Code) (TT)
   1. (minor) FS:  Fixed dialog not closing after auto update.
 
