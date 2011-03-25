@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1344 (on Google Code) (TT)
+  1. (minor) FS: Fixed quick kill not working correct with latest HCS sneaky code change.
+  1. (minor) FS: Fixed error with GM\_setValue.
+
 ## Revision 1343 (on Google Code) (dkw)
   1. (MAJOR) FS: Combined FSH into one single js file.
   1. (MAJOR) FS: FSH can be installed on Chrome using the same js file. Note that many features are not functioning in Chrome for now.
