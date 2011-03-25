@@ -4,15 +4,15 @@ In order to use Fallen Sword Helper, you will need Firefox 3.5 and Greasemonkey.
 
 # Quick installation guide
 
-For help in installing, look at [Userscripts.org guide](http://userscripts.org/about/installing). In short: [Firefox](http://getfirefox.com/) (preferably version 3.5+) and [Greasemonkey](https://addons.mozilla.org/firefox/addon/748) are required.
+For help in installing, look at [Userscripts.org guide](http://userscripts.org/about/installing). In short: [Firefox](http://getfirefox.com/) (preferably version 4+) and [Greasemonkey](https://addons.mozilla.org/firefox/addon/748) are required. Or just Chrome [Chrome](http://www.google.com/chrome)
 
 For more information, see [UserScripts.org Guide](http://userscripts.org/about/installing)
 
 # Longer installation guide
-  1. Install [Firefox 3.5](http://www.getfirefox.com/)
-  1. After installing Firefox, go to the [Greasemonkey installation page](https://addons.mozilla.org/en-US/firefox/addon/748)
-  1. Click on the "Add to Firefox" button
-  1. Restart your browser
+  1. Install [Firefox 4+](http://www.getfirefox.com/) or [Chrome](http://www.google.com/chrome)
+  1. After installing Firefox, go to the [Greasemonkey installation page](https://addons.mozilla.org/en-US/firefox/addon/748) (Firefox only)
+  1. Click on the "Add to Firefox" button (Firefox only)
+  1. Restart your browser (Firefox only)
   1. Come back [here](http://code.google.com/p/fallenswordhelper/) and click on [FS Install Script](http://fallenswordhelper.googlecode.com/svn/trunk/fallenswordhelper.user.js) for Fallen Sword, or [SS2 Install Script](http://fallenswordhelper.googlecode.com/svn/trunk/sigmastormhelper.user.js) for Sigma Storm 2.
   1. Press "Install" (you might have to wait 3 seconds before you can)
   1. You're done. Return to [Fallen Sword](http://www.fallensword.com) or [SigmaStorm2](http://www.sigmastorm2.com)
