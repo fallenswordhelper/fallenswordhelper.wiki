@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1345 (on Google Code) (JES)
+  1. (minor) FS: Fixed issues with new Map code breaking parts of the FSH.  Still not 100% functional with new interface. Getting Close.
+
 ## Revision 1344 (on Google Code) (TT)
   1. (minor) FS: Fixed quick kill not working correct with latest HCS sneaky code change.
   1. (minor) FS: Fixed error with GM\_setValue.
