@@ -1,6 +1,9 @@
 # A version by version list of changes made to the script
 
-## Revision 1350 (on Google Code) (TT)
+## Revision 1353 (on Google Code) (TT)
+  1. (minor) FS: Fixed issue where recipies in inventory could break quick wear/drink and quick extract. issue 1143 (on Google Code)
+
+## Revision 1352 (on Google Code) (TT)
   1. (minor) FS: More code cleanup for timeout on GM\_functions.
   1. (minor) FS: Fix for bug on edit bio screen due to change in HCS's change to onkeypress functionality.
 
