@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1350 (on Google Code) (dkw)
+  1. (minor) FS: Fixed GM\_functions error when called from jquery.
+  1. (minor) FS: Fixed order of including gmApi and System.
+
 ## Revision 1349 (on Google Code) (TT)
   1. (minor) FS:  Updated auto update to use jquery dialog functions (i.e. make it work better).
 
