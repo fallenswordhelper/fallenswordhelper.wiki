@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1354 (on Google Code) (TT)
+  1. (minor) FS: A tweak to the auto update dialog. Hopefully it should close properly after this patch.
+
 ## Revision 1353 (on Google Code) (TT)
   1. (minor) FS: Fixed issue where recipies in inventory could break quick wear/drink and quick extract. issue 1143 (on Google Code)
 
