@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1361 (on Google Code) (TT)
+  1. (minor) FS: Fix to world screen if you have reinforce enabled (imp counter and buff checker didn't show up).
+  1. (minor) FS: Code clean up for previous fix for consistency.
+
 ## Revision 1359 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed to work with new Tip version
 
