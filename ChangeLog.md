@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1355 (on Google Code) (TT)
+  1. (minor) FS: Fix to view guild page so that all pvp and gvg targets are colored correctly.
+  1. (minor) FS: Fixed error on preferences page so you could not see the GVG highlight checkbox setting correctly.
+
 ## Revision 1354 (on Google Code) (TT)
   1. (minor) FS: A tweak to the auto update dialog. Hopefully it should close properly after this patch.
 
