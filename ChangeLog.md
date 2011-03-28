@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1356 (on Google Code) (yuuzhan)
+  1. minor) FS: Quick fix to make most of FSH work with latest update.  More updates coming for fix
+
 ## Revision 1355 (on Google Code) (TT)
   1. (minor) FS: Fix to view guild page so that all pvp and gvg targets are colored correctly.
   1. (minor) FS: Fixed error on preferences page so you could not see the GVG highlight checkbox setting correctly.
