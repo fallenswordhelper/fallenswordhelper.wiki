@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1363 (on Google Code) (TT)
+  1. (minor) FS: Chrome fix for coloring of crafting on AH page.
+
 ## Revision 1362 (on Google Code) (TT)
   1. (minor) FS: Fix to relic calculator to correct % decrease in stats per relic held by guild.
 
