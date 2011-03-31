@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1364 (on Google Code) (TT)
+  1. (minor) FS: Chrome fix for existing secure trade checker on AH and trade screens.
+  1. (minor) FS: FF fix for existing secure trade checker on AH create auction screen.
+  1. (minor) FS: Fix for ensp bug on trade and ST pages.
+
 ## Revision 1363 (on Google Code) (TT)
   1. (minor) FS: Chrome fix for coloring of crafting on AH page.
 
