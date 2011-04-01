@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1365 (on Google Code) (TT)
+  1. (minor) FS: Fixed minor error on world transition screens.
+  1. (minor) FS: Fixed item name coloring on profile>manage screen.
+
 ## Revision 1364 (on Google Code) (TT)
   1. (minor) FS: Chrome fix for existing secure trade checker on AH and trade screens.
   1. (minor) FS: FF fix for existing secure trade checker on AH create auction screen.
