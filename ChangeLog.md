@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1370 (on Google Code) (TT)
+  1. (minor) FS: Updated the guild inventory manager to use jquery so it is now faster. Also, it works for chrome.
+
 ## Revision 1369 (on Google Code) (TT)
   1. (minor) FS: Updated the personal inventory manager to use jquery so it is now faster. Also, it works for chrome.
 
