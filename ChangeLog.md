@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1369 (on Google Code) (TT)
+  1. (minor) FS: Updated the personal inventory manager to use jquery so it is now faster. Also, it works for chrome.
+
 ## Revision 1368 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed the reply button in log screen.
   1. (minor) FS: Upgraded most of the layout functions to jquery.  Should see a slight speed increase.
