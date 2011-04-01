@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1368 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed the reply button in log screen.
+  1. (minor) FS: Upgraded most of the layout functions to jquery.  Should see a slight speed increase.
+
 ## Revision 1366 (on Google Code) (dkw)
   1. (minor) FS: Fixed errors in quick buff screen (Added another version of jquery on pages if jquery is not loaded).
 
