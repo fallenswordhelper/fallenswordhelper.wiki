@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1366 (on Google Code) (dkw)
+  1. (minor) FS: Fixed errors in quick buff screen (Added another version of jquery on pages if jquery is not loaded).
+
 ## Revision 1365 (on Google Code) (TT)
   1. (minor) FS: Fixed minor error on world transition screens.
   1. (minor) FS: Fixed item name coloring on profile>manage screen.
