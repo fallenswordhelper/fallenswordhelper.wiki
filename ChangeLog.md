@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1371 (on Google Code) (TT)
+  1. (minor) FS: Fix to recent inventory updates to populate the durability data correctly.
+
 ## Revision 1370 (on Google Code) (TT)
   1. (minor) FS: Updated the guild inventory manager to use jquery so it is now faster. Also, it works for chrome.
 
