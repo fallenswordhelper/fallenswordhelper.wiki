@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1377 (on Google Code) (TT)
+  1. (minor) FS: Another attempt at fixing guild inventory issue.
+  1. (minor) FS: Fixed bulk sell when selling from all bags (FF only atm).
+
 ## Revision 1375 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed menu ordering bug.
 
