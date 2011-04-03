@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1375 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed menu ordering bug.
+
 ## Revision 1375 (on Google Code) (TT)
   1. (minor) FS: Fix for both inventory managers where craft and forge might not be correct.
   1. (minor) FS: Fixed relic empower to level functionality.
