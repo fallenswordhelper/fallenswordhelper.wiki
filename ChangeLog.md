@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1373 (on Google Code) (TT)
+  1. (minor) FS: New guild log should work in Chrome now.
+  1. (minor) FS: Fixed bug in helper if FS box is moved to the LHS.
+
 ## Revision 1372 (on Google Code) (TT)
   1. (minor) FS: Fixed bug with both inventory managers where correct data was not being fetched in some cases.
 
