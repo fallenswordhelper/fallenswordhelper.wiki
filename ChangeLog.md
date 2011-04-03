@@ -1,7 +1,8 @@
 # A version by version list of changes made to the script
 
-## Revision 1374 (on Google Code) (TT)
+## Revision 1375 (on Google Code) (TT)
   1. (minor) FS: Fix for both inventory managers where craft and forge might not be correct.
+  1. (minor) FS: Fixed relic empower to level functionality.
 
 ## Revision 1373 (on Google Code) (TT)
   1. (minor) FS: New guild log should work in Chrome now.
