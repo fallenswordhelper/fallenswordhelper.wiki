@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1379 (on Google Code) (TT)
+  1. (minor) FS: Updated bulk sell so it now works with Chrome browser.
+
 ## Revision 1378 (on Google Code) (TT)
   1. (minor) FS: Another attempt at fixing guild inventory issue.
   1. (minor) FS: Fixed bulk sell when selling from all bags (FF only atm).
