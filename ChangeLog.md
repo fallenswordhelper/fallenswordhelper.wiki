@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1380 (on Google Code) (yuuzhan)
+  1. (minor) FS: Updated some layout functions to jQuery.
+
 ## Revision 1379 (on Google Code) (TT)
   1. (minor) FS: Updated bulk sell so it now works with Chrome browser.
 
