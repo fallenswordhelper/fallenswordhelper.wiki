@@ -1,6 +1,9 @@
 # A version by version list of changes made to the script
 
-## Revision 1381 (on Google Code) (yuuzhan)
+## Revision 1382 (on Google Code) (yuuzhan)
+  1. (minor) FS: Excluded alpha.fallensword.com from FSH to prevent false bug reports.
+
+## Revision 1380 (on Google Code) (yuuzhan)
   1. (minor) FS: Updated some layout functions to jQuery.
   1. (minor) FS: Gave FSH its own setting tab in preference screen.
 
