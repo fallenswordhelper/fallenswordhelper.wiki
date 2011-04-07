@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1386 (on Google Code) (TT)
+  1. (minor) FS: Added another potential fix for issue with New Guild Log that prevented the log from finishing loading. Logging added too if there is still an issue.
+  1. (minor) FS: Fixed moving the allies and guild info side bars so they moved like they previously did (up not to the LHS).
+
 ## Revision 1385 (on Google Code) (dkw)
   1. (minor) SS2: Added some fixes for GM\_functions.
   1. (minor) SS2: Removed SS2H faction chat (please use the in-game feature).
