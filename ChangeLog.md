@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1384 (on Google Code) (TT)
+  1. (minor) FS: Fixed issue with New Guild Log that prevented the log from finishing loading.
+
 ## Revision 1383 (on Google Code) (JS)
   1. (minor) FS: Fixed location of AH Quick Search, into the Trade Section from the PVP section of the menu bar.
 
