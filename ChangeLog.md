@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1391 (on Google Code) (dkw)
+  1. (minor) FS: Fixed guil log triple display bug.
+
 ## Revision 1389 (on Google Code) (dkw)
   1. (minor) SS2: Do you have too many skill power while you hunt? Want to cast your class skills on some random online players for fun? Use the newly added "Get random online players" in the buff dialog.
   1. (minor) SS2: Added toggle all class buffs, core buffs in buff dialog.
