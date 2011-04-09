@@ -1,7 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1392 (on Google Code) (TT)
+  1. (minor) FS: Updated find player logic to work for Chrome. Should be faster for FF too.
+
 ## Revision 1391 (on Google Code) (dkw)
-  1. (minor) FS: Fixed guil log triple display bug.
+  1. (minor) FS: Fixed guild log triple display bug.
 
 ## Revision 1389 (on Google Code) (dkw)
   1. (minor) SS2: Do you have too many skill power while you hunt? Want to cast your class skills on some random online players for fun? Use the newly added "Get random online players" in the buff dialog.
