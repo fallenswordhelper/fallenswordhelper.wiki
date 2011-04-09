@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1393 (on Google Code) (dkw)
+  1. (minor) SS2: Fixed buff button in datasheet.
+  1. (minor) SS2: Fixed a bug where ally/enemy list not displayed.
+
 ## Revision 1392 (on Google Code) (TT)
   1. (minor) FS: Updated find player logic to work for Chrome. Should be faster for FF too.
 
