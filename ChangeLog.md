@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1394 (on Google Code) (TT)
+  1. (minor) FS: Fixed mouse over of items in the shops for quick buy.
+
 ## Revision 1393 (on Google Code) (dkw)
   1. (minor) SS2: Fixed buff button in datasheet.
   1. (minor) SS2: Fixed a bug where ally/enemy list not displayed.
