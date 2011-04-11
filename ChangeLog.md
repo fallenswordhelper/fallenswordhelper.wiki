@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1395 (on Google Code) (TT)
+  1. (minor) FS: Find Buff and Find Other now work for Chrome. This functionality should be faster now also for FF.
+
 ## Revision 1394 (on Google Code) (TT)
   1. (minor) FS: Fixed mouse over of items in the shops for quick buy.
 
