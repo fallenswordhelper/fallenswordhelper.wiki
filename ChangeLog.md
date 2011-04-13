@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1396 (on Google Code) (TT)
+  1. (minor) FS: Quick buff extras now work for Chrome.
+  1. (minor) FS: Kill Streak indicator on world screen fixed for Chrome.
+
 ## Revision 1395 (on Google Code) (TT)
   1. (minor) FS: Find Buff and Find Other now work for Chrome. This functionality should be faster now also for FF.
 
