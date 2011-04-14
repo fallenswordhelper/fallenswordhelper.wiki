@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1397 (on Google Code) (TT)
+  1. (minor) FS: Updated relic calculator to use jquery. It should work on Chrome now and be faster.
+
 ## Revision 1396 (on Google Code) (TT)
   1. (minor) FS: Quick buff extras now work for Chrome.
   1. (minor) FS: Kill Streak indicator on world screen fixed for Chrome.
