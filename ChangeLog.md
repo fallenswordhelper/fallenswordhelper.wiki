@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1398 (on Google Code) (TT)
+  1. (minor) FS: Empower to level functionality updated to use jquery.
+  1. (minor) FS: Fix to new guild log as it sometimes missed updating the first message in the log.
+  1. (minor) FS: Fix to the quick buff screen to properly format buffs on the target player.
+
 ## Revision 1397 (on Google Code) (TT)
   1. (minor) FS: Updated relic calculator to use jquery. It should work on Chrome now and be faster.
 
