@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1401 (on Google Code) (TT)
+  1. (minor) FS: Fixed message link on report page.
+
 ## Revision 1401 (on Google Code) (dkw)
   1. (minor) FS: Ported Quest Helper from SS2. Next stages of each quest are retrieved from the Ultimate Guide and displayed at the end of the quest details.
 
