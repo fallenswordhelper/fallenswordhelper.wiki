@@ -1,5 +1,14 @@
 # A version by version list of changes made to the script
 
+## Revision 1405 (on Google Code) (dkw)
+  1. (Major) FS: Added master map creator tool for your own preference of level. TRY IT OUT from Character -> Create Maps. Algorithm ported from SS2 with some rewritten interface.
+  1. (minor) FS: Fixed bug in character level retrieval.
+
+## Revision 1403 (on Google Code) (yuuz)
+  1. (minor) FS: Fixed Select all Thistles, and added Beetlejuice and mortar and pestle.
+  1. (minor) FS: Added a "bid on all" button that will trigger all the bid no refresh buttons on AH page.  Confirmed OK with Hoof.
+  1. (minor) FS: Added a quick buff link on find player page.
+
 ## Revision 1403 (on Google Code) (TT)
   1. (minor) FS: Fixed message link on report page.
 
