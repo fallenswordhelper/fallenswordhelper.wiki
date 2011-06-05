@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1408 (on Google Code) (dkw)
+  1. (minor) FS: Fixed tooltip in Check for Best Damage screen.
+
 ## Revision 1407 (on Google Code) (TT)
   1. (minor) FS: Fixed the logic that calculates the total cost of a marketplace listing. Previously it did not take the amount you were selling into account when adding on the cost of the request fee.
 
