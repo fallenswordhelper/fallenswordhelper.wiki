@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1410 (on Google Code) (TT)
+  1. (minor) FS and SS2: Fixed code to work with FF5.
+
 ## Revision 1409 (on Google Code) (dkw)
   1. (minor) FS: Added Inventory Manager Counter filtered by AH Quick Search (issue 1109 (on Google Code)), accessed from Quick Wear Manager, 2nd tab (shortcut 'v'). A feature of auto-checking AH price will be added later.
 
