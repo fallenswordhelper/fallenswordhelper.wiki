@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1413 (on Google Code) (dkw)
+  1. (minor) SS2: Removed the shortkey to kill HK to prevent an accidental hit. Thanks Joosy.
+
 ## Revision 1412 (on Google Code) (TT)
   1. (minor) FS and SS2: Fixed issue with quick wear/take (and other guild manage screen widgets) in FF5.
   1. (minor) FS: Fixed an issue with some images not being pulled from the cachefly site (e.g. bulk sell list for newer potions). Should also be faster.
