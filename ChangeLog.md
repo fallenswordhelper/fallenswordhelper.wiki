@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1414 (on Google Code) (dkw)
+  1. (minor) SS2: Fixed personal log and squad pages broken after HCS updates.
+
 ## Revision 1413 (on Google Code) (dkw)
   1. (minor) SS2: Removed the shortkey to kill HK to prevent an accidental hit. Thanks Joosy.
 
