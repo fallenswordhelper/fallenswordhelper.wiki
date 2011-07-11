@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1415 (on Google Code) (dkw)
+  1. (minor) SS2: Fixed some bugs in personal log page.
+
 ## Revision 1414 (on Google Code) (dkw)
   1. (minor) SS2: Fixed personal log and squad pages broken after HCS updates.
 
