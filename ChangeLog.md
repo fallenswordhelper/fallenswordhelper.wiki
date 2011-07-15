@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1417 (on Google Code) (TT)
+  1. (minor) FS: Fixed quick buff logic to deal with new info in mouseover for potions that cannot be removed by spell leech or spell breaker.
+
 ## Revision 1416 (on Google Code) (dkw)
   1. (minor) SS2: Fixed Take All in Mailbox page.
 
