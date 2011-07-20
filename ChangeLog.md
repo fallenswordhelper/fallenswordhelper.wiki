@@ -60,7 +60,7 @@
   1. (minor) FS: Fixed false coloring of log for similar names
 
 ## Revision 1399 (on Google Code) (TT)
-  1. (minor) FS: Relic calc - stats for cloaked players now default to level **10 rather than a flat 5000 to be more realistic (e.g. assume 1k player has 10k att/def/arm/dam).**
+  1. (minor) FS: Relic calc - stats for cloaked players now default to level `*` 10 rather than a flat 5000 to be more realistic (e.g. assume 1k player has 10k att/def/arm/dam).
 
 ## Revision 1398 (on Google Code) (TT)
   1. (minor) FS: Empower to level functionality updated to use jquery.
