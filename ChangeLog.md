@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1421 (on Google Code) (TT)
+  1. (minor) FS: Fixed issues on profile manage backpack and guild store manage backpack after the new guild store was added by HCS. Check all should now work for example.
+  1. (minor) FS: Added link on drop items pages to link directly to the UFSG page for that item.
+
 ## Revision 1420 (on Google Code) (TT)
   1. (minor) FS: Removed quick take/wear code from guild manage screen as new guild store has this functionality now.
   1. (minor) FS: Enhanced link from world screen to the realm on UFSG so it goes directly to the map.
