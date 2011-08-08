@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1422 (on Google Code) (TT)
+  1. (MAJOR) FS: Fixed performance issue with guild list caching (identified by LawDog26). Without this update, your FSH will run slower and cause more server hits. Strongly recommended update. Also optimized the code so it is now faster.
+  1. (minor) FS: Fixed the stamina cost for Fist Fight (was 35, now 30).
+
 ## Revision 1421 (on Google Code) (TT)
   1. (minor) FS: Fixed issues on profile manage backpack and guild store manage backpack after the new guild store was added by HCS. Check all should now work for example.
   1. (minor) FS: Added link on drop items pages to link directly to the UFSG page for that item.
