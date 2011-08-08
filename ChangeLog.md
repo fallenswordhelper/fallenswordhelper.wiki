@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1423 (on Google Code) (TT)
+  1. (minor) FS: Fixed the FSH guild inventory list so it will now fetch the guild inventory list. It is faster now too.
+
 ## Revision 1422 (on Google Code) (TT)
   1. (MAJOR) FS: Fixed performance issue with guild list caching (identified by LawDog26). Without this update, your FSH will run slower and cause more server hits. Strongly recommended update. Also optimized the code so it is now faster.
   1. (minor) FS: Fixed the stamina cost for Fist Fight (was 35, now 30).
