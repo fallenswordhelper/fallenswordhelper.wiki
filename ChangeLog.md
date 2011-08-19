@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1424 (on Google Code) (TT)
+  1. (major) FS: Based on a suggestion from from LawDog26, changed the logic behind the scenes to not load images for some background tasks. Please notify Tangtop if you see a FSH function not working as expected. Some things should run faster after this fix.
+  1. (minor) FS: Fixed FSBox log link position and removed the Report Msg link from the log.
+  1. (minor) FS: Fixed wiki link for quests. issue 1193 (on Google Code)
+  1. (minor) FS: Fixed mini map after HCS titan map fix.
+
 ## Revision 1423 (on Google Code) (TT)
   1. (minor) FS: Fixed the FSH guild inventory list so it will now fetch the guild inventory list. It is faster now too.
 
