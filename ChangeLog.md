@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1426 (on Google Code) (TT)
+  1. (minor) FS: Fix mini map to show POIs (points of interest).
+
 ## Revision 1425 (on Google Code) (TT)
   1. (minor) FS: Backed out changes regarding loading images as many people were experiencing issues. Will do some more testing and add this back in later.
 
