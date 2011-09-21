@@ -1,6 +1,19 @@
 # A version by version list of changes made to the script
 
-## Revision 1428 (on Google Code) (TT)
+## Revision 1431 (on Google Code) (TT)
+  1. (minor) FS: Tweaked the sum item stats functionality to make it easier to read and easier to compare item totals (not counting set bonuses).
+
+## Revision 1430 (on Google Code) (TT)
+  1. (minor) FS: Fixed logic to position "Ask for buffs" button in bio. Note you will need to change your tag from {cmd} to [cmd](cmd.md) to make it work right. issue 1194 (on Google Code)
+  1. (minor) FS: Added logic to fix the quick buff links while in hunting mode.
+  1. (minor) FS: Added ignore link to FSBox. issue 1197 (on Google Code)
+  1. (minor) FS: Added logic to process Sanctuary buff for Armor while fetching stats for relics. issue 1203 (on Google Code)
+  1. (minor) FS: Fixed a couple of minor buffs regarding fetching group stats for relics.
+  1. (minor) FS: Fixed arena filters for matches over level 1000.
+  1. (minor) FS: Updated relic list for mouseover. Hopefully HCS can implement this though and we can remove it from the helper. issue 1186 (on Google Code)
+  1. (minor) FS: Fixed a bug with findbuffs that would cause players older than 5 mins to show up. Also tried to make tooltip easier to read.
+
+## Revision 1429 (on Google Code) (TT)
   1. (minor) FS: Looks like keyboard fix for FF broke the Chrome version so I put logic in to make Chrome work again.
 
 ## Revision 1428 (on Google Code) (TT)
