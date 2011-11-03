@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1434 (on Google Code) (TT)
+  1. (minor) FS: Fixed auto updater (crude but it works) - you need this version before it will start working again though
+
 ## Revision 1433 (on Google Code) (TT)
   1. (minor) FS: (NewUI) - Fixed features which use the notepad page (new guild log, inventory manager, etc).
   1. (minor) FS: (NewUI) - Fixed widgets not showing up on the world screen (still need to fix ufsg link - waiting for HCS input)
