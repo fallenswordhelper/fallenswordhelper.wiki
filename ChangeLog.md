@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1438 (on Google Code) (TT)
+  1. (minor) FS: Minor fix to logic on the UFSG from the changes made in r1436 (on Google Code) to make it work again
+
 ## Revision 1437 (on Google Code) (TT)
   1. (minor) FS: Minor tweak to info screen for auto updater so it shows what updates and in what version
   1. (minor) FS: Fixed ignore and log links in FS box for new interface
