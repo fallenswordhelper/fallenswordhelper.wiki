@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1440 (on Google Code) (TT)
+  1. (minor) FS: Fixed world screen widgets from changes made in r1433 (on Google Code) and fixed UFSG realmId link for new UI.
+
 ## Revision 1439 (on Google Code) (TT)
   1. (minor) FS: (New UI) Updated menu helper links for new UI.
   1. (minor) FS: (New UI) Quick and dirty fix for the quick links for new UI.
