@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1441 (on Google Code) (TT)
+  1. (minor) FS: (New UI) Fixed sound notification on log message for new UI
+  1. (minor) FS: (New UI) Fixed guild info widgets for new UI
+
 ## Revision 1440 (on Google Code) (TT)
   1. (minor) FS: Fixed world screen widgets from changes made in r1433 (on Google Code) and fixed UFSG realmId link for new UI.
 
