@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1442 (on Google Code) (TT)
+  1. (minor) FS: (New UI) Fixed creature evaluator for new UI
+  1. (minor) FS: (New UI) Fixed do not kill list coloring on world screen for new UI. However quick kill still broken (working on it).
+
 ## Revision 1441 (on Google Code) (TT)
   1. (minor) FS: (New UI) Fixed sound notification on log message for new UI
   1. (minor) FS: (New UI) Fixed guild info widgets for new UI
