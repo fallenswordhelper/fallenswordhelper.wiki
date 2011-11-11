@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1443 (on Google Code) (TT)
+  1. (minor) FS: (New UI) Fixed quick buff size from guild info and allies links on new UI
+  1. (minor) FS: (New UI) Fixed quick buff sustain and fury caster widgets on new UI
+  1. (minor) FS: Added Severe Condition and Nightmare Visage default buff levels to quick buff screen
+
 ## Revision 1442 (on Google Code) (TT)
   1. (minor) FS: (New UI) Fixed creature evaluator for new UI
   1. (minor) FS: (New UI) Fixed do not kill list coloring on world screen for new UI. However quick kill still broken (working on it).
