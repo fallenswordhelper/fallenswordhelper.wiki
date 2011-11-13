@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1448 (on Google Code) (TT)
+  1. (minor) FS: (New UI - chrome) Fixed menu item sizes for Chrome on new UI
+  1. (minor) FS: (New UI) Fixed move FS box, move guild info and move online allies boxes for new UI
+  1. (minor) FS: (New UI) Fixed widgets for online allies for new UI
+  1. (minor) FS: (Chrome) Fixed quick extract for Chrome
+
 ## Revision 1447 (on Google Code) (TT)
   1. (minor) FS: (New UI) Fixed quick buff detection of self on new UI
   1. (minor) FS: (New UI) Fixed arena widgets on new UI
