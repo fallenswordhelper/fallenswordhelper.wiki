@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1449 (on Google Code) (TT)
+  1. (minor) FS: (New UI - chrome) Fix for double move on keypress on new UI (old map).
+
 ## Revision 1448 (on Google Code) (TT)
   1. (minor) FS: (New UI - chrome) Fixed menu item sizes for Chrome on new UI
   1. (minor) FS: (New UI) Fixed move FS box, move guild info and move online allies boxes for new UI
