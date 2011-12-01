@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1451 (on Google Code) (TT)
+  1. (minor) FS: (New UI) Modified how quick links show on the screen so they do not get in the way of other text for the new UI
+  1. (minor) FS: (New UI) Fixed bounty widgets for new UI
+  1. (minor) FS: (New UI) Fixed allies/enemies list for new UI (although you should use the HCS version for allies list until they add enemies to it also)
+
 ## Revision 1450 (on Google Code) (TT)
   1. (minor) FS: Removed helper code for relic list mouseover as HCS version now works.
   1. (minor) FS: Removed helper code for guild info list to only has message icon for self as HCS version works.
