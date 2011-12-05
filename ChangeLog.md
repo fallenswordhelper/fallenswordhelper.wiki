@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1452 (on Google Code) (TT)
+  1. (minor) FS: (New UI) Changed quick links so it always shows open and can be moved around the screen. You can also change where it shows up by default on the preferences page.
+  1. (minor) FS: Added an option to disable the helper menu and quick links moving as you scroll down the page (default enabled).
+
 ## Revision 1451 (on Google Code) (TT)
   1. (minor) FS: (New UI) Modified how quick links show on the screen so they do not get in the way of other text for the new UI
   1. (minor) FS: (New UI) Fixed bounty widgets for new UI
