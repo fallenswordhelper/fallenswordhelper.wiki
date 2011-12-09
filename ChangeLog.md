@@ -1,6 +1,10 @@
 # A version by version list of changes made to the script
 
-## Revision 1452 (on Google Code) (TT)
+## Revision 1454 (on Google Code) (TT)
+  1. (minor) FS: (New Map) Implemented do-not-kill list
+  1. (minor) FS: (Old UI) Changed helper menu and quick links to look the same on both old and new UI
+
+## Revision 1453 (on Google Code) (TT)
   1. (minor) FS: (New UI) Fixed code so that you can see scout tower data on the titan log page
   1. (minor) FS: (New UI - New Map) Enabled the combat evaluator to the creature dialog on the world screen
 
