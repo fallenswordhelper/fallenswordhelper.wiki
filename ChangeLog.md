@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1455 (on Google Code) (TT)
+  1. (minor) FS: (New UI) Fixed link on guild store items page
+  1. (minor) FS: Fixed it so you do not need helper menu enabled to have quick links enabled
+
 ## Revision 1454 (on Google Code) (TT)
   1. (minor) FS: (New Map) Implemented do-not-kill list
   1. (minor) FS: (Old UI) Changed helper menu and quick links to look the same on both old and new UI
