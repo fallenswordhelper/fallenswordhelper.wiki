@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+
+## Revision 1456 (on Google Code) (yuuzhan)
+  1. (minor) FS: small fix/upgrade to get fix fetching the info box text
+
 ## Revision 1455 (on Google Code) (TT)
   1. (minor) FS: (New UI) Fixed link on guild store items page
   1. (minor) FS: Fixed it so you do not need helper menu enabled to have quick links enabled
