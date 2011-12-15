@@ -1,7 +1,7 @@
 # A version by version list of changes made to the script
 
 
-## Revision 1457 (on Google Code) (yuuzhan)
+## Revision 1458 (on Google Code) (yuuzhan)
   1. (minor) FS: Small fix to quick wear / quick drink / etc functions
   1. (minor) FS: Fixed FSH settigns page display issue (still issues in chrome)
   1. (major) FS: Updated guild inventory manager (no longer cached, live, many more options upon clicking on item)
