@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1461 (on Google Code) (yuuzhan)
+  1. (minor) FS: quick fix to fix FSH after latest HCS update
+
+## Revision 1459 (on Google Code) (yuuzhan)
+  1. (minor) FS: Small modification to guild report - now can determine who is wearing it.
 
 ## Revision 1458 (on Google Code) (yuuzhan)
   1. (minor) FS: Small fix to quick wear / quick drink / etc functions
