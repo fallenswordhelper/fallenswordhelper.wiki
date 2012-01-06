@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1462 (on Google Code) (yuuzhan)
+  1. (minor) FS: Upgraded guild inventory page to show who is wearing the item.
+  1. (minor) FS: Added a quick wear function to player inventory information screen.
+
 ## Revision 1461 (on Google Code) (yuuzhan)
   1. (minor) FS: quick fix to fix FSH after latest HCS update
 
