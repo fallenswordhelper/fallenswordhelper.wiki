@@ -1,5 +1,14 @@
 # A version by version list of changes made to the script
 
+## Revision 1463 (on Google Code) (yuuzhan)
+  1. (major) FS: Note to everyone: We no longer support the Old UI.  Please upgrade to the new UI in the prefreneces screen.  All bug reports should indicate that you are using the new UI to speed up debugging.
+  1. (minor) FS: Fixed recall from BP or GS in guild inventory screen
+  1. (minor) FS: Added "L" shortcut to log screen
+  1. (minor) FS: Added a limit to how many items to select in trade screens
+  1. (minor) FS: cleaned up code
+  1. (minor) FS: Removed following options: hide top banner, show ST/Date at top, Show BP Slots In Profile
+  1. (major) FS/SS2: Cleaned up the issue tracker. Closed over 200 old/irrelevant tickets.  If you have an issue that is still an issue, please re-submit your problem / suggestion.
+
 ## Revision 1462 (on Google Code) (yuuzhan)
   1. (minor) FS: Upgraded guild inventory page to show who is wearing the item.
   1. (minor) FS: Added a quick wear function to player inventory information screen.
