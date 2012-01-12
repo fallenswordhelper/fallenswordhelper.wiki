@@ -1,7 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1466 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed settings in chrome
+  1. (minor) FS: Cleaned up some more code
+
 ## Revision 1465 (on Google Code) (yuuzhan)
-  1. (major) FS: Fixed bulk sell when triggering from Manage Backpack (Issue 1230 (on Google Code))
+  1. (minor) FS: Fixed bulk sell when triggering from Manage Backpack (Issue 1230 (on Google Code))
   1. (minor) FS: Added chime sound on new guild chat messages (Issue 1218 (on Google Code))
 
 ## Revision 1464 (on Google Code) (yuuzhan)
