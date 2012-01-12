@@ -1,5 +1,10 @@
 # A version by version list of changes made to the script
 
+## Revision 1464 (on Google Code) (yuuzhan)
+  1. (major) FS: Solved guild sorting issue (issue 1228 (on Google Code))
+  1. (minor) FS: Fixed a bug in the quick buy function from shops
+  1. (minor) FS: Added quick buy from Bazaar in previous update
+
 ## Revision 1463 (on Google Code) (yuuzhan)
   1. (major) FS: Note to everyone: We no longer support the Old UI.  Please upgrade to the new UI in the prefreneces screen.  All bug reports should indicate that you are using the new UI to speed up debugging.
   1. (minor) FS: Fixed recall from BP or GS in guild inventory screen
