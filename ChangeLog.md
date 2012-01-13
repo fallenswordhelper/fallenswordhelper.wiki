@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1467 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed issue with some of the quick links (issue 1231 (on Google Code))
+  1. (minor) FS: fixed FSbox link color after you move it to the Left
+
 ## Revision 1466 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed settings in chrome
   1. (minor) FS: Cleaned up some more code
