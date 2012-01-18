@@ -1,8 +1,9 @@
 # A version by version list of changes made to the script
 
-## Revision 1469 (on Google Code) (yuuzhan)
+## Revision 1470 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed a date parsing bug in chrome that caused functions to fail (buff log, combat logs)
   1. (minor) FS: Fixed minor bug in chome combat logging.
+  1. (minor) FS: Added coloring to the imp counter on new map world screen
 
 ## Revision 1468 (on Google Code) (yuuzhan)
   1. (minor) FS: Increased size of "Send X" link
