@@ -1,5 +1,14 @@
 # A version by version list of changes made to the script
 
+## Revision 1469 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed a date parsing bug in chrome that caused functions to fail (buff log, combat logs)
+  1. (minor) FS: Fixed minor bug in chome combat logging.
+
+## Revision 1468 (on Google Code) (yuuzhan)
+  1. (minor) FS: Increased size of "Send X" link
+  1. (minor) FS: Removed FSH "Take All" from mail box, added hard link to use HCS function at top
+  1. (major) FS: Added combat logging for the new map system.  DISLAMER currently in beta stages, use at own risk.  Any debug info send to yuuzhan for further investigation
+
 ## Revision 1467 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed issue with some of the quick links (issue 1231 (on Google Code))
   1. (minor) FS: fixed FSbox link color after you move it to the Left
