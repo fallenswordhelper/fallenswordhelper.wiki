@@ -1,5 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 1471 (on Google Code) (yuuzhan)
+  1. (major) FS: Added a settings export / import feature
+  1. (major) FS: Added world widgits to new map page.
+  1. (minor) FS: Fixed bug with new IMP highlighting
+  1. (minor) FS: Fixed sorting glitch on inventory manager
+  1. (minor) FS: Fixed wav icon not displaying on Chrome
+
 ## Revision 1470 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed a date parsing bug in chrome that caused functions to fail (buff log, combat logs)
   1. (minor) FS: Fixed minor bug in chome combat logging.
