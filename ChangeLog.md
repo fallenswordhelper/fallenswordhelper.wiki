@@ -1,5 +1,17 @@
 # A version by version list of changes made to the script
 
+## Revision 1472 (on Google Code) (yuuzhan)
+  1. (minor) FS: Added a quick take by type function
+  1. (minor) FS: Added a quick invent function
+  1. (minor) FS: Fixed Death Wish typo
+  1. (minor) FS: Dramatically reduced size of new combat log.
+  1. (minor) FS: Added send gold on new map (gold bar will highligh red if you have more gold then your quick send amount) (Issue 912 (on Google Code))
+  1. (minor) FS: Fixed duplicating wiki/guide icons on new map (Issue 1238 (on Google Code))
+  1. (minor) FS: Fixed stam count when you use HCSs select all button (Issue 1239 (on Google Code))
+  1. (minor) FS: Added buff links to guild manage page (each person, and mass buff) (issue 1057 (on Google Code))
+  1. (minor) FS: Added quick self buffing from quick buff screen (Bum, Ext, ReInf) (Issue 1217 (on Google Code))
+  1. (minor) FS: Titans in the Land of the Element are no longer stored in your titan log (Issue 1206 (on Google Code))
+
 ## Revision 1471 (on Google Code) (yuuzhan)
   1. (major) FS: Added a settings export / import feature
   1. (major) FS: Added world widgits to new map page.
