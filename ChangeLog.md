@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1473 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed minor bug with quick send gold on new map
+  1. (minor) FS: Tested new combat loggging, updated combat log page and yuuzhan's log parser to give statistics for new logs.
+
 ## Revision 1472 (on Google Code) (yuuzhan)
   1. (minor) FS: Added a quick take by type function
   1. (minor) FS: Added a quick invent function
