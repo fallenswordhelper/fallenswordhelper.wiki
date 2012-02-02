@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1475 (on Google Code) (yuuzhan)
+  1. (minor) FS: Small buff log bug fix
+
 ## Revision 1474 (on Google Code) (yuuzhan)
   1. (minor) FS: Self bio parsing now works if you visit from guild link (Issue 1246 (on Google Code))
   1. (minor) FS: Counting buff stam now works properly in firefox when using HCS Select All (Issue 1244 (on Google Code))
