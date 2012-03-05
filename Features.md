@@ -273,3 +273,5 @@ Save every time you make an adjustment to the configuration page or they will be
 #### (i)	Nabalac
 #### (ii)	Ananasii
 #### (iii)      yuuzhan
+
+VERY SPECIAL THANKS TO HCS FOR ALLOWING THIS CODE AND FOR LINKING TO IT FROM THE GAME!
