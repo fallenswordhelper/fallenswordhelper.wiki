@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 1477 (on Google Code) (yuuzhan)
+## Revision 1479 (on Google Code) (yuuzhan)
   1. (minor) FS: Added Stam calculations to buff costs in profile.  See yuuzhan's profile for an example. (Issue 941 (on Google Code))
 
 > ## Revision 1477 (on Google Code) (yuuzhan)
