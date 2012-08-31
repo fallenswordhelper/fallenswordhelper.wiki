@@ -1,5 +1,27 @@
 # A version by version list of changes made to the script
 
+
+## Revision 1481 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed GvG highlihging in Firefox (Issue 1286 (on Google Code))
+  1. (minor) FS: Fixed Online Indicators in Guild Manage Page
+  1. (minor) FS: Fixed PvP arena hiding level 1,000 and above
+  1. (minor) FS: Fixed Wanted Bountes (Issue 1282 (on Google Code))
+  1. (minor) FS: Fixed Allies/Enemies and many more functions in chrome
+  1. (minor) FS: Fixed guild inventory stats not displaying correctly (Issue 1261 (on Google Code))
+  1. (minor) FS: Fixed arena display bug (Issue 1268 (on Google Code))
+  1. (minor) FS: Reminder: add any bugs you find to http://code.google.com/p/fallenswordhelper/ to ensure they get looked at.
+
+## Revision 1480 (on Google Code) (yuuzhan)
+  1. (minor) FS: Updated all the custom fs pages to point to cmd=notepad&blank=1 for faster load times
+  1. (minor) FS: Added a custimzation for select all similar items on send screen
+  1. (minor) FS: Fixed GvG highlighting (Issue 1273 (on Google Code))
+  1. (minor) FS: Added PvP Arena filtering (Issue 1271 (on Google Code))
+  1. (minor) FS: Bolded various sub-sections of settings page.
+  1. (minor) FS: Fixed the count components function
+  1. (minor) FS: Fixed quick invent.
+  1. (minor) FS: Removed "take all" from guild inventory.
+  1. (minor) FS: Reminder: add any bugs you find to http://code.google.com/p/fallenswordhelper/ to ensure they get looked at.
+
 ## Revision 1479 (on Google Code) (yuuzhan)
   1. (minor) FS: Added Stam calculations to buff costs in profile.  See yuuzhan's profile for an example. (Issue 941 (on Google Code))
 
