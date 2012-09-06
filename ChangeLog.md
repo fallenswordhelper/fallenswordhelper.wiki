@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1482 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed Manage backpack links not displaying (Issue 1289 (on Google Code) 1290 1291 1293)
+  1. (minor) FS: Fixed move to folder not refreshing fast enough
+  1. (minor) FS: Reminder: add any bugs you find to http://code.google.com/p/fallenswordhelper/ to ensure they get looked at.
 
 ## Revision 1481 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed GvG highlihging in Firefox (Issue 1286 (on Google Code))
