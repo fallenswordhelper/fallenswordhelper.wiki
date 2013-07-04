@@ -1,6 +1,11 @@
 # A version by version list of changes made to the script
 
-## Revision 1482 (on Google Code) (yuuzhan)
+## Revision 1483 (on Google Code) (yuuzhan)
+  1. (minor) FS: Added support for new 1600 buffs (Thanks aa0007)
+  1. (minor) FS: Fixed Extractor II being highlighted when only Extractor is active
+  1. (minor) ALL: Sorry for the lack of updates.  As most of you know yuuzhan is the only one updating this and he now has a 7 month old.  Updating when I can.
+
+> ## Revision 1482 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed Manage backpack links not displaying (Issue 1289 (on Google Code) 1290 1291 1293)
   1. (minor) FS: Fixed move to folder not refreshing fast enough
   1. (minor) FS: Reminder: add any bugs you find to http://code.google.com/p/fallenswordhelper/ to ensure they get looked at.
