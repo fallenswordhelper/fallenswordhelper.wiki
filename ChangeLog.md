@@ -1,7 +1,8 @@
 # A version by version list of changes made to the script
 
-## Revision 1483 (on Google Code) (yuuzhan)
+## Revision 14834 (on Google Code) (yuuzhan)
   1. (minor) FS: Added support for new 1600 buffs (Thanks aa0007)
+  1. (minor) FS: Fixed Armor Boost spelling
   1. (minor) FS: Fixed Extractor II being highlighted when only Extractor is active
   1. (minor) ALL: Sorry for the lack of updates.  As most of you know yuuzhan is the only one updating this and he now has a 7 month old.  Updating when I can.
 
