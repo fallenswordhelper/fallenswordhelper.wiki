@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1486 (on Google Code) (yuuzhan)
+  1. (minor) FS: Updated IP address for image server to new host.
+
 ## Revision 1485 (on Google Code) (yuuzhan)
   1. (minor) FS: Added support for new 1600 buffs (Thanks aa0007)
   1. (minor) FS: Fixed Armor Boost spelling
