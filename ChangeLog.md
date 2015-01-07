@@ -1,5 +1,8 @@
 # A version by version list of changes made to the script
 
+## Revision 1488 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed a small bug in the Profile Enhancements.
+
 ## Revision 1487 (on Google Code) (yuuzhan)
   1. (major) FS: Updated to use GreaseMonkey 2.
   1. (minor) FS: commented out a few broken functions.
