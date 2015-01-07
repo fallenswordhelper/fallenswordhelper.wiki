@@ -1,6 +1,6 @@
 # A version by version list of changes made to the script
 
-## Revision 1488 (on Google Code) (yuuzhan)
+## Revision 1490 (on Google Code) (yuuzhan)
   1. (minor) FS: Checked in the wrong file in the previous checkin, all of PointyHair's fixes are in this one
 
 ## Revision 1488 (on Google Code) (yuuzhan)
