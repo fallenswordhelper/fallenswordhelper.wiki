@@ -1,5 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 1487 (on Google Code) (yuuzhan)
+  1. (major) FS: Updated to use GreaseMonkey 2.
+  1. (minor) FS: commented out a few broken functions.
+  1. (notes) FS: Thanks to PointyHair for these changes.
+  1. (minor) FS: Profile enhancements show again.
+  1. (notes) FS: Still lots of work to do, but we are still around.
+
 ## Revision 1486 (on Google Code) (yuuzhan)
   1. (minor) FS: Updated IP address for image server to new host.
 
