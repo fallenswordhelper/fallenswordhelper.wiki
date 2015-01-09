@@ -1,5 +1,12 @@
 # A version by version list of changes made to the script
 
+## Revision 1491 (on Google Code) (yuuzhan)
+  1. (minor) FS: Fixed bio compressor
+  1. (minor) FS: Shrunk Edit Bio box
+  1. (minor) FS: Mouseover on Settings Page, as well as a few other tweaks
+  1. (minor) FS: Inventory forge icon has been fixed on the Bio page
+  1. (minor) FS: Removed a few more broken functions
+
 ## Revision 1490 (on Google Code) (yuuzhan)
   1. (minor) FS: Checked in the wrong file in the previous checkin, all of PointyHair's fixes are in this one
 
