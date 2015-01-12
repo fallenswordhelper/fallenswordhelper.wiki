@@ -1,5 +1,22 @@
 # A version by version list of changes made to the script
 
+## Revision 1492 (on Google Code) (PointyHair via yuuzhan)
+  1. (minor) FS: Bio Expander / Hider updates
+  1. (minor) FS: Fixed guild manage page on Chrome
+  1. (minor) FS: Fixed offline member check (kenwyl)
+  1. (minor) FS: Fix buff 16 in group page (kenwyl)
+  1. (minor) FS: Fix nulls in combat evaluator (kenwyl)
+  1. (minor) FS: Fix Krul portal icon in old map
+  1. (minor) FS: Fix Search FSG icon in new world map, map page, creature dialog
+  1. (minor) FS: Fix self and group stats in relic defence
+  1. (minor) FS: Fix for Scout Tower
+  1. (minor) FS: Fix for Recall button on Profile Page in Chrome
+  1. (minor) FS: Additional combat bias setting (Based on RJEMs suggestion)
+  1. (minor) FS: Fix/enhance PvP stat display
+  1. (minor) FS: Fix internal search parameters
+
+
+
 ## Revision 1491 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed bio compressor
   1. (minor) FS: Shrunk Edit Bio box
