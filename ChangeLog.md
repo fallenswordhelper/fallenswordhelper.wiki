@@ -1,5 +1,14 @@
 # A version by version list of changes made to the script
 
+## Revision 1493 (on Google Code) (PointyHair via yuuzhan)
+  1. (minor) FS: Update download URL for GreaseMonkey auto-update
+  1. (minor) FS: Fix view other guilds
+  1. (minor) FS: Fix Log parser in Chrome
+  1. (minor) FS: Added ability to quick drop bound items
+  1. (minor) FS: Fix url of various images
+  1. (minor) FS: fix regression in gold upgrades
+  1. (minor) FS: Fix quick invent
+
 ## Revision 1492 (on Google Code) (PointyHair via yuuzhan)
   1. (minor) FS: Bio Expander / Hider updates
   1. (minor) FS: Fixed guild manage page on Chrome
@@ -14,8 +23,6 @@
   1. (minor) FS: Additional combat bias setting (Based on RJEMs suggestion)
   1. (minor) FS: Fix/enhance PvP stat display
   1. (minor) FS: Fix internal search parameters
-
-
 
 ## Revision 1491 (on Google Code) (yuuzhan)
   1. (minor) FS: Fixed bio compressor
