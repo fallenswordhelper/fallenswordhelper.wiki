@@ -1,5 +1,11 @@
 # A version by version list of changes made to the script
 
+## Revision 1494 (on Google Code) (PointyHair via yuuzhan)
+  1. (minor) FS: Fixed Do-Not-Kill list preventing you from killing Titan / Champions on same square
+  1. (minor) FS: Changed Inventory Filters to default to level 9999 from 2000
+  1. (minor) FS: Fixed a bug with displaying titan kill percentage
+  1. (minor) FS: Commented out some unused / broken code.
+
 ## Revision 1493 (on Google Code) (PointyHair via yuuzhan)
   1. (minor) FS: Update download URL for GreaseMonkey auto-update
   1. (minor) FS: Fix view other guilds
