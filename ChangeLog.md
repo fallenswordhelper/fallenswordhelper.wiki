@@ -1,5 +1,9 @@
 # A version by version list of changes made to the script
 
+## Revision 1495 (on Google Code) (PointyHair via yuuzhan)
+  1. (minor) FS: Moved FSH Code Base to GitHub, and updated the automatic update URL.
+  1. (minor) FS: Visit https://github.com/fallenswordhelper/fallenswordhelper to view the source code
+
 ## Revision 1494 (on Google Code) (PointyHair via yuuzhan)
   1. (minor) FS: Fixed Do-Not-Kill list preventing you from killing Titan / Champions on same square
   1. (minor) FS: Changed Inventory Filters to default to level 9999 from 2000
