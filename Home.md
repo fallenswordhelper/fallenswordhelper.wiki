@@ -113,6 +113,7 @@ Actually, since features are added very frequently, there may be a lot more than
   + Quick gold/credit send: y - or gold/credit icon under world map in world screen (must enable this feature in Preference/Config page first)
   + Quick buy: t (in shop, after an item has been chosen from the top right list)
   + Quick wear manager: v
+
 === Sigmastorm2 Specific Keys and Links ===
   + Open shop, augmentation center, engineering center, using health center: = (you must be at the shop, center)
   + Quick heal: h (you need to have your class healing skill, and have enough in skill power bar)
