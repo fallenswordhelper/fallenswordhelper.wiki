@@ -127,4 +127,4 @@ Actually, since features are added very frequently, there may be a lot more than
   + Combine psi charged ammo: L
   + Open map: M (map opened in new tab) (note: m is for medikit as without SS2Helper)
 
-My Fallensword in-game name is Coccinella - feel free to contact me for any questions or remarks. For Sigmastorm2, please contact [http://www.sigmastorm2.com/index.php?cmd=profile&player_id=1191381 dkwizard].
+My Fallensword in-game name is Coccinella - feel free to contact me for any questions or remarks. For Sigmastorm2, please contact [dkwizard](http://www.sigmastorm2.com/index.php?cmd=profile&player_id=1191381).
