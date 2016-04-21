@@ -258,7 +258,7 @@ Save every time you make an adjustment to the configuration page or they will be
 ### (1) Special Thanks
 #### (i) Coccinella - for Creating the FSH on 9/23/08
 #### (ii) JeSiegel - for helping Coccinella in creating the FSH and his code contributions, and for creating this guide.
-#### (iii) Tangtop - for taking the lead on the FSH after cocinella retired and making it the great tool that it is today.
+#### (iii) Tangtop - for taking the lead on the FSH after Coccinella retired and making it the great tool that it is today.
 #### (iv) dkwizard - for turning the FSH into a SSH, and for his valuable contributions in both games.
 #### (v) McBush - for his valuable coding in FS
 #### (vi) ByteBoy - for his valuable coding in FS

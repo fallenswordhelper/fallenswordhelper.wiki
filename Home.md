@@ -4,7 +4,7 @@ Fallen Sword Helper is a Greasemonkey script meant to enhance the experience of 
 
 # History
 
-The Fallen Sword Helper was created on 9/23/2008 by Cocinella.  It was originally found on userscripts.org On Nov 21, 2008.  At this point it was a script Created by Cocinella and Jesiegel. It was finally fully moved over to code.google.com And Tangtop started assiting with coding at this time.  Shortly thereafter dkwizard, Nabalac and Ananasii started to help with the coding and getting new ideas for the project to make it what it is today.
+The Fallen Sword Helper was created on 9/23/2008 by Coccinella.  It was originally found on userscripts.org On Nov 21, 2008.  At this point it was a script Created by Coccinella and Jesiegel. It was finally fully moved over to code.google.com And Tangtop started assiting with coding at this time.  Shortly thereafter dkwizard, Nabalac and Ananasii started to help with the coding and getting new ideas for the project to make it what it is today.
 
 # Disclaimer
 
