@@ -53,7 +53,7 @@ A: Look at DeveloperInfo.
 
 Q: Is there a list of currently used hotkeys?
 
-A: Look at the [ngame Shortcut Keys and Links](Index#ingame-shortcut-keys-and-links) of the Wiki
+A: Look at the [Ingame Shortcut Keys and Links](Home#ingame-shortcut-keys-and-links) of the Wiki
 
 ---
 
