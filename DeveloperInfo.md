@@ -1,82 +1,128 @@
 # Introduction
 
 This page is meant for developers that want to contribute. This has details on:
-  * How to get the code.
-  * How to navigate through the code and description of some major functions.
-  * Description of some major functions.
-  * Discussion of style
-  * Procedure to upload (even if not a member)
-
-This is preliminary documentation, it **will** be expanded.
+  * How to get the code
+  * Modern architecture and build system
+  * Code organization and navigation
+  * Development workflow and contribution process
+  * Technology stack and dependencies
 
 # Get the Code
 
-Code is stored at Google Code and can be retrieved by using Subversion.
+The project is now hosted on GitHub and uses Git for version control:
 
-# Navigation
-
-Each Helper script is based on 5 different files (two are common between the two scripts).
-## System (calfSystem.js)
-
-This file contains system function, which have nothing to do with direct page manipulation. In general, most of this file could be used as is in any site.
-
-## JSON (json2.js)
-
-This file is taken from http://www.json.org/ and it contains all necessary functions to serialize and deserialize objects into JSON (JavaScript Object Notation), making it easy to store raw objects in the GreaseMonkey store as strings.
-
-## Data (fsData.js/ssData.js)
-
-
-
-## Layout (fsLayout.js/ssLayout.js)
-## Helper (fallenswordhelper.js/sigmastormhelper.js
-This is the main script file, which contains most of the code. Since it was **grown** and not designed, it can be a little difficult to navigate, as the functions are not in much of an order.
-
-# Style
-## HTML
-
-Modern HTML is prefered, regardless of underlying (HCS) HTML coding standards. This means that SPAN and DIV tags are preferred from FONT or TABLE tags (of course in many cases TABLE tags are going to be required.
-
-## Javascript
-### Coding style
-### Variable naming
-### Porting to Chrome
-A how-to is in the first post in http://forum.fallensword.com/phpBB3/viewtopic.php?f=1&t=92686
-### Using JQuery and JQueryUI
-Since FS and SS2 already included JQuery and its UI in the page, we can make use of those libraries to enhance the user interface (and hopefully reduce our code side).
-JQuery is not particularly designed for running within a sandbox (Greasemonkey), we might need some tweaking. These tweaks (http://joanpiedra.com/jquery/greasemonkey/) are required for JQuery version 1.4.x (check the end of the fs.user.js and ss2.user.js).
-Currently:
-  * JQuery MUST be loaded by the webpage, not by the script (or bypass by those above tweaks).
-  * Anything that calls JQuery functions SHOULD NOT be on page load (JQuery needs some time to load before becoming available). Hence it is available for most key/mouse event handlers and within jqFunction in GM\_Wait(jqFunction).
-  * GM\_getValue and GM\_setValue cannot be called directly under JQuery functions (Greasemonkey security model that avoids unsafeWindow). A workaround is to use a setTimeout(function() {GM\_setValue(....);}, 0). This should be removed in future Greasemonkey updates.
-
-_Example on using $.each to test if an element exists._
-
-Old code:
-```
-  var gameHelpNode = System.findNode('//b[contains(.,"Game Help")]');
-  if (gameHelpNode) {
-    gameHelpNode.innerHTML = "<a href='index.php?cmd=settings' style='color: #FFFFFF; text-decoration: underline'>" + gameHelpNode.textContent + "</a>";
-  }
+```bash
+git clone https://github.com/fallenswordhelper/fallenswordhelper.git
+cd fallenswordhelper
+npm install
 ```
 
-New code:
-```
-  var gameHelpNode = $('b:contains("Game Help")');
-  $(gameHelpNode).each(function() {
-    $(this).html("<a href='index.php?cmd=settings' style='color: #FFFFFF; text-decoration: underline'>" + $(this).text() + "</a>");
-  });
-```
+For development setup, see the [CONTRIBUTING.md](https://github.com/fallenswordhelper/fallenswordhelper/blob/master/CONTRIBUTING.md) file.
 
-# Procedure
-## Members
-### ChangeLog
+# Modern Architecture (2024+)
 
-Each code change should also be reflected on the ChangeLog.wiki, as the users see what has changed from the version they have to the current version. This is more important than commenting on each commit.
+The codebase has been completely modernized from the original 5-file structure:
 
-Changes reflected on the ChangeLog are separated on minor and major changes. Minor changes are small changes that don't have new functionality, but either refine an existing functionality or fix a bug. Major changes are changes that add new functionality, and as such, an entry should be added to the Index (list of Features).
+## Build System
+- **Production**: Rollup with tree shaking and optimization
+- **Development**: ESBuild for fast rebuilds with live reload
+- **Commands**: `npm run watch` for development, `npm run build` for production
 
-Also, if the change only applies to one of the games, add a "FS:" or "SS2:" before the actual text (after the "(minor)"/"(Major)" label).
+## Technology Stack
+- **Module System**: ES6 modules with imports/exports
+- **UI Framework**: Svelte 5 for interactive components
+- **Storage**: IndexedDB via idb library (replaces GM_setValue/GM_getValue)
+- **Templates**: Liquid.js for settings HTML generation
+- **Analytics**: PostHog integration with Honeybadger error tracking
+- **CSS**: CSSO minification, scoped styling
 
-## Non-members
-We always appreciate a change request that comes with its own code. Since most of non-members may not be familiar with source control and such, we will probably accept any format of submitted code. The preferred format would be of course an SVN patch (created by SVN diff), so we can easily review and apply it.
+## File Structure
+
+### Entry Points
+- `src/calfSystem.js` - Main entry point, imports CSS and dispatches to chrome/dispatch
+- `src/fallenswordhelper.user.js` - Userscript wrapper that loads the main module
+
+### Core Systems
+- `src/modules/chrome/dispatch.js` - Page routing and feature initialization
+- `src/modules/chrome/pageSwitcher/` - Determines features to load based on current page
+- `src/modules/_dataAccess/` - AJAX API interactions (files prefixed with `da`)
+- `src/modules/common/` - Shared utilities and DOM helpers
+
+### Feature Modules
+- `src/modules/arena/` - Combat setup and participant management
+- `src/modules/guild/` - Member management, inventory, combat tracking  
+- `src/modules/profile/` - Equipment management, buff handling
+- `src/modules/notepad/` - Data tables and tracking tools
+- `src/modules/settings/` - Configuration UI using Liquid templates
+- `src/modules/modal/` - Svelte-based modal dialog system
+
+# Development Patterns & Style
+
+## Code Organization
+- **Utility-first approach**: Single-purpose functions in `src/modules/common/`
+- **Modular architecture**: Features organized by game area
+- **Component-based UI**: Svelte components for complex interactions
+- **Tree shaking**: ES6 imports/exports for optimal bundle size
+
+## Coding Standards
+- **ES6+ syntax**: Modern JavaScript features
+- **No jQuery dependency**: Pure JavaScript DOM manipulation
+- **CSS separation**: Avoid CSS-in-JS, use separate .css files
+- **File naming conventions**:
+  - `da*` files: Data access layer functions
+  - `inject*` files: DOM injection and page enhancement
+  - `*.svelte` files: Svelte components
+  - `mount*.svelte.js` files: Component mounting utilities
+
+## Development Workflow
+- **Branches**: Create feature branches, never commit directly to master
+- **Live Development**: Use `npm run watch` for live reload during development
+- **Code Formatting**: Prettier runs automatically via VSCode extension
+- **Code Quality**: ESLint runs automatically via pre-commit hooks
+- **Automated Checks**: Build and lint checks run automatically on commit
+
+## Modern DOM Manipulation
+The codebase has moved away from jQuery to modern approaches using utility functions from `src/modules/common/` and native DOM APIs with ES6 syntax.
+
+## Storage
+- **Modern**: IndexedDB via idb library for structured data
+- **Legacy**: GM_setValue/GM_getValue still supported for simple values
+- **Async/await**: Preferred over callbacks for asynchronous operations
+
+# Contribution Process
+
+## Getting Started
+1. **Fork the repository** on GitHub
+2. **Clone your fork** locally
+3. **Create a feature branch** from master: `git checkout -b feature-name`
+4. **Install dependencies**: `npm install`
+5. **Start development server**: `npm run watch`
+
+## Making Changes
+1. **Follow code patterns** established in the codebase
+2. **Check existing utilities** in `src/modules/common/` before creating new ones
+3. **Use existing libraries** and frameworks already in the project
+4. **Test your changes** with `npm run watch` during development
+
+## Submitting Changes
+1. **Commit to your feature branch** with clear, descriptive messages
+2. **Push to your fork**: `git push origin feature-name`
+3. **Create a Pull Request** to the main repository
+4. **Include description** of changes and testing done
+
+## Code Review Process
+- All changes go through Pull Request review
+- Automated tests run via GitHub Actions
+- ESLint and build checks must pass
+- Code review by maintainers before merge
+
+## Branch Guidelines
+- **Never commit directly to master**
+- **Use descriptive branch names**: `fix-guild-stamina-nan`, `feature-new-widget`
+- **Keep PRs focused**: One feature or fix per PR
+- **Update documentation** when adding new features
+
+## Version Management
+- Version bumps handled by maintainers using `npm run patch` or `npm run minor`
+- Git tags created automatically with version numbers (no changelog file)
+- Automated build and push to GitHub on version updates

@@ -1,21 +1,68 @@
 # Requirements
 
-In order to use Fallen Sword Helper, you will need Firefox 3.5 and Greasemonkey. It doesn't work with IE, because I'm using scripting methods that IE doesn't have (such as document.evaluate), it doesn't work with Chrome because with Greasemetal doesn't have some basic Greasemonkey functionality (such as saving and reading variables, and using XMLHTTP). It may work with Firefox 2, but I would strongly recommend upgrading to Firefox 3.5. It may still work for 3.0, but you should still upgrade to 3.5 unless you have a good reason for not doing so.
+To use Fallen Sword Helper, you need:
+- **Modern browser**: Firefox (70+) or Chrome (80+)
+- **Userscript manager**: TamperMonkey (recommended) or similar extension
 
-# Quick installation guide
+The script now works fully with both Firefox and Chrome using modern browser APIs.
 
-For help in installing, look at [Userscripts.org guide](http://userscripts.org/about/installing). In short: [Firefox](http://getfirefox.com/) (preferably version 4+) and [Greasemonkey](https://addons.mozilla.org/firefox/addon/748) are required. Or just Chrome [Chrome](http://www.google.com/chrome)
+# Quick Installation
 
-For more information, see [UserScripts.org Guide](http://userscripts.org/about/installing)
+1. **Install TamperMonkey**:
+   - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
+   - [Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 
-# Longer installation guide
-  1. Install [Firefox 4+](http://www.getfirefox.com/) or [Chrome](http://www.google.com/chrome)
-  1. After installing Firefox, go to the [Greasemonkey installation page](https://addons.mozilla.org/en-US/firefox/addon/748) (Firefox only)
-  1. Click on the "Add to Firefox" button (Firefox only)
-  1. Restart your browser (Firefox only)
-  1. Come back [here](http://code.google.com/p/fallenswordhelper/) and click on [FS Install Script](http://fallenswordhelper.googlecode.com/svn/trunk/fallenswordhelper.user.js) for Fallen Sword, or [SS2 Install Script](http://fallenswordhelper.googlecode.com/svn/trunk/sigmastormhelper.user.js) for Sigma Storm 2.
-  1. Press "Install" (you might have to wait 3 seconds before you can)
-  1. You're done. Return to [Fallen Sword](http://www.fallensword.com) or [SigmaStorm2](http://www.sigmastorm2.com)
-  1. To check if the script was installed, go to [Character > Preferences](http://fallensword.com/index.php?cmd=settings) on the Fallen Sword menu, or [Character > Config](http://sigmastorm2.com/index.php?cmd=settings) on the Sigma Storm 2 menu. At the end of the preferences page, you should see a new section, called "Fallen Sword Helper configuration" / "Sigma Storm Helper configuration"
+2. **Install Fallen Sword Helper**:
+   - Click: [Install Latest Version](https://fallenswordhelper.github.io/fallenswordhelper/Releases/Current/fallenswordhelper.user.js)
+   - Click "Install" when prompted by TamperMonkey
 
-Enjoy!
+3. **Verify Installation**:
+   - Go to [Fallen Sword](https://www.fallensword.com)
+   - Navigate to Character > Preferences
+   - Look for "Fallen Sword Helper configuration" section at bottom of page
+
+# Detailed Installation Steps
+
+## Step 1: Install Browser Extension
+1. **Firefox Users**:
+   - Go to [TamperMonkey for Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
+   - Click "Add to Firefox"
+   - Confirm installation
+
+2. **Chrome Users**:
+   - **Enable Developer Mode**: Go to `chrome://extensions/` and toggle "Developer mode" in the top-right corner
+   - Go to [TamperMonkey for Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+   - Click "Add to Chrome"
+   - Confirm installation
+
+## Step 2: Install Fallen Sword Helper
+1. Click the install link: [Install FSH](https://fallenswordhelper.github.io/fallenswordhelper/Releases/Current/fallenswordhelper.user.js)
+2. TamperMonkey will open an installation dialog
+3. Review the script details (optional)
+4. Click "Install"
+5. The script will be automatically downloaded and enabled
+
+## Step 3: Verify and Configure
+1. Go to [Fallen Sword](https://www.fallensword.com) and log in
+2. Navigate to **Character > Preferences**
+3. Scroll to the bottom - you should see **"Fallen Sword Helper configuration"**
+4. Configure your preferences as desired
+5. Save settings and enjoy enhanced gameplay!
+
+# Troubleshooting
+
+## Script Not Loading
+- Ensure TamperMonkey is enabled (green icon in browser toolbar)
+- Check that the script is enabled in TamperMonkey dashboard
+- Clear browser cache and reload Fallen Sword
+
+## Missing Features
+- Go to FSH settings and ensure desired features are enabled
+- Some features may require page refresh to activate
+- Check browser console for any error messages
+
+## Getting Updates
+- FSH automatically checks for updates
+- You can manually update via TamperMonkey dashboard
+- Latest version info available at: [FSH Releases](https://github.com/fallenswordhelper/fallenswordhelper/releases)
+
